@@ -1,0 +1,13 @@
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS.csproj.AssemblyReference.cache
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.BMS_STATE.resources
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.Cell_Tem.resources
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.Cell_Vol.resources
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.Charge_data.resources
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.Home.resources
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.Properties.Resources.resources
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.CAN.resources
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.realy_charge.resources
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.Threshold_Value1.resources
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS.csproj.GenerateResource.cache
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS_E_UpperComputer.exe.licenses
+C:\Users\16945\Desktop\BMS\001代码\EF25_BMS代码\25上位机\EF25_BMS上位机\DXApplication2\DXApplication2\obj\Release\BMS.csproj.CoreCompileInputs.cache
