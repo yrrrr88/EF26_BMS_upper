@@ -50,7 +50,7 @@ namespace BMS_E_UpperComputer
         int Openwire_Vol_mute = 1 << 18;   //电池断线检测,第十三位检测C0断线,位从小到大按照MODULE1-6排列
         int Openwire_Temp_mute = 1 << 19;  //温度采样线断线检测,其实只有36位,多出了4位
 
-
+        //int 64位
 
 
 
@@ -64,10 +64,10 @@ namespace BMS_E_UpperComputer
         private void BMS_STATE_Load(object sender, EventArgs e)
         {
             //设置了发送自动上高压的指令间隔
-            textBox_order1.Text = Convert.ToString(1000);
-            textBox_order2.Text = Convert.ToString(1000);
-            textBox_order3.Text = Convert.ToString(5000);
-            textBox_order4.Text = Convert.ToString(1000);
+            textBox_order1.Text = Convert.ToString(1000); //工装到主负
+            textBox_order2.Text = Convert.ToString(1000); //主负到预充
+            textBox_order3.Text = Convert.ToString(5000); //预充到主正
+            textBox_order4.Text = Convert.ToString(1000); //主正到工装
 
         }
 
@@ -586,6 +586,7 @@ namespace BMS_E_UpperComputer
 
         }
         #region//故障屏蔽处理,修改对应颜色以及储存对应的标志位
+
         private void label_OV_Click(object sender, EventArgs e)
         {
             if (Fault_shielding_bit[0] == 1) 

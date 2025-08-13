@@ -243,7 +243,7 @@ namespace BMS_E_UpperComputer
             this.label_ChargeCur.Size = new System.Drawing.Size(210, 111);
             this.label_ChargeCur.TabIndex = 52;
             this.label_ChargeCur.Text = "--";
-            this.label_ChargeCur.Click += new System.EventHandler(this.label_ChargeCur_Click);
+           // this.label_ChargeCur.Click += new System.EventHandler(this.label_ChargeCur_Click);
             // 
             // label3
             // 

@@ -333,7 +333,7 @@ namespace BMS_E_UpperComputer
                 label_vol_name[count].Text = DATA.Cell_state.Vol[count].ToString();
                 balance_byte = count / 8;
                 balance_bit = 1 << (count % 8);
-
+                //byte选择数组，bit选择位  后面做与运算检测是否均衡   为何是8，因为一个字节8位
 
                 if (((int)DATA.Cell_state.DCC[balance_byte] & balance_bit) != 0)
                 {

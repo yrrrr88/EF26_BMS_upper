@@ -186,7 +186,7 @@ namespace BMS_E_UpperComputer
         }
     }
 
-    unsafe public class DATA
+    unsafe public class DATA  //指针操作需要不安全代码
     {
         static public BMS_State BMS_state = new BMS_State();
         static public Cell_State Cell_state = new Cell_State();
@@ -203,6 +203,8 @@ namespace BMS_E_UpperComputer
 
 
             MethodInfo method = null;/*= type.GetMethod("CAN_buffer_0x"+ obj_in.ID.ToString("X"));*/
+
+            //C#的反射机制可以通过字符串获取方法    通过类型type获取方法method，再从方法执行invoke
 
             //根据CAN ID选择方法
             if (obj_in.ID <= 0x101 && obj_in.ID >= 0x100)
@@ -313,6 +315,7 @@ namespace BMS_E_UpperComputer
             }
             Console.WriteLine("接收ID:0x{0:x}", obj_in.ID);
         }
+        //在指针移动过程中，fixed固定内存，防止被垃圾回收机制移动
 
 
         /*****************************///单体状态///******************************************/

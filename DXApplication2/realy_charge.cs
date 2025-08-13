@@ -274,11 +274,6 @@ namespace BMS_E_UpperComputer
             }
         }
 
-        private void label_ChargeCur_Click(object sender, EventArgs e)
-        {
-
-        }
-
         private void pictureBox_Error_Click(object sender, EventArgs e)
         {
             if (SW_Error == false)
