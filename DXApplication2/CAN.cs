@@ -467,10 +467,7 @@ namespace BMS_E_UpperComputer
 
         }
 
-        private void textBox_Senddata_TextChanged(object sender, EventArgs e)
-        {
 
-        }
 
 
     }

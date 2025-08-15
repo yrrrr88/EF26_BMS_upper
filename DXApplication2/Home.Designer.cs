@@ -29,6 +29,7 @@ namespace BMS_E_UpperComputer
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Home));
             this.simpleButton1 = new DevExpress.XtraEditors.SimpleButton();
             this.groupControl1 = new DevExpress.XtraEditors.GroupControl();
@@ -39,6 +40,7 @@ namespace BMS_E_UpperComputer
             this.simpleButton6 = new DevExpress.XtraEditors.SimpleButton();
             this.label1 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.timer_home = new System.Windows.Forms.Timer(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.groupControl1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -72,7 +74,6 @@ namespace BMS_E_UpperComputer
             this.groupControl1.Size = new System.Drawing.Size(1225, 845);
             this.groupControl1.TabIndex = 1;
             this.groupControl1.Text = "groupControl1";
-            this.groupControl1.Paint += new System.Windows.Forms.PaintEventHandler(this.groupControl1_Paint);
             // 
             // simpleButton2
             // 
@@ -175,7 +176,7 @@ namespace BMS_E_UpperComputer
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Image = global::BMS_E_UpperComputer.Properties.Resources.SCUTERACING22;
+//            this.pictureBox1.Image = global::BMS_E_UpperComputer.Properties.Resources._942caa7ed33f48a9462babf333624b7;
             this.pictureBox1.Location = new System.Drawing.Point(15, 825);
             this.pictureBox1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox1.Name = "pictureBox1";
@@ -183,7 +184,11 @@ namespace BMS_E_UpperComputer
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 7;
             this.pictureBox1.TabStop = false;
-            this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
+            // 
+            // timer_home
+            // 
+            this.timer_home.Enabled = true;
+            this.timer_home.Tick += new System.EventHandler(this.timer_home_Tick);
             // 
             // Home
             // 
@@ -229,6 +234,7 @@ namespace BMS_E_UpperComputer
         private System.Windows.Forms.Label label1;
         public DevExpress.XtraEditors.SimpleButton simpleButton1;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Timer timer_home;
     }
 }
 

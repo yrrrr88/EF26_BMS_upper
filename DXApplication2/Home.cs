@@ -9,29 +9,27 @@ using System.Windows.Forms;
 using System.Reflection;
 using System.Threading.Tasks;
 using System.Threading;
+using DevExpress.XtraRichEdit.Import.Html;
 
 namespace BMS_E_UpperComputer
 {
     public partial class Home : DevExpress.XtraEditors.XtraForm
     {
-        
-        public Cell_Vol cell_Vol=new Cell_Vol();
-        public Cell_Tem cell_Tem = new Cell_Tem();
-        public Threshold_Value1 threshold = new Threshold_Value1();
-        public static CAN win1 =new CAN();
+        public static CAN win1 = new CAN();
         public static BMS_STATE win2 = new BMS_STATE();
         public static realy_charge win3 = new realy_charge();
-        public static Cell_Vol win4 = new Cell_Vol();
-        public static Cell_Tem win5 = new Cell_Tem();
-        public static Threshold_Value1 win6 = new Threshold_Value1();
+        public static Cell_Vol_1 win4 = new Cell_Vol_1();
+        public static Cell_Vol_2 win5 = new Cell_Vol_2();
+        public static Cell_Tem_1 win6 = new Cell_Tem_1();
+        public static Cell_Tem_2 win7 = new Cell_Tem_2();
+        public static Threshold_Value1 win8 = new Threshold_Value1();
         public int select = 1;
+
         private void Home_Load(object sender, EventArgs e)
         {
             buttton_color_sselect();
-            win1.Show();
             groupControl1.Controls.Clear();     //清除区域
             groupControl1.Controls.Add(win1);   //显示串口配置窗体
-
         }
 
         public Home()
@@ -43,8 +41,8 @@ namespace BMS_E_UpperComputer
         }
         public void buttton_color_sselect()
         {
-           
-            if(select==1)
+
+            if (select == 1)
             {
                 simpleButton1.BackColor = Color.FromArgb(192, 0, 0);
                 simpleButton2.BackColor = Color.FromArgb(64, 64, 64);
@@ -99,50 +97,38 @@ namespace BMS_E_UpperComputer
                 simpleButton5.BackColor = Color.FromArgb(64, 64, 64);
                 simpleButton1.BackColor = Color.FromArgb(64, 64, 64);
             }
-
         }
 
-        private void  simpleButton1_Click(object sender, EventArgs e)
+        private void simpleButton1_Click(object sender, EventArgs e)
         {
-              //public Task StartNew(Action action);//委托类型参数Action。委托给异步执行
+            //public Task StartNew(Action action);//委托类型参数Action。委托给异步执行
             //public delegate void Action();//执行返回void型的方法。
             //Task.Factory.StartNew(Action act),异步去执行Loop方法。
-             //Task.Factory.StartNew(() =>
-             //{
-                 //delegate void show1(string text);
-                 select = 1;
-                 win1.Show();
-                 groupControl1.Controls.Clear();     //清除区域
-                 groupControl1.Controls.Add(win1);   //显示串口配置窗体
-                 buttton_color_sselect();
+            //Task.Factory.StartNew(() =>
+            //{
+            //delegate void show1(string text);  //异步不好弄，不如现在这样放到同一个线程
+            select = 1;
+            groupControl1.Controls.Clear();     //清除区域
+            groupControl1.Controls.Add(win1);   //显示串口配置窗体
+            buttton_color_sselect();
             // });
-            
-
         }
 
-        private void groupControl1_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
 
         private void simpleButton1_Click_1(object sender, EventArgs e)
         {
-            
             //this.Invoke(new Action(() =>
             //{
-                select = 2;
-                win2.Show();
-                groupControl1.Controls.Clear();     //清除区域
-                groupControl1.Controls.Add(win2);   //显示串口配置窗体
-                buttton_color_sselect();
-           // }));
-
-            }
+            select = 2;
+            groupControl1.Controls.Clear();     //清除区域
+            groupControl1.Controls.Add(win2);   //显示串口配置窗体
+            buttton_color_sselect();
+            // }));
+        }
 
         private void simpleButton3_Click(object sender, EventArgs e)
         {
             select = 3;
-            win3.Show();
             groupControl1.Controls.Clear();     //清除区域
             groupControl1.Controls.Add(win3);   //显示串口配置窗体
             buttton_color_sselect();
@@ -151,38 +137,70 @@ namespace BMS_E_UpperComputer
         private void simpleButton2_Click(object sender, EventArgs e)
         {
             select = 4;
-            win4.Show();
             groupControl1.Controls.Clear();     //清除区域
-            groupControl1.Controls.Add(win4);   //显示串口配置窗体
-            cell_Vol.Cell_Vol2();
-            buttton_color_sselect();
-
-
+            if (DATA.Model == 1)
+            {
+                groupControl1.Controls.Add(win4);   //显示串口配置窗体
+                win4.Cell_Vol1();
+            }
+            else if (DATA.Model == 2)
+            {
+                groupControl1.Controls.Add(win5);   //显示串口配置窗体
+                win5.Cell_Vol2();
+            }
+            else
+            {
+                groupControl1.Controls.Add(win2);   //显示串口配置窗体
+                //提高健壮性
+            }
+                buttton_color_sselect();
         }
 
         private void simpleButton4_Click(object sender, EventArgs e)
         {
             select = 5;
-            win5.Show();
             groupControl1.Controls.Clear();     //清除区域
-            groupControl1.Controls.Add(win5);   //显示串口配置窗体
-            cell_Tem.Cell_Tem2();
+            if (DATA.Model == 1)
+            {
+                groupControl1.Controls.Add(win6);   //显示串口配置窗体
+                win6.Cell_Tem1();
+            }
+            else if (DATA.Model == 2)
+            {
+                groupControl1.Controls.Add(win7);   //显示串口配置窗体
+                win7.Cell_Tem2();
+            }
+            else
+            {
+                groupControl1.Controls.Add(win2);   //显示串口配置窗体
+                //提高健壮性
+            }
             buttton_color_sselect();
         }
 
         private void simpleButton5_Click(object sender, EventArgs e)
         {
             select = 6;
-            win6.Show();
             groupControl1.Controls.Clear();     //清除区域
-            groupControl1.Controls.Add(win6);   //显示串口配置窗体
-            threshold.Threshold_Value_setting();
+            groupControl1.Controls.Add(win8);   //显示串口配置窗体
+            win8.Threshold_Value_setting();
             buttton_color_sselect();
         }
 
-        private void pictureBox1_Click(object sender, EventArgs e)
+        private void timer_home_Tick(object sender, EventArgs e)
         {
-
+             if (DATA.Model == 1)
+            {
+                pictureBox1.Image = Properties.Resources.SCUTAF;
+            }
+            else if (DATA.Model == 2)
+            {
+                pictureBox1.Image = Properties.Resources.SCUTEF;
+            }
+            else
+            {
+                pictureBox1.Image = Properties.Resources.SCUTRACING;
+            }
         }
     }
 
@@ -193,9 +211,12 @@ namespace BMS_E_UpperComputer
         static public Relay_State Relay_state = new Relay_State();
         static public Charge_State Charge_state = new Charge_State();
         static public Alarm_State Alarm_state = new Alarm_State();
-        static public Threshold_Value Threshold_value = new Threshold_Value(); 
+        static public Threshold_Value Threshold_value = new Threshold_Value();
         static public Manual_Mode Manual_mode = new Manual_Mode();
         static public Charging_Value Charging_value = new Charging_Value();
+        static public int Model = 0;//1-AF 2-EF
+        static public int Cell_Flag = 0;
+        static public int Tem_Flag = 0;
 
         public static void Data_Transfer(VCI_CAN_OBJ obj_in)
         {
@@ -282,7 +303,7 @@ namespace BMS_E_UpperComputer
 
             else if (obj_in.ID == 0x162)
             {
-                method = type.GetMethod("CAN_Fault_Location_Clear");             
+                method = type.GetMethod("CAN_Fault_Location_Clear");
             }
 
 
@@ -298,6 +319,39 @@ namespace BMS_E_UpperComputer
                 //MessageBox.Show("该ID超出数据界限", "提示", MessageBoxButtons.OK);
             }
 
+            for (int i = 17; i <= 143; i += 18)
+            {
+                if (Cell_state.Vol[i]<10)
+                {
+                    Cell_Flag = 1;
+                    continue;
+                }
+                Cell_Flag = 2;
+            }
+
+            for (int i = 48; i < 70; i++)
+            {
+                if (Cell_state.Tem[i] == 0)
+                {
+                    Tem_Flag = 1;
+                    continue;
+                }
+                Tem_Flag = 2;
+            }
+
+
+            if (Cell_Flag == 1 && Tem_Flag == 1)
+            {
+                Model = 1;
+            }
+            else if (Cell_Flag == 2 && Tem_Flag == 2)
+            {
+                Model = 2;
+            }
+            else
+            {
+                Model = 0;
+            }
         }
         /*****************************///系统状态///******************************************/
         public static void CAN_buffer_BMS_State(VCI_CAN_OBJ obj_in)//ID：0x100-0x101
@@ -461,7 +515,7 @@ namespace BMS_E_UpperComputer
                 {
                     for (int count = 0; count < 8; count++)
                     {
-                        if (Alarm_State_buffer * 8 + count == 19)
+                        if (Alarm_State_buffer * 8 + count == 20)
                             break;
                         *(pt + Alarm_State_buffer * 8 + count) = obj_in.Data[count];
                     }
@@ -479,7 +533,7 @@ namespace BMS_E_UpperComputer
                 {
                     for (int count = 0; count < 8; count++)
                     {
-                        if (Alarm_State_buffer * 8 + count == 6)
+                        if (Alarm_State_buffer * 8 + count == 9)
                             break;
                         *(pt + Alarm_State_buffer * 8 + count) = obj_in.Data[count];
                     }
@@ -578,7 +632,7 @@ namespace BMS_E_UpperComputer
         {
             //EF25_温度04
             //EF25_单体电压04
-            Vol = new UInt16[140];
+            Vol = new UInt16[144];
             Tem = new UInt16[72];
             DCC = new byte[18];
         }

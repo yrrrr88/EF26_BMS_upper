@@ -11,16 +11,15 @@ using System.Windows.Forms;
 
 namespace BMS_E_UpperComputer
 {
-    public partial class Cell_Tem : DevExpress.XtraEditors.XtraUserControl
+    public partial class Cell_Tem_1 : DevExpress.XtraEditors.XtraUserControl
     {
-        public Cell_Tem()
+        public Cell_Tem_1()
         {
             InitializeComponent();
         }
-        System.Windows.Forms.Label[] label_tem_name = new System.Windows.Forms.Label[72];//dEF25_温度01
-        public void Cell_Tem2()
+        System.Windows.Forms.Label[] label_tem_name = new System.Windows.Forms.Label[48];
+        public void Cell_Tem1()
         {
-            //EF25_温度02
             label_tem_name[0] = label_tem_data0;
             label_tem_name[1] = label_tem_data1;
             label_tem_name[2] = label_tem_data2;
@@ -69,68 +68,17 @@ namespace BMS_E_UpperComputer
             label_tem_name[45] = label_tem_data45;
             label_tem_name[46] = label_tem_data46;
             label_tem_name[47] = label_tem_data47;
-            label_tem_name[48] = label_tem_data48;
-            label_tem_name[49] = label_tem_data49;
-            label_tem_name[50] = label_tem_data50;
-            label_tem_name[51] = label_tem_data51;
-            label_tem_name[52] = label_tem_data52;
-            label_tem_name[53] = label_tem_data53;
-            label_tem_name[54] = label_tem_data54;
-            label_tem_name[55] = label_tem_data55;
-            label_tem_name[56] = label_tem_data56;
-            label_tem_name[57] = label_tem_data57;
-            label_tem_name[58] = label_tem_data58;
-            label_tem_name[59] = label_tem_data59;
-            label_tem_name[60] = label_tem_data60;
-            label_tem_name[61] = label_tem_data61;
-            label_tem_name[62] = label_tem_data62;
-            label_tem_name[63] = label_tem_data63;
-            label_tem_name[64] = label_tem_data64;
-            label_tem_name[65] = label_tem_data65;
-            label_tem_name[66] = label_tem_data66;
-            label_tem_name[67] = label_tem_data67;
-            label_tem_name[68] = label_tem_data68;
-            label_tem_name[69] = label_tem_data69;
-            //label_tem_name[70] = label_tem_data70;
-            //label_tem_name[71] = label_tem_data71;
-            //label_tem_name[72] = label_tem_data72;
-            //label_tem_name[73] = label_tem_data73;
-            //label_tem_name[74] = label_tem_data74;
-            //label_tem_name[75] = label_tem_data75;
-            //label_tem_name[76] = label_tem_data76;
-            //label_tem_name[77] = label_tem_data77;
-            //label_tem_name[78] = label_tem_data78;
-            //label_tem_name[79] = label_tem_data79;
-            //label_tem_name[80] = label_tem_data80;
-            //label_tem_name[81] = label_tem_data81;
-            //label_tem_name[82] = label_tem_data82;
-            //label_tem_name[83] = label_tem_data83;
-            //label_tem_name[84] = label_tem_data84;
-            //label_tem_name[85] = label_tem_data85;
-            //label_tem_name[86] = label_tem_data86;
-            //label_tem_name[87] = label_tem_data87;
-            //label_tem_name[88] = label_tem_data88;
-            //label_tem_name[89] = label_tem_data89;
-            //label_tem_name[90] = label_tem_data90;
-            //label_tem_name[91] = label_tem_data91;
-            //label_tem_name[92] = label_tem_data92;
-            //label_tem_name[93] = label_tem_data93;
-            //label_tem_name[94] = label_tem_data94;
-            //label_tem_name[95] = label_tem_data95;
-
 
 
         }
         public void Cell_Tem2_refresh()
         {
-            Cell_Tem2();
+            Cell_Tem1();
             int cell_count = 0;
-            for (int count = 0; count <70; count++)//EF25_温度03
+            for (int count = 0; count < 48; count++)
             {
 
                 //单体温度显示标签
-                
-
 
                 label_tem_name[count].Text = DATA.Cell_state.Tem[cell_count].ToString();
 
@@ -143,11 +91,6 @@ namespace BMS_E_UpperComputer
         private void timer_tem_Tick(object sender, EventArgs e)
         {
             Cell_Tem2_refresh();
-        }
-
-        private void Cell_Tem_Load(object sender, EventArgs e)
-        {
-
         }
     }
 }

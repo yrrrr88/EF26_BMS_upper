@@ -93,9 +93,19 @@ namespace BMS_E_UpperComputer.Properties {
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
-        internal static System.Drawing.Bitmap SCUTERACING22 {
+        internal static System.Drawing.Bitmap SCUTAF {
             get {
-                object obj = ResourceManager.GetObject("SCUTERACING22", resourceCulture);
+                object obj = ResourceManager.GetObject("SCUTAF", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
+        internal static System.Drawing.Bitmap SCUTEF {
+            get {
+                object obj = ResourceManager.GetObject("SCUTEF", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -246,16 +256,6 @@ namespace BMS_E_UpperComputer.Properties {
         internal static System.Drawing.Bitmap 无人车队标2 {
             get {
                 object obj = ResourceManager.GetObject("无人车队标2", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
-        /// </summary>
-        internal static System.Drawing.Bitmap 无人车队标3 {
-            get {
-                object obj = ResourceManager.GetObject("无人车队标3", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

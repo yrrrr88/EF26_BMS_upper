@@ -1,7 +1,7 @@
 ﻿
 namespace BMS_E_UpperComputer
 {
-    partial class Cell_Tem
+    partial class Cell_Tem_2
     {
         /// <summary> 
         /// Required designer variable.

@@ -1,7 +1,7 @@
 ﻿
 namespace BMS_E_UpperComputer
 {
-    partial class Cell_Vol
+    partial class Cell_Vol_2
     {
         /// <summary> 
         /// Required designer variable.
@@ -881,13 +881,12 @@ namespace BMS_E_UpperComputer
             this.cell_vol48_95.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cell_vol48_95.ForeColor = System.Drawing.Color.White;
             this.cell_vol48_95.Location = new System.Drawing.Point(4, 44);
-            this.cell_vol48_95.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cell_vol48_95.Margin = new System.Windows.Forms.Padding(4);
             this.cell_vol48_95.Name = "cell_vol48_95";
-            this.cell_vol48_95.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cell_vol48_95.Padding = new System.Windows.Forms.Padding(4);
             this.cell_vol48_95.Size = new System.Drawing.Size(1213, 789);
             this.cell_vol48_95.TabIndex = 1;
             this.cell_vol48_95.Text = "cell_vol_60~119";
-            this.cell_vol48_95.Click += new System.EventHandler(this.cell_vol48_95_Click);
             // 
             // label17
             // 
@@ -3549,7 +3548,7 @@ namespace BMS_E_UpperComputer
             this.tabControl1.Controls.Add(this.tabPage1);
             this.tabControl1.ItemSize = new System.Drawing.Size(150, 40);
             this.tabControl1.Location = new System.Drawing.Point(4, 4);
-            this.tabControl1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.tabControl1.Margin = new System.Windows.Forms.Padding(4);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
             this.tabControl1.Size = new System.Drawing.Size(1221, 837);
@@ -3803,9 +3802,9 @@ namespace BMS_E_UpperComputer
             this.cell_vol0_47.Controls.Add(this.label1);
             this.cell_vol0_47.ForeColor = System.Drawing.Color.White;
             this.cell_vol0_47.Location = new System.Drawing.Point(4, 44);
-            this.cell_vol0_47.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cell_vol0_47.Margin = new System.Windows.Forms.Padding(4);
             this.cell_vol0_47.Name = "cell_vol0_47";
-            this.cell_vol0_47.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cell_vol0_47.Padding = new System.Windows.Forms.Padding(4);
             this.cell_vol0_47.Size = new System.Drawing.Size(1213, 789);
             this.cell_vol0_47.TabIndex = 2;
             this.cell_vol0_47.Text = "cell_vol0~59";
@@ -6673,7 +6672,7 @@ namespace BMS_E_UpperComputer
             this.cell_vol96_143.Controls.Add(this.label_vol_data120);
             this.cell_vol96_143.Controls.Add(this.label375);
             this.cell_vol96_143.Location = new System.Drawing.Point(4, 44);
-            this.cell_vol96_143.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cell_vol96_143.Margin = new System.Windows.Forms.Padding(4);
             this.cell_vol96_143.Name = "cell_vol96_143";
             this.cell_vol96_143.Size = new System.Drawing.Size(1213, 789);
             this.cell_vol96_143.TabIndex = 3;
@@ -7847,15 +7846,15 @@ namespace BMS_E_UpperComputer
             this.label31.TabIndex = 576;
             this.label31.Text = "单体电压140";
             // 
-            // Cell_Vol
+            // Cell_Vol_2
             // 
             this.Appearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.Appearance.Options.UseBackColor = true;
             this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 22F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.tabControl1);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.Name = "Cell_Vol";
+            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Name = "Cell_Vol_2";
             this.Size = new System.Drawing.Size(1225, 845);
             this.cell_vol48_95.ResumeLayout(false);
             this.cell_vol48_95.PerformLayout();

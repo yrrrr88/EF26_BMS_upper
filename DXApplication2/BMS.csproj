@@ -181,17 +181,29 @@
     <Compile Include="BMS_STATE.Designer.cs">
       <DependentUpon>BMS_STATE.cs</DependentUpon>
     </Compile>
-    <Compile Include="Cell_Tem.cs">
+    <Compile Include="Cell_Tem_1.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Cell_Tem.Designer.cs">
-      <DependentUpon>Cell_Tem.cs</DependentUpon>
+    <Compile Include="Cell_Tem_1.Designer.cs">
+      <DependentUpon>Cell_Tem_1.cs</DependentUpon>
     </Compile>
-    <Compile Include="Cell_Vol.cs">
+    <Compile Include="Cell_Tem_2.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Cell_Vol.Designer.cs">
-      <DependentUpon>Cell_Vol.cs</DependentUpon>
+    <Compile Include="Cell_Tem_2.Designer.cs">
+      <DependentUpon>Cell_Tem_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cell_Vol_1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Cell_Vol_1.Designer.cs">
+      <DependentUpon>Cell_Vol_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cell_Vol_2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Cell_Vol_2.Designer.cs">
+      <DependentUpon>Cell_Vol_2.cs</DependentUpon>
     </Compile>
     <Compile Include="Home.cs">
       <SubType>Form</SubType>
@@ -206,6 +218,11 @@
     </Compile>
     <Compile Include="CAN.Designer.cs">
       <DependentUpon>CAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
     <Compile Include="realy_charge.cs">
       <SubType>UserControl</SubType>
@@ -228,11 +245,17 @@
     <EmbeddedResource Include="BMS_STATE.resx">
       <DependentUpon>BMS_STATE.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Cell_Tem.resx">
-      <DependentUpon>Cell_Tem.cs</DependentUpon>
+    <EmbeddedResource Include="Cell_Tem_1.resx">
+      <DependentUpon>Cell_Tem_1.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Cell_Vol.resx">
-      <DependentUpon>Cell_Vol.cs</DependentUpon>
+    <EmbeddedResource Include="Cell_Tem_2.resx">
+      <DependentUpon>Cell_Tem_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cell_Vol_1.resx">
+      <DependentUpon>Cell_Vol_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cell_Vol_2.resx">
+      <DependentUpon>Cell_Vol_2.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Charge_data.resx">
       <DependentUpon>Charge_data.cs</DependentUpon>
@@ -243,14 +266,9 @@
     <EmbeddedResource Include="Properties\licenses.licx" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-      <DesignTime>True</DesignTime>
-    </Compile>
     <EmbeddedResource Include="CAN.resx">
       <DependentUpon>CAN.cs</DependentUpon>
     </EmbeddedResource>
@@ -332,16 +350,10 @@
     </BootstrapperPackage>
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\SCUTERACING22.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="Resources\942caa7ed33f48a9462babf333624b7.jpg" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\无人车队标2.jpg" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\无人车队标3.png" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\20a07f19bb0fd6dde46e4cef8f12ccd9.png" />

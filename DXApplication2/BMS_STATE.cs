@@ -499,40 +499,47 @@ namespace BMS_E_UpperComputer
         
         private void Refresh_OC()//更新断线信息
         {
-
-            for (int count = 0; count < 158; count++)//96+6=102,前面是96片电芯主正的断线标志位，后面是六个模组的主负断线标志位//EF25 144+14=158，原152=144+8
+            int count_vol = 152, count_tem = 48;
+            if (DATA.Model == 1)
             {
-                if (((DATA.Alarm_state.Openwire_Vol[count / 8] & (1 << (count % 8))) != 0) && count < 144 && start_and_end[count]==0 )//EF25，原count144
-                {
-                    start_and_end[count] = 1;
-                    listBox_OC.Items.Add("单体" + count + "电压采集断线"+DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  ") );
-                    //Offline_data.WriteLine(DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  ") + "单体" + count + "电压采集断线");
-                    using (System.IO.StreamWriter file = new System.IO.StreamWriter(file_path, true))
-                    {
-                        file.WriteLine("单体" + count + "电压采集断线" + DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  "));// 直接追加文件末尾，换行
-                    }
-                }
-                if (start_and_end[count] == 1)
-                {
-                    if ((DATA.Alarm_state.Openwire_Vol[count / 8] & (1 << count % 8)) == 0)
-                        start_and_end[count] = 0;
-                }
-                if(count > 144 && ((DATA.Alarm_state.Openwire_Vol[count / 8] & (1 << count % 8)) != 0) && start_and_end[count] == 0)
-                {
-                    start_and_end[count] = 1;
-                    listBox_OC.Items.Add("模组" + count%8 + "主负断线"+ DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  "));
-                    //Offline_data.WriteLine(DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  ") + "模组" + count % 8 + "主负断线");
-                    using (System.IO.StreamWriter file = new System.IO.StreamWriter(file_path, true))
-                    {
-                        
-                        file.WriteLine("模组" + count % 8 + "主负断线" + DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  "));// 直接追加文件末尾，换行
-                   
-                        
-                    }
-                }
-
+                count_vol = 152;
+                count_tem = 48; //AF25
             }
-            for (int count = 0; count < 70; count++)
+            else if (DATA.Model == 2)
+            {
+                count_vol = 158;
+                count_tem = 70; //EF25
+            }
+            for (int count = 0; count < count_vol; count++)//96+6=102,前面是96片电芯主正的断线标志位，后面是六个模组的主负断线标志位//EF25 144+14=158，原152=144+8
+                {
+                    if (((DATA.Alarm_state.Openwire_Vol[count / 8] & (1 << (count % 8))) != 0) && count < 144 && start_and_end[count] == 0)//EF25，原count144
+                    {
+                        start_and_end[count] = 1;
+                        listBox_OC.Items.Add("单体" + count + "电压采集断线" + DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  "));
+                        //Offline_data.WriteLine(DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  ") + "单体" + count + "电压采集断线");
+                        using (System.IO.StreamWriter file = new System.IO.StreamWriter(file_path, true))
+                        {
+                            file.WriteLine("单体" + count + "电压采集断线" + DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  "));// 直接追加文件末尾，换行
+                        }
+                    }
+                    if (start_and_end[count] == 1)
+                    {
+                        if ((DATA.Alarm_state.Openwire_Vol[count / 8] & (1 << count % 8)) == 0)
+                            start_and_end[count] = 0;
+                    }
+                    if (count > count_vol && ((DATA.Alarm_state.Openwire_Vol[count / 8] & (1 << count % 8)) != 0) && start_and_end[count] == 0)
+                    {
+                        start_and_end[count] = 1;
+                        listBox_OC.Items.Add("模组" + count % 8 + "主负断线" + DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  "));
+                        //Offline_data.WriteLine(DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  ") + "模组" + count % 8 + "主负断线");
+                        using (System.IO.StreamWriter file = new System.IO.StreamWriter(file_path, true))
+                        {
+                            file.WriteLine("模组" + count % 8 + "主负断线" + DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  "));// 直接追加文件末尾，换行
+                        }
+                    }
+
+                }
+            for (int count = 0; count < count_tem; count++)
             {
                 if (((DATA.Alarm_state.Openwire_Tem[count / 8] & (1 << count % 8)) != 0) && start_and_end_tem[count] == 0)
                 {
@@ -541,10 +548,7 @@ namespace BMS_E_UpperComputer
                     //Offline_data.WriteLine(DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  ") + "单体温度采集" + count % 8 + "断线");
                     using (System.IO.StreamWriter file = new System.IO.StreamWriter(file_path, true))
                     {
-
                         file.WriteLine("单体温度采集" + count + "断线" + DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  "));// 直接追加文件末尾，换行
-
-
                     }
                 }
                 if (start_and_end_tem[count] == 1)
@@ -552,7 +556,6 @@ namespace BMS_E_UpperComputer
                     if ((DATA.Alarm_state.Openwire_Tem[count / 8] & (1 << (count % 8))) == 0)
                         start_and_end_tem[count] = 0;
                 }
-
             }
         }
         private  void Refresh_Cell_State()//更新极值信息

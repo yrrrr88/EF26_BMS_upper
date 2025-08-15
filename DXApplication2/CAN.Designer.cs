@@ -221,7 +221,7 @@ namespace BMS_E_UpperComputer
             this.textBox_Senddata.Name = "textBox_Senddata";
             this.textBox_Senddata.Size = new System.Drawing.Size(148, 35);
             this.textBox_Senddata.TabIndex = 5;
-            this.textBox_Senddata.TextChanged += new System.EventHandler(this.textBox_Senddata_TextChanged);
+//            this.textBox_Senddata.TextChanged += new System.EventHandler(this.textBox_Senddata_TextChanged);
             // 
             // textBox_SendID
             // 

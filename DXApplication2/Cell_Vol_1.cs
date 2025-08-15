@@ -11,20 +11,19 @@ using System.Windows.Forms;
 
 namespace BMS_E_UpperComputer
 {
-    public partial class Cell_Vol : DevExpress.XtraEditors.XtraUserControl
+    public partial class Cell_Vol_1 : DevExpress.XtraEditors.XtraUserControl
     {
-        public Cell_Vol()
+        public Cell_Vol_1()
         {
             InitializeComponent();
         }
-        System.Windows.Forms.Label[] label_vol_name = new System.Windows.Forms.Label[144];//
-                                                                                          //EF25_单体电压01
+        System.Windows.Forms.Label[] label_vol_name = new System.Windows.Forms.Label[144];
         System.Windows.Forms.Label[] label_vol_balance = new System.Windows.Forms.Label[144];
 
 
-        public void Cell_Vol2()
+        public void Cell_Vol1()
         {
-            //EF25_单体电压02
+           
             label_vol_name[0] = label_vol_data0;
             label_vol_name[1] = label_vol_data1;
             label_vol_name[2] = label_vol_data2;
@@ -165,10 +164,10 @@ namespace BMS_E_UpperComputer
             label_vol_name[137] = label_vol_data137;
             label_vol_name[138] = label_vol_data138;
             label_vol_name[139] = label_vol_data139;
-            //label_vol_name[140] = label_vol_data140;
-            //label_vol_name[141] = label_vol_data141;
-            //label_vol_name[142] = label_vol_data142;
-            //label_vol_name[143] = label_vol_data143;
+            label_vol_name[140] = label_vol_data140;
+            label_vol_name[141] = label_vol_data141;
+            label_vol_name[142] = label_vol_data142;
+            label_vol_name[143] = label_vol_data143;
 
 
            label_vol_balance[0] = label_vol_balance0;
@@ -267,55 +266,54 @@ namespace BMS_E_UpperComputer
            label_vol_balance[93] = label_vol_balance93;
            label_vol_balance[94] = label_vol_balance94;
            label_vol_balance[95] = label_vol_balance95;
-           label_vol_balance[96] = label_vol_balance96;
-           label_vol_balance[97] = label_vol_balance97;
-           label_vol_balance[98] = label_vol_balance98;
-           label_vol_balance[99] = label_vol_balance99;
-           label_vol_balance[100] = label_vol_balance100;
-           label_vol_balance[101] = label_vol_balance101;
-           label_vol_balance[102] = label_vol_balance102;
-           label_vol_balance[103] = label_vol_balance103;
-           label_vol_balance[104] = label_vol_balance104;
-           label_vol_balance[105] = label_vol_balance105;
-           label_vol_balance[106] = label_vol_balance106;
-           label_vol_balance[107] = label_vol_balance107;
-           label_vol_balance[108] = label_vol_balance108;
-           label_vol_balance[109] = label_vol_balance109;
-           label_vol_balance[110] = label_vol_balance110;
-           label_vol_balance[111] = label_vol_balance111;
-           label_vol_balance[112] = label_vol_balance112;
-           label_vol_balance[113] = label_vol_balance113;
-           label_vol_balance[114] = label_vol_balance114;
-           label_vol_balance[115] = label_vol_balance115;
-           label_vol_balance[116] = label_vol_balance116;
-           label_vol_balance[117] = label_vol_balance117;
-           label_vol_balance[118] = label_vol_balance118;
-           label_vol_balance[119] = label_vol_balance119;
-           label_vol_balance[120] = label_vol_balance120;
-           label_vol_balance[121] = label_vol_balance121;
-           label_vol_balance[122] = label_vol_balance122;
-           label_vol_balance[123] = label_vol_balance123;
-           label_vol_balance[124] = label_vol_balance124;
-           label_vol_balance[125] = label_vol_balance125;
-           label_vol_balance[126] = label_vol_balance126;
-           label_vol_balance[127] = label_vol_balance127;
-           label_vol_balance[128] = label_vol_balance128;
-           label_vol_balance[129] = label_vol_balance129;
-           label_vol_balance[130] = label_vol_balance130;
-           label_vol_balance[131] = label_vol_balance131;
-           label_vol_balance[132] = label_vol_balance132;
-           label_vol_balance[133] = label_vol_balance133;
-
-           label_vol_balance[134] = label_vol_balance134;
-           label_vol_balance[135] = label_vol_balance135;
-           label_vol_balance[136] = label_vol_balance136;
-           label_vol_balance[137] = label_vol_balance137;
-           label_vol_balance[138] = label_vol_balance138;
-           label_vol_balance[139] = label_vol_balance139;
-           //label_vol_balance[140] = label_vol_balance140;
-           //label_vol_balance[141] = label_vol_balance141;
-           //label_vol_balance[142] = label_vol_balance142;
-           //label_vol_balance[143] = label_vol_balance143;
+            label_vol_balance[96] = label_vol_balance96;
+            label_vol_balance[97] = label_vol_balance97;
+            label_vol_balance[98] = label_vol_balance98;
+            label_vol_balance[99] = label_vol_balance99;
+            label_vol_balance[100] = label_vol_balance100;
+            label_vol_balance[101] = label_vol_balance101;
+            label_vol_balance[102] = label_vol_balance102;
+            label_vol_balance[103] = label_vol_balance103;
+            label_vol_balance[104] = label_vol_balance104;
+            label_vol_balance[105] = label_vol_balance105;
+            label_vol_balance[106] = label_vol_balance106;
+            label_vol_balance[107] = label_vol_balance107;
+            label_vol_balance[108] = label_vol_balance108;
+            label_vol_balance[109] = label_vol_balance109;
+            label_vol_balance[110] = label_vol_balance110;
+            label_vol_balance[111] = label_vol_balance111;
+            label_vol_balance[112] = label_vol_balance112;
+            label_vol_balance[113] = label_vol_balance113;
+            label_vol_balance[114] = label_vol_balance114;
+            label_vol_balance[115] = label_vol_balance115;
+            label_vol_balance[116] = label_vol_balance116;
+            label_vol_balance[117] = label_vol_balance117;
+            label_vol_balance[118] = label_vol_balance118;
+            label_vol_balance[119] = label_vol_balance119;
+            label_vol_balance[120] = label_vol_balance120;
+            label_vol_balance[121] = label_vol_balance121;
+            label_vol_balance[122] = label_vol_balance122;
+            label_vol_balance[123] = label_vol_balance123;
+            label_vol_balance[124] = label_vol_balance124;
+            label_vol_balance[125] = label_vol_balance125;
+            label_vol_balance[126] = label_vol_balance126;
+            label_vol_balance[127] = label_vol_balance127;
+            label_vol_balance[128] = label_vol_balance128;
+            label_vol_balance[129] = label_vol_balance129;
+            label_vol_balance[130] = label_vol_balance130;
+            label_vol_balance[131] = label_vol_balance131;
+            label_vol_balance[132] = label_vol_balance132;
+            label_vol_balance[133] = label_vol_balance133;
+            label_vol_balance[134] = label_vol_balance134;
+            label_vol_balance[135] = label_vol_balance135;
+            label_vol_balance[136] = label_vol_balance136;
+            label_vol_balance[137] = label_vol_balance137;
+            label_vol_balance[138] = label_vol_balance138;
+            label_vol_balance[139] = label_vol_balance139;
+            label_vol_balance[140] = label_vol_balance140;
+            label_vol_balance[141] = label_vol_balance141;
+            label_vol_balance[142] = label_vol_balance142;
+            label_vol_balance[143] = label_vol_balance143;
 
 
             //**************************************************************************************
@@ -323,19 +321,18 @@ namespace BMS_E_UpperComputer
 
 
         }
-        //显示144个电池单元的实时电压，通过颜色变化显示电池均衡状态
         public void Cell_vol_refresh()
         {
-            Cell_Vol2();
+            Cell_Vol1();
             int balance_bit = 0, balance_byte = 0;
-            for (int count = 0; count < 140; count++)    //EF25_单体电压03
+            for (int count = 0; count < 144; count++)
             {
                 label_vol_name[count].Text = DATA.Cell_state.Vol[count].ToString();
                 balance_byte = count / 8;
                 balance_bit = 1 << (count % 8);
-                //byte选择数组，bit选择位  后面做与运算检测是否均衡   为何是8，因为一个字节8位
+                //byte确定了平衡状态的字节位置，bit确定了平衡状态的位位置 int有8位，平衡状态的字节位置是0-17，平衡状态的位位置是0-7
 
-                if (((int)DATA.Cell_state.DCC[balance_byte] & balance_bit) != 0)
+                if (((int)DATA.Cell_state.DCC[balance_byte] & balance_bit) != 0)  //与运算
                 {
                     label_vol_balance[count].ForeColor = Color.FromArgb(250, 145, 25);
                 }
@@ -347,18 +344,11 @@ namespace BMS_E_UpperComputer
             }
         }
 
-        //当Timer的间隔时间到达时，就会触发这个事件，执行里面的代码
         private void timer_vol_Tick(object sender, EventArgs e)
         {
             Cell_vol_refresh();
-
-
         }
 
-        private void cell_vol48_95_Click(object sender, EventArgs e)
-        {
-
-        }
     }
  
        
