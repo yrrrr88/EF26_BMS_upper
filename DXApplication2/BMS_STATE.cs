@@ -49,6 +49,8 @@ namespace BMS_E_UpperComputer
         int Vol_Error_mute = 1 << 17;
         int Openwire_Vol_mute = 1 << 18;   //电池断线检测,第十三位检测C0断线,位从小到大按照MODULE1-6排列
         int Openwire_Temp_mute = 1 << 19;  //温度采样线断线检测,其实只有36位,多出了4位
+        static int count_vol = 152;
+        static int count_tem = 48;
 
         //int 64位
 
@@ -499,7 +501,6 @@ namespace BMS_E_UpperComputer
         
         private void Refresh_OC()//更新断线信息
         {
-            int count_vol = 152, count_tem = 48;
             if (DATA.Model == 1)
             {
                 count_vol = 152;

@@ -202,7 +202,6 @@ namespace BMS_E_UpperComputer
             this.label_PrechargeVoltage.TabIndex = 5;
             this.label_PrechargeVoltage.Text = "--";
             this.label_PrechargeVoltage.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-
             // 
             // label7
             // 
@@ -566,7 +565,6 @@ namespace BMS_E_UpperComputer
             this.label16.TabIndex = 29;
             this.label16.Text = "充电机故障";
             this.label16.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-
             // 
             // label_Chargemachine_Error
             // 
@@ -712,7 +710,6 @@ namespace BMS_E_UpperComputer
             this.uiBattery_SOC.SymbolSize = 128;
             this.uiBattery_SOC.TabIndex = 53;
             this.uiBattery_SOC.Text = "uiBattery1";
-
             // 
             // timer_refresh
             // 
@@ -738,7 +735,6 @@ namespace BMS_E_UpperComputer
             this.groupBox1.TabIndex = 54;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "总参数";
-
             // 
             // button_Fault_debugging
             // 
@@ -1157,7 +1153,7 @@ namespace BMS_E_UpperComputer
             this.label_MaxVol.Name = "label_MaxVol";
             this.label_MaxVol.Size = new System.Drawing.Size(138, 76);
             this.label_MaxVol.TabIndex = 45;
-            this.label_MaxVol.Text = "+";
+            this.label_MaxVol.Text = "--";
             this.label_MaxVol.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // label_MinVol

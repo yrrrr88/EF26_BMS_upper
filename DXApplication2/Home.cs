@@ -319,9 +319,9 @@ namespace BMS_E_UpperComputer
                 //MessageBox.Show("该ID超出数据界限", "提示", MessageBoxButtons.OK);
             }
 
-            for (int i = 17; i <= 143; i += 18)
+            for (int i = 17; i <= 125; i += 18)
             {
-                if (Cell_state.Vol[i]<10)
+                if (Cell_state.Vol[i] < 10)
                 {
                     Cell_Flag = 1;
                     continue;
