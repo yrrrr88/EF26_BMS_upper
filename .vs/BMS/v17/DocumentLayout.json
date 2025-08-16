@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\dxapplication2\\bms_state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|f:\\documents\\bms\\can\\bms\u4E0A\u4F4D\u673A\\dxapplication2\\bms_state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|solutionrelative:dxapplication2\\bms_state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -11,7 +11,7 @@
       "RelativeMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|solutionrelative:dxapplication2\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|f:\\documents\\bms\\can\\bms\u4E0A\u4F4D\u673A\\dxapplication2\\cell_vol_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\dxapplication2\\cell_vol_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|solutionrelative:dxapplication2\\cell_vol_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -156,8 +156,7 @@
               "RelativeToolTip": "DXApplication2\\Cell_Vol_1.cs",
               "ViewState": "AgIAAAoBAAAAAAAAAAAUwEYBAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T02:33:56.312Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-15T02:33:56.312Z"
             },
             {
               "$type": "Document",
@@ -321,7 +320,8 @@
               "ToolTip": "C:\\Users\\Andy\\AppData\\Local\\Temp\\.vsdbgsrc\\a65f02e29b98448ee4ce5b6ac06ec5f34d14cc5ba6ab95bba3805c53fdbcb09c\\Cell_Vol_1.cs",
               "ViewState": "AgIAAMMFAAAAAAAAAAArwM0FAAAXAAAAAQAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T02:53:13.543Z"
+              "WhenOpened": "2025-08-15T02:53:13.543Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -436,8 +436,7 @@
               "ToolTip": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Properties\\Resources.resx",
               "RelativeToolTip": "DXApplication2\\Properties\\Resources.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
-              "WhenOpened": "2025-08-13T02:46:47.486Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-13T02:46:47.486Z"
             },
             {
               "$type": "Document",

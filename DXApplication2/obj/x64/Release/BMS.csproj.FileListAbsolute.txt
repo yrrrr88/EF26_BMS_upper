@@ -456,7 +456,6 @@ F:\Documents\BMS\CAN\BMS上位机\DXApplication2\bin\x64\Release\es\DevExpress.X
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\bin\x64\Release\ja\DevExpress.XtraNavBar.v21.2.resources.dll
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\bin\x64\Release\ru\DevExpress.XtraNavBar.v21.2.resources.dll
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS.csproj.AssemblyReference.cache
-F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.exe.config
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.BMS_STATE.resources
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Cell_Tem_1.resources
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Cell_Tem_2.resources

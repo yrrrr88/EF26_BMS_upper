@@ -5,6 +5,8 @@ VisualStudioVersion = 17.10.35027.167
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BMS", "DXApplication2\BMS.csproj", "{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}"
 EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "BMS_UPPER", "BMS_UPPER\BMS_UPPER.vdproj", "{AAE263B1-2165-42D7-405B-61598FEA6AAD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,12 @@ Global
 		{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}.Release|x64.Build.0 = Release|x64
 		{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}.Release|x86.ActiveCfg = Release|x86
 		{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}.Release|x86.Build.0 = Release|x86
+		{AAE263B1-2165-42D7-405B-61598FEA6AAD}.Debug|Any CPU.ActiveCfg = Debug
+		{AAE263B1-2165-42D7-405B-61598FEA6AAD}.Debug|x64.ActiveCfg = Debug
+		{AAE263B1-2165-42D7-405B-61598FEA6AAD}.Debug|x86.ActiveCfg = Debug
+		{AAE263B1-2165-42D7-405B-61598FEA6AAD}.Release|Any CPU.ActiveCfg = Release
+		{AAE263B1-2165-42D7-405B-61598FEA6AAD}.Release|x64.ActiveCfg = Release
+		{AAE263B1-2165-42D7-405B-61598FEA6AAD}.Release|x86.ActiveCfg = Release
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
