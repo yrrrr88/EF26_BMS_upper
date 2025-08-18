@@ -41,14 +41,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="BMS_E_UpperComputer.exe" size="1741824">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="BMS_E_UpperComputer.exe" size="1742336">
       <assemblyIdentity name="BMS_E_UpperComputer" version="1.0.0.0" language="neutral" processorArchitecture="amd64" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>QP898U0Y69MqQNj13wLAKmMxTb1Mooq7ai/q5+hG8jU=</dsig:DigestValue>
+        <dsig:DigestValue>XAdnu6uCNECbSSKQYJ0LN9QXwIk6vYEwIpyusMethT8=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

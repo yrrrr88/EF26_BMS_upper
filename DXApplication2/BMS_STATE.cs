@@ -283,7 +283,6 @@ namespace BMS_E_UpperComputer
                         alarm_judge[5] = 0;
                     }
                 }
-
                 label_ODV.Text = alarm_lv[DATA.Alarm_state.ODV];
                 if (DATA.Alarm_state.ODV != 0 && alarm_judge[6] == 0)
                 {
@@ -462,6 +461,47 @@ namespace BMS_E_UpperComputer
                     if (DATA.Alarm_state.Relay_Error == 0)
                     {
                         alarm_judge[14] = 0;
+                    }
+                }
+
+                label_StaticDischarge_OC.Text = alarm_lv[DATA.Alarm_state.StaticDischarge_OC];
+                if (DATA.Alarm_state.StaticDischarge_OC != 0 && alarm_judge[15] == 0)
+                {
+                    alarm_judge[15] = 1;
+                    using (System.IO.StreamWriter file = new System.IO.StreamWriter(file_path, true))
+                    {
+
+                        file.WriteLine(DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  ") + "放电过流" + alarm_lv[DATA.Alarm_state.StaticDischarge_OC]);// 直接追加文件末尾，换行
+
+
+                    }
+
+                }
+                if (alarm_judge[15] == 1)
+                {
+                    if (DATA.Alarm_state.StaticDischarge_OC == 0)
+                    {
+                        alarm_judge[15] = 0;
+                    }
+                }
+                label_StaticCharge_OC.Text = alarm_lv[DATA.Alarm_state.StaticCharge_OC];
+                if (DATA.Alarm_state.StaticCharge_OC != 0 && alarm_judge[16] == 0)
+                {
+                    alarm_judge[16] = 1;
+                    using (System.IO.StreamWriter file = new System.IO.StreamWriter(file_path, true))
+                    {
+
+                        file.WriteLine(DateTime.Now.ToString("yyyy:MM:dd:HH:mm:ss  ") + "充电过流" + alarm_lv[DATA.Alarm_state.StaticCharge_OC]);// 直接追加文件末尾，换行
+
+
+                    }
+
+                }
+                if (alarm_judge[16] == 1)
+                {
+                    if (DATA.Alarm_state.StaticCharge_OC == 0)
+                    {
+                        alarm_judge[16] = 0;
                     }
                 }
 

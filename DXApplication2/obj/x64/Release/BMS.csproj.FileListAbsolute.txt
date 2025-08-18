@@ -475,3 +475,4 @@ F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComp
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS.csproj.Up2Date
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.exe
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.pdb
+F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.exe.config
