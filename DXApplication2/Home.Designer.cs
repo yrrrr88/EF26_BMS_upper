@@ -176,7 +176,6 @@ namespace BMS_E_UpperComputer
             // 
             // pictureBox1
             // 
-//            this.pictureBox1.Image = global::BMS_E_UpperComputer.Properties.Resources._942caa7ed33f48a9462babf333624b7;
             this.pictureBox1.Location = new System.Drawing.Point(15, 825);
             this.pictureBox1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox1.Name = "pictureBox1";
@@ -216,7 +215,7 @@ namespace BMS_E_UpperComputer
             this.Name = "Home";
             this.Opacity = 0.95D;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "EF25_BMS上位机";
+            this.Text = "BMS上位机";
             this.Load += new System.EventHandler(this.Home_Load);
             ((System.ComponentModel.ISupportInitialize)(this.groupControl1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();

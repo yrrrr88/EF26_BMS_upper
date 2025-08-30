@@ -192,10 +192,12 @@ namespace BMS_E_UpperComputer
              if (DATA.Model == 1)
             {
                 pictureBox1.Image = Properties.Resources.SCUTAF;
+                Text = "电池管理系统上位机-AF版";
             }
             else if (DATA.Model == 2)
             {
                 pictureBox1.Image = Properties.Resources.SCUTEF;
+                Text = "电池管理系统上位机-EF版";
             }
             else
             {

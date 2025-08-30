@@ -3,7 +3,7 @@
   <asmv1:assemblyIdentity name="BMS_E_UpperComputer.exe" version="1.0.0.1" publicKeyToken="0000000000000000" language="neutral" processorArchitecture="amd64" type="win32" />
   <application />
   <entryPoint>
-    <assemblyIdentity name="BMS_E_UpperComputer" version="1.0.0.0" language="neutral" processorArchitecture="amd64" />
+    <assemblyIdentity name="BMS_E_UpperComputer" version="1.0.0.1" language="neutral" processorArchitecture="amd64" />
     <commandLine file="BMS_E_UpperComputer.exe" parameters="" />
   </entryPoint>
   <trustInfo>
@@ -41,14 +41,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="BMS_E_UpperComputer.exe" size="1741824">
-      <assemblyIdentity name="BMS_E_UpperComputer" version="1.0.0.0" language="neutral" processorArchitecture="amd64" />
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="BMS_E_UpperComputer.exe" size="1742336">
+      <assemblyIdentity name="BMS_E_UpperComputer" version="1.0.0.1" language="neutral" processorArchitecture="amd64" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>QP898U0Y69MqQNj13wLAKmMxTb1Mooq7ai/q5+hG8jU=</dsig:DigestValue>
+        <dsig:DigestValue>d1+i3SfpKFJPilH/Qc6J0MFEEyv0y7vXQvM/xoXYt78=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
