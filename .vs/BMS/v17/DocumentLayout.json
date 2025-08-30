@@ -3,22 +3,15 @@
   "WorkspaceRootPath": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|f:\\documents\\bms\\can\\bms\u4E0A\u4F4D\u673A\\dxapplication2\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|solutionrelative:dxapplication2\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|BMS||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\dxapplication2\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|f:\\documents\\bms\\can\\bms\u4E0A\u4F4D\u673A\\dxapplication2\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|solutionrelative:dxapplication2\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|f:\\documents\\bms\\can\\bms\u4E0A\u4F4D\u673A\\dxapplication2\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\dxapplication2\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|solutionrelative:dxapplication2\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|f:\\documents\\bms\\can\\bms\u4E0A\u4F4D\u673A\\dxapplication2\\can.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\dxapplication2\\can.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|solutionrelative:dxapplication2\\can.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -135,9 +128,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\dxapplication2\\charge_data.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|solutionrelative:dxapplication2\\charge_data.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CF1E2490-D0C7-44E6-842A-9EA6CF753B6C}|DXApplication2\\BMS.csproj|f:\\documents\\bms\\can\\bms\u4E0A\u4F4D\u673A\\dxapplication2\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -150,45 +140,46 @@
           "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "BMS",
-              "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\BMS.csproj",
-              "RelativeDocumentMoniker": "DXApplication2\\BMS.csproj",
-              "ToolTip": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\BMS.csproj*",
-              "RelativeToolTip": "DXApplication2\\BMS.csproj*",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-08-30T07:11:43.939Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Properties\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "DXApplication2\\Properties\\AssemblyInfo.cs",
-              "ToolTip": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Properties\\AssemblyInfo.cs",
-              "RelativeToolTip": "DXApplication2\\Properties\\AssemblyInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Home.cs",
+              "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Home.cs",
+              "RelativeDocumentMoniker": "DXApplication2\\Home.cs",
+              "ToolTip": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Home.cs",
+              "RelativeToolTip": "DXApplication2\\Home.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAuwLwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-30T07:11:01.441Z",
+              "WhenOpened": "2025-08-12T06:40:11.022Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 16,
+              "Title": "Cell_Vol_1.cs",
+              "DocumentMoniker": "C:\\Users\\Andy\\AppData\\Local\\Temp\\.vsdbgsrc\\a65f02e29b98448ee4ce5b6ac06ec5f34d14cc5ba6ab95bba3805c53fdbcb09c\\Cell_Vol_1.cs",
+              "ToolTip": "C:\\Users\\Andy\\AppData\\Local\\Temp\\.vsdbgsrc\\a65f02e29b98448ee4ce5b6ac06ec5f34d14cc5ba6ab95bba3805c53fdbcb09c\\Cell_Vol_1.cs",
+              "ViewState": "AgIAAMMFAAAAAAAAAAArwM0FAAAXAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T02:53:13.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Home.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Home.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Home.cs",
               "ToolTip": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Home.cs [\u8BBE\u8BA1]",
               "RelativeToolTip": "DXApplication2\\Home.cs [\u8BBE\u8BA1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-30T07:04:56.329Z",
-              "EditorCaption": " [\u8BBE\u8BA1]"
+              "WhenOpened": "2025-08-30T07:04:56.329Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "CAN.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\CAN.cs",
               "RelativeDocumentMoniker": "DXApplication2\\CAN.cs",
@@ -196,12 +187,11 @@
               "RelativeToolTip": "DXApplication2\\CAN.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsBAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T06:40:07.479Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-12T06:40:07.479Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 3,
               "Title": "BMS_STATE.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\BMS_STATE.cs",
               "RelativeDocumentMoniker": "DXApplication2\\BMS_STATE.cs",
@@ -213,7 +203,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
               "Title": "BMS_STATE.Designer.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\BMS_STATE.Designer.cs",
               "RelativeDocumentMoniker": "DXApplication2\\BMS_STATE.Designer.cs",
@@ -225,7 +215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "BMS_STATE.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\BMS_STATE.cs",
               "RelativeDocumentMoniker": "DXApplication2\\BMS_STATE.cs",
@@ -236,7 +226,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 9,
               "Title": "Cell_Vol_1.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Vol_1.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Vol_1.cs",
@@ -248,31 +238,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Home.cs",
-              "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Home.cs",
-              "RelativeDocumentMoniker": "DXApplication2\\Home.cs",
-              "ToolTip": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Home.cs",
-              "RelativeToolTip": "DXApplication2\\Home.cs",
-              "ViewState": "AgIAALoAAAAAAAAAAAAYwLwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T06:40:11.022Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Cell_Vol_1.cs",
-              "DocumentMoniker": "C:\\Users\\Andy\\AppData\\Local\\Temp\\.vsdbgsrc\\a65f02e29b98448ee4ce5b6ac06ec5f34d14cc5ba6ab95bba3805c53fdbcb09c\\Cell_Vol_1.cs",
-              "ToolTip": "C:\\Users\\Andy\\AppData\\Local\\Temp\\.vsdbgsrc\\a65f02e29b98448ee4ce5b6ac06ec5f34d14cc5ba6ab95bba3805c53fdbcb09c\\Cell_Vol_1.cs",
-              "ViewState": "AgIAAMMFAAAAAAAAAAArwM0FAAAXAAAAAQAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T02:53:13.543Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 10,
               "Title": "Cell_Vol_1.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Vol_1.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Vol_1.cs",
@@ -283,19 +249,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
               "Title": "CAN.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\CAN.cs",
               "RelativeDocumentMoniker": "DXApplication2\\CAN.cs",
               "ToolTip": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\CAN.cs [\u8BBE\u8BA1]",
               "RelativeToolTip": "DXApplication2\\CAN.cs [\u8BBE\u8BA1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T07:31:41.918Z",
-              "EditorCaption": " [\u8BBE\u8BA1]"
+              "WhenOpened": "2025-08-14T07:31:41.918Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 6,
               "Title": "realy_charge.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\realy_charge.cs",
               "RelativeDocumentMoniker": "DXApplication2\\realy_charge.cs",
@@ -307,7 +272,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 12,
               "Title": "Cell_Vol_2.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Vol_2.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Vol_2.cs",
@@ -318,7 +283,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 8,
               "Title": "App.config",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\App.config",
               "RelativeDocumentMoniker": "DXApplication2\\App.config",
@@ -330,7 +295,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 14,
               "Title": "Cell_Tem_2.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Tem_2.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Tem_2.cs",
@@ -341,7 +306,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 11,
               "Title": "Cell_Vol_2.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Vol_2.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Vol_2.cs",
@@ -353,7 +318,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 13,
               "Title": "Cell_Tem_2.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Tem_2.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Tem_2.cs",
@@ -365,7 +330,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 15,
               "Title": "packages.config",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\packages.config",
               "RelativeDocumentMoniker": "DXApplication2\\packages.config",
@@ -377,7 +342,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 18,
               "Title": "Cell_Tem_1.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Tem_1.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Tem_1.cs",
@@ -389,7 +354,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 19,
               "Title": "Cell_Tem_1.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Tem_1.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Tem_1.cs",
@@ -400,7 +365,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 17,
               "Title": "Threshold_Value1.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Threshold_Value1.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Threshold_Value1.cs",
@@ -412,7 +377,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 20,
               "Title": "Threshold_Value1.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Threshold_Value1.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Threshold_Value1.cs",
@@ -423,7 +388,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 21,
               "Title": "Cell_Vol_1.Designer.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Vol_1.Designer.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Vol_1.Designer.cs",
@@ -435,7 +400,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 22,
               "Title": "Cell_Vol_2.resx",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Vol_2.resx",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Vol_2.resx",
@@ -446,7 +411,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 23,
               "Title": "Cell_Vol_2.Designer.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Cell_Vol_2.Designer.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Cell_Vol_2.Designer.cs",
@@ -458,7 +423,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 24,
               "Title": "Charge_data.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Charge_data.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Charge_data.cs",
@@ -470,7 +435,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 25,
               "Title": "Charge_data.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Charge_data.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Charge_data.cs",
@@ -481,7 +446,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 26,
               "Title": "CAN.Designer.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\CAN.Designer.cs",
               "RelativeDocumentMoniker": "DXApplication2\\CAN.Designer.cs",
@@ -493,19 +458,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 27,
               "Title": "Resources.resx",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Properties\\Resources.resx",
               "RelativeDocumentMoniker": "DXApplication2\\Properties\\Resources.resx",
               "ToolTip": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Properties\\Resources.resx",
               "RelativeToolTip": "DXApplication2\\Properties\\Resources.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
-              "WhenOpened": "2025-08-13T02:46:47.486Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-13T02:46:47.486Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 29,
               "Title": "realy_charge.Designer.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\realy_charge.Designer.cs",
               "RelativeDocumentMoniker": "DXApplication2\\realy_charge.Designer.cs",
@@ -517,7 +481,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 28,
               "Title": "Home.Designer.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Home.Designer.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Home.Designer.cs",
@@ -525,12 +489,11 @@
               "RelativeToolTip": "DXApplication2\\Home.Designer.cs",
               "ViewState": "AgIAABQAAAAAAAAAAABYwBcAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-13T02:30:57.524Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-13T02:30:57.524Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 31,
               "Title": "Charge_data.Designer.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Charge_data.Designer.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Charge_data.Designer.cs",
@@ -542,7 +505,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 30,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Documents\\BMS\\CAN\\BMS\u4E0A\u4F4D\u673A\\DXApplication2\\Program.cs",
               "RelativeDocumentMoniker": "DXApplication2\\Program.cs",
