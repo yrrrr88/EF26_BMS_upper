@@ -461,7 +461,6 @@ F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComp
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Cell_Tem_2.resources
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Cell_Vol_1.resources
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Cell_Vol_2.resources
-F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Charge_data.resources
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Home.resources
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Properties.Resources.resources
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.CAN.resources
@@ -475,4 +474,7 @@ F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComp
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS.csproj.Up2Date
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.exe
 F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.pdb
-F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.exe.config
+F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.TEST.resources
+F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Test_Control.resources
+F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.Test_Socket.resources
+F:\Documents\BMS\CAN\BMS上位机\DXApplication2\obj\x64\Release\BMS_E_UpperComputer.exe.licenses

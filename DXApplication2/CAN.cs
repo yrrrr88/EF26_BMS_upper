@@ -173,10 +173,10 @@ namespace BMS_E_UpperComputer
             comboBox_Sendtype.SelectedIndex = 0;
             textBox_SendID.Text = "100";
             textBox_Senddata.Text = "0 0 0 0 0 0 0 0";
-            checkBox_Filteren.Checked = true;
+            checkBox_Filteren.Checked = false;
 
             textBox_Startaddr.Text = "100";
-            textBox_Endaddr.Text = "160";
+            textBox_Endaddr.Text = "200";
 
             //
             Int32 curindex = 0;
@@ -211,7 +211,6 @@ namespace BMS_E_UpperComputer
         {
             UInt32 res = new UInt32();
 
-
             const int Clear_Interval =680; // 一个完整can有68条
             bool AutoClear = checkbox_Clear.Checked;
 
@@ -233,7 +232,7 @@ namespace BMS_E_UpperComputer
             String str = "";
             for (UInt32 i = 0; i < res; i++)
             {
-                //EF25， 软件滤波：检查ID是否在设定范围内，接收后检查ID范围(textBox_Startaddr到textBox_Endaddr)
+                //AF25， 软件滤波：检查ID是否在设定范围内，接收后检查ID范围(textBox_Startaddr到textBox_Endaddr)
                 if ((System.Convert.ToUInt32(textBox_Startaddr.Text, 16) <= m_recobj[i].ID && m_recobj[i].ID <= System.Convert.ToUInt32(textBox_Endaddr.Text, 16)))
                 {//这里体现了滤波的功能
                     try
@@ -246,7 +245,7 @@ namespace BMS_E_UpperComputer
                         MessageBox.Show("未启动BDU界面", "提示", MessageBoxButtons.OK);
                     }
                 }
-                // EF25，数据显示到界面
+                // AF25，数据显示到界面
                 if (System.Convert.ToUInt32(textBox_Startaddr.Text, 16) <= m_recobj[i].ID && m_recobj[i].ID <= System.Convert.ToUInt32(textBox_Endaddr.Text, 16))
                 {
 
@@ -359,10 +358,14 @@ namespace BMS_E_UpperComputer
             for (int count = 0; count < 8; count++)
                 sendobj.Data[count] = data[count];
 
-            if (VCI_Transmit(m_devtype, m_devind, m_canind, ref sendobj, 1) == 0)
+            try 
+            {
+                VCI_Transmit(m_devtype, m_devind, m_canind, ref sendobj, 1);
+            } 
+            catch
             {
                 MessageBox.Show("发送失败", "错误",
-                        MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
             }
         }
 
@@ -466,9 +469,6 @@ namespace BMS_E_UpperComputer
 
 
         }
-
-
-
 
     }
 

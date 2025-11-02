@@ -31,605 +31,1864 @@ namespace BMS_E_UpperComputer
         {
             this.components = new System.ComponentModel.Container();
             this.timer_vol = new System.Windows.Forms.Timer(this.components);
-            this.cell_vol48_95 = new System.Windows.Forms.TabPage();
-            this.label17 = new System.Windows.Forms.Label();
-            this.label13 = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label_vol_balance119 = new System.Windows.Forms.Label();
-            this.label187 = new System.Windows.Forms.Label();
-            this.label_vol_data119 = new System.Windows.Forms.Label();
-            this.label191 = new System.Windows.Forms.Label();
-            this.label_vol_balance118 = new System.Windows.Forms.Label();
-            this.label195 = new System.Windows.Forms.Label();
-            this.label_vol_data118 = new System.Windows.Forms.Label();
-            this.label199 = new System.Windows.Forms.Label();
-            this.label_vol_balance117 = new System.Windows.Forms.Label();
-            this.label203 = new System.Windows.Forms.Label();
-            this.label_vol_data117 = new System.Windows.Forms.Label();
-            this.label207 = new System.Windows.Forms.Label();
-            this.label_vol_balance116 = new System.Windows.Forms.Label();
-            this.label211 = new System.Windows.Forms.Label();
-            this.label_vol_data116 = new System.Windows.Forms.Label();
-            this.label215 = new System.Windows.Forms.Label();
-            this.label_vol_balance115 = new System.Windows.Forms.Label();
-            this.label219 = new System.Windows.Forms.Label();
-            this.label_vol_data115 = new System.Windows.Forms.Label();
-            this.label223 = new System.Windows.Forms.Label();
-            this.label_vol_balance114 = new System.Windows.Forms.Label();
-            this.label227 = new System.Windows.Forms.Label();
-            this.label_vol_data114 = new System.Windows.Forms.Label();
-            this.label231 = new System.Windows.Forms.Label();
-            this.label_vol_balance113 = new System.Windows.Forms.Label();
-            this.label235 = new System.Windows.Forms.Label();
-            this.label_vol_data113 = new System.Windows.Forms.Label();
-            this.label239 = new System.Windows.Forms.Label();
-            this.label_vol_balance112 = new System.Windows.Forms.Label();
-            this.label243 = new System.Windows.Forms.Label();
-            this.label_vol_data112 = new System.Windows.Forms.Label();
-            this.label247 = new System.Windows.Forms.Label();
-            this.label_vol_balance111 = new System.Windows.Forms.Label();
-            this.label251 = new System.Windows.Forms.Label();
-            this.label_vol_data111 = new System.Windows.Forms.Label();
-            this.label255 = new System.Windows.Forms.Label();
-            this.label_vol_balance110 = new System.Windows.Forms.Label();
-            this.label259 = new System.Windows.Forms.Label();
-            this.label_vol_data110 = new System.Windows.Forms.Label();
-            this.label263 = new System.Windows.Forms.Label();
-            this.label_vol_balance109 = new System.Windows.Forms.Label();
-            this.label267 = new System.Windows.Forms.Label();
-            this.label_vol_data109 = new System.Windows.Forms.Label();
-            this.label271 = new System.Windows.Forms.Label();
-            this.label_vol_balance108 = new System.Windows.Forms.Label();
-            this.label275 = new System.Windows.Forms.Label();
-            this.label_vol_data108 = new System.Windows.Forms.Label();
-            this.label279 = new System.Windows.Forms.Label();
-            this.label_vol_balance107 = new System.Windows.Forms.Label();
-            this.label283 = new System.Windows.Forms.Label();
-            this.label_vol_data107 = new System.Windows.Forms.Label();
-            this.label287 = new System.Windows.Forms.Label();
-            this.label_vol_balance106 = new System.Windows.Forms.Label();
-            this.label291 = new System.Windows.Forms.Label();
-            this.label_vol_data106 = new System.Windows.Forms.Label();
-            this.label295 = new System.Windows.Forms.Label();
-            this.label_vol_balance105 = new System.Windows.Forms.Label();
-            this.label299 = new System.Windows.Forms.Label();
-            this.label_vol_data105 = new System.Windows.Forms.Label();
-            this.label303 = new System.Windows.Forms.Label();
-            this.label_vol_balance104 = new System.Windows.Forms.Label();
-            this.label307 = new System.Windows.Forms.Label();
-            this.label_vol_data104 = new System.Windows.Forms.Label();
-            this.label311 = new System.Windows.Forms.Label();
-            this.label_vol_balance103 = new System.Windows.Forms.Label();
-            this.label315 = new System.Windows.Forms.Label();
-            this.label_vol_data103 = new System.Windows.Forms.Label();
-            this.label319 = new System.Windows.Forms.Label();
-            this.label_vol_balance102 = new System.Windows.Forms.Label();
-            this.label323 = new System.Windows.Forms.Label();
-            this.label_vol_data102 = new System.Windows.Forms.Label();
-            this.label327 = new System.Windows.Forms.Label();
-            this.label_vol_balance101 = new System.Windows.Forms.Label();
-            this.label331 = new System.Windows.Forms.Label();
-            this.label_vol_data101 = new System.Windows.Forms.Label();
-            this.label335 = new System.Windows.Forms.Label();
-            this.label_vol_balance100 = new System.Windows.Forms.Label();
-            this.label339 = new System.Windows.Forms.Label();
-            this.label_vol_data100 = new System.Windows.Forms.Label();
-            this.label343 = new System.Windows.Forms.Label();
-            this.label_vol_balance99 = new System.Windows.Forms.Label();
-            this.label347 = new System.Windows.Forms.Label();
-            this.label_vol_data99 = new System.Windows.Forms.Label();
-            this.label351 = new System.Windows.Forms.Label();
-            this.label_vol_balance98 = new System.Windows.Forms.Label();
-            this.label355 = new System.Windows.Forms.Label();
-            this.label_vol_data98 = new System.Windows.Forms.Label();
-            this.label359 = new System.Windows.Forms.Label();
-            this.label_vol_balance97 = new System.Windows.Forms.Label();
-            this.label363 = new System.Windows.Forms.Label();
-            this.label_vol_data97 = new System.Windows.Forms.Label();
-            this.label367 = new System.Windows.Forms.Label();
-            this.label_vol_balance96 = new System.Windows.Forms.Label();
-            this.label379 = new System.Windows.Forms.Label();
-            this.label_vol_data96 = new System.Windows.Forms.Label();
-            this.label383 = new System.Windows.Forms.Label();
-            this.label_vol_balance95 = new System.Windows.Forms.Label();
-            this.label194 = new System.Windows.Forms.Label();
-            this.label_vol_data95 = new System.Windows.Forms.Label();
-            this.label196 = new System.Windows.Forms.Label();
-            this.label_vol_balance94 = new System.Windows.Forms.Label();
-            this.label198 = new System.Windows.Forms.Label();
-            this.label_vol_data94 = new System.Windows.Forms.Label();
-            this.label200 = new System.Windows.Forms.Label();
-            this.label_vol_balance93 = new System.Windows.Forms.Label();
-            this.label202 = new System.Windows.Forms.Label();
-            this.label_vol_data93 = new System.Windows.Forms.Label();
-            this.label204 = new System.Windows.Forms.Label();
-            this.label_vol_balance92 = new System.Windows.Forms.Label();
-            this.label206 = new System.Windows.Forms.Label();
-            this.label_vol_data92 = new System.Windows.Forms.Label();
-            this.label208 = new System.Windows.Forms.Label();
-            this.label_vol_balance91 = new System.Windows.Forms.Label();
-            this.label210 = new System.Windows.Forms.Label();
-            this.label_vol_data91 = new System.Windows.Forms.Label();
-            this.label212 = new System.Windows.Forms.Label();
-            this.label_vol_balance90 = new System.Windows.Forms.Label();
-            this.label214 = new System.Windows.Forms.Label();
-            this.label_vol_data90 = new System.Windows.Forms.Label();
-            this.label216 = new System.Windows.Forms.Label();
-            this.label_vol_balance89 = new System.Windows.Forms.Label();
-            this.label218 = new System.Windows.Forms.Label();
-            this.label_vol_data89 = new System.Windows.Forms.Label();
-            this.label220 = new System.Windows.Forms.Label();
-            this.label_vol_balance88 = new System.Windows.Forms.Label();
-            this.label222 = new System.Windows.Forms.Label();
-            this.label_vol_data88 = new System.Windows.Forms.Label();
-            this.label224 = new System.Windows.Forms.Label();
-            this.label_vol_balance87 = new System.Windows.Forms.Label();
-            this.label226 = new System.Windows.Forms.Label();
-            this.label_vol_data87 = new System.Windows.Forms.Label();
-            this.label228 = new System.Windows.Forms.Label();
-            this.label_vol_balance86 = new System.Windows.Forms.Label();
-            this.label230 = new System.Windows.Forms.Label();
-            this.label_vol_data86 = new System.Windows.Forms.Label();
-            this.label232 = new System.Windows.Forms.Label();
-            this.label_vol_balance85 = new System.Windows.Forms.Label();
-            this.label234 = new System.Windows.Forms.Label();
-            this.label_vol_data85 = new System.Windows.Forms.Label();
-            this.label236 = new System.Windows.Forms.Label();
-            this.label_vol_balance84 = new System.Windows.Forms.Label();
-            this.label238 = new System.Windows.Forms.Label();
-            this.label_vol_data84 = new System.Windows.Forms.Label();
-            this.label240 = new System.Windows.Forms.Label();
-            this.label_vol_balance83 = new System.Windows.Forms.Label();
-            this.label242 = new System.Windows.Forms.Label();
-            this.label_vol_data83 = new System.Windows.Forms.Label();
-            this.label244 = new System.Windows.Forms.Label();
-            this.label_vol_balance82 = new System.Windows.Forms.Label();
-            this.label246 = new System.Windows.Forms.Label();
-            this.label_vol_data82 = new System.Windows.Forms.Label();
-            this.label248 = new System.Windows.Forms.Label();
-            this.label_vol_balance81 = new System.Windows.Forms.Label();
-            this.label250 = new System.Windows.Forms.Label();
-            this.label_vol_data81 = new System.Windows.Forms.Label();
-            this.label252 = new System.Windows.Forms.Label();
-            this.label_vol_balance80 = new System.Windows.Forms.Label();
-            this.label254 = new System.Windows.Forms.Label();
-            this.label_vol_data80 = new System.Windows.Forms.Label();
-            this.label256 = new System.Windows.Forms.Label();
-            this.label_vol_balance79 = new System.Windows.Forms.Label();
-            this.label258 = new System.Windows.Forms.Label();
-            this.label_vol_data79 = new System.Windows.Forms.Label();
-            this.label260 = new System.Windows.Forms.Label();
-            this.label_vol_balance78 = new System.Windows.Forms.Label();
-            this.label262 = new System.Windows.Forms.Label();
-            this.label_vol_data78 = new System.Windows.Forms.Label();
-            this.label264 = new System.Windows.Forms.Label();
-            this.label_vol_balance77 = new System.Windows.Forms.Label();
-            this.label266 = new System.Windows.Forms.Label();
-            this.label_vol_data77 = new System.Windows.Forms.Label();
-            this.label268 = new System.Windows.Forms.Label();
-            this.label_vol_balance76 = new System.Windows.Forms.Label();
-            this.label270 = new System.Windows.Forms.Label();
-            this.label_vol_data76 = new System.Windows.Forms.Label();
-            this.label272 = new System.Windows.Forms.Label();
-            this.label_vol_balance75 = new System.Windows.Forms.Label();
-            this.label274 = new System.Windows.Forms.Label();
-            this.label_vol_data75 = new System.Windows.Forms.Label();
-            this.label276 = new System.Windows.Forms.Label();
-            this.label_vol_balance74 = new System.Windows.Forms.Label();
-            this.label278 = new System.Windows.Forms.Label();
-            this.label_vol_data74 = new System.Windows.Forms.Label();
-            this.label280 = new System.Windows.Forms.Label();
-            this.label_vol_balance73 = new System.Windows.Forms.Label();
-            this.label282 = new System.Windows.Forms.Label();
-            this.label_vol_data73 = new System.Windows.Forms.Label();
-            this.label284 = new System.Windows.Forms.Label();
-            this.label_vol_balance71 = new System.Windows.Forms.Label();
-            this.label286 = new System.Windows.Forms.Label();
-            this.label_vol_data71 = new System.Windows.Forms.Label();
-            this.label288 = new System.Windows.Forms.Label();
-            this.label_vol_balance70 = new System.Windows.Forms.Label();
-            this.label290 = new System.Windows.Forms.Label();
-            this.label_vol_data70 = new System.Windows.Forms.Label();
-            this.label292 = new System.Windows.Forms.Label();
-            this.label_vol_balance69 = new System.Windows.Forms.Label();
-            this.label294 = new System.Windows.Forms.Label();
-            this.label_vol_data69 = new System.Windows.Forms.Label();
-            this.label296 = new System.Windows.Forms.Label();
-            this.label_vol_balance68 = new System.Windows.Forms.Label();
-            this.label298 = new System.Windows.Forms.Label();
-            this.label_vol_data68 = new System.Windows.Forms.Label();
-            this.label300 = new System.Windows.Forms.Label();
-            this.label_vol_balance67 = new System.Windows.Forms.Label();
-            this.label302 = new System.Windows.Forms.Label();
-            this.label_vol_data67 = new System.Windows.Forms.Label();
-            this.label304 = new System.Windows.Forms.Label();
-            this.label_vol_balance66 = new System.Windows.Forms.Label();
-            this.label306 = new System.Windows.Forms.Label();
-            this.label_vol_data66 = new System.Windows.Forms.Label();
-            this.label308 = new System.Windows.Forms.Label();
-            this.label_vol_balance65 = new System.Windows.Forms.Label();
-            this.label310 = new System.Windows.Forms.Label();
-            this.label_vol_data65 = new System.Windows.Forms.Label();
-            this.label312 = new System.Windows.Forms.Label();
-            this.label_vol_balance64 = new System.Windows.Forms.Label();
-            this.label314 = new System.Windows.Forms.Label();
-            this.label_vol_data64 = new System.Windows.Forms.Label();
-            this.label316 = new System.Windows.Forms.Label();
-            this.label_vol_balance63 = new System.Windows.Forms.Label();
-            this.label318 = new System.Windows.Forms.Label();
-            this.label_vol_data63 = new System.Windows.Forms.Label();
-            this.label320 = new System.Windows.Forms.Label();
-            this.label_vol_balance62 = new System.Windows.Forms.Label();
-            this.label322 = new System.Windows.Forms.Label();
-            this.label_vol_data62 = new System.Windows.Forms.Label();
-            this.label324 = new System.Windows.Forms.Label();
-            this.label_vol_balance61 = new System.Windows.Forms.Label();
-            this.label326 = new System.Windows.Forms.Label();
-            this.label_vol_data61 = new System.Windows.Forms.Label();
-            this.label328 = new System.Windows.Forms.Label();
-            this.label_vol_balance60 = new System.Windows.Forms.Label();
-            this.label330 = new System.Windows.Forms.Label();
-            this.label_vol_data60 = new System.Windows.Forms.Label();
-            this.label332 = new System.Windows.Forms.Label();
-            this.label_vol_balance72 = new System.Windows.Forms.Label();
-            this.label378 = new System.Windows.Forms.Label();
-            this.label_vol_data72 = new System.Windows.Forms.Label();
-            this.label380 = new System.Windows.Forms.Label();
-            this.tabControl1 = new System.Windows.Forms.TabControl();
-            this.cell_vol0_47 = new System.Windows.Forms.TabPage();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label77 = new System.Windows.Forms.Label();
-            this.label_vol_balance59 = new System.Windows.Forms.Label();
-            this.label334 = new System.Windows.Forms.Label();
-            this.label_vol_data59 = new System.Windows.Forms.Label();
-            this.label336 = new System.Windows.Forms.Label();
-            this.label_vol_balance58 = new System.Windows.Forms.Label();
-            this.label338 = new System.Windows.Forms.Label();
-            this.label_vol_data58 = new System.Windows.Forms.Label();
-            this.label340 = new System.Windows.Forms.Label();
-            this.label_vol_balance57 = new System.Windows.Forms.Label();
-            this.label342 = new System.Windows.Forms.Label();
-            this.label_vol_data57 = new System.Windows.Forms.Label();
-            this.label344 = new System.Windows.Forms.Label();
-            this.label_vol_balance56 = new System.Windows.Forms.Label();
-            this.label346 = new System.Windows.Forms.Label();
-            this.label_vol_data56 = new System.Windows.Forms.Label();
-            this.label348 = new System.Windows.Forms.Label();
-            this.label_vol_balance55 = new System.Windows.Forms.Label();
-            this.label350 = new System.Windows.Forms.Label();
-            this.label_vol_data55 = new System.Windows.Forms.Label();
-            this.label352 = new System.Windows.Forms.Label();
-            this.label_vol_balance54 = new System.Windows.Forms.Label();
-            this.label354 = new System.Windows.Forms.Label();
-            this.label_vol_data54 = new System.Windows.Forms.Label();
-            this.label356 = new System.Windows.Forms.Label();
-            this.label_vol_balance53 = new System.Windows.Forms.Label();
-            this.label358 = new System.Windows.Forms.Label();
-            this.label_vol_data53 = new System.Windows.Forms.Label();
-            this.label360 = new System.Windows.Forms.Label();
-            this.label_vol_balance52 = new System.Windows.Forms.Label();
-            this.label362 = new System.Windows.Forms.Label();
-            this.label_vol_data52 = new System.Windows.Forms.Label();
-            this.label364 = new System.Windows.Forms.Label();
-            this.label_vol_balance51 = new System.Windows.Forms.Label();
-            this.label366 = new System.Windows.Forms.Label();
-            this.label_vol_data51 = new System.Windows.Forms.Label();
-            this.label368 = new System.Windows.Forms.Label();
-            this.label_vol_balance50 = new System.Windows.Forms.Label();
-            this.label370 = new System.Windows.Forms.Label();
-            this.label_vol_data50 = new System.Windows.Forms.Label();
-            this.label372 = new System.Windows.Forms.Label();
-            this.label_vol_balance49 = new System.Windows.Forms.Label();
-            this.label374 = new System.Windows.Forms.Label();
-            this.label_vol_data49 = new System.Windows.Forms.Label();
-            this.label376 = new System.Windows.Forms.Label();
-            this.label_vol_balance48 = new System.Windows.Forms.Label();
-            this.label382 = new System.Windows.Forms.Label();
-            this.label_vol_data48 = new System.Windows.Forms.Label();
-            this.label384 = new System.Windows.Forms.Label();
-            this.label_vol_balance47 = new System.Windows.Forms.Label();
-            this.label190 = new System.Windows.Forms.Label();
-            this.label_vol_data47 = new System.Windows.Forms.Label();
-            this.label192 = new System.Windows.Forms.Label();
-            this.label_vol_balance46 = new System.Windows.Forms.Label();
-            this.label186 = new System.Windows.Forms.Label();
-            this.label_vol_data46 = new System.Windows.Forms.Label();
-            this.label188 = new System.Windows.Forms.Label();
-            this.label_vol_balance45 = new System.Windows.Forms.Label();
-            this.label182 = new System.Windows.Forms.Label();
-            this.label_vol_data45 = new System.Windows.Forms.Label();
-            this.label184 = new System.Windows.Forms.Label();
-            this.label_vol_balance44 = new System.Windows.Forms.Label();
-            this.label178 = new System.Windows.Forms.Label();
-            this.label_vol_data44 = new System.Windows.Forms.Label();
-            this.label180 = new System.Windows.Forms.Label();
-            this.label_vol_balance43 = new System.Windows.Forms.Label();
-            this.label174 = new System.Windows.Forms.Label();
-            this.label_vol_data43 = new System.Windows.Forms.Label();
-            this.label176 = new System.Windows.Forms.Label();
-            this.label_vol_balance42 = new System.Windows.Forms.Label();
-            this.label170 = new System.Windows.Forms.Label();
-            this.label_vol_data42 = new System.Windows.Forms.Label();
-            this.label172 = new System.Windows.Forms.Label();
-            this.label_vol_balance41 = new System.Windows.Forms.Label();
-            this.label166 = new System.Windows.Forms.Label();
-            this.label_vol_data41 = new System.Windows.Forms.Label();
-            this.label168 = new System.Windows.Forms.Label();
-            this.label_vol_balance40 = new System.Windows.Forms.Label();
-            this.label162 = new System.Windows.Forms.Label();
-            this.label_vol_data40 = new System.Windows.Forms.Label();
-            this.label164 = new System.Windows.Forms.Label();
-            this.label_vol_balance23 = new System.Windows.Forms.Label();
-            this.label98 = new System.Windows.Forms.Label();
-            this.label_vol_data23 = new System.Windows.Forms.Label();
-            this.label100 = new System.Windows.Forms.Label();
-            this.label_vol_balance22 = new System.Windows.Forms.Label();
-            this.label94 = new System.Windows.Forms.Label();
-            this.label_vol_data22 = new System.Windows.Forms.Label();
-            this.label96 = new System.Windows.Forms.Label();
-            this.label_vol_balance21 = new System.Windows.Forms.Label();
-            this.label90 = new System.Windows.Forms.Label();
-            this.label_vol_data21 = new System.Windows.Forms.Label();
-            this.label92 = new System.Windows.Forms.Label();
-            this.label_vol_balance20 = new System.Windows.Forms.Label();
-            this.label86 = new System.Windows.Forms.Label();
-            this.label_vol_data20 = new System.Windows.Forms.Label();
-            this.label88 = new System.Windows.Forms.Label();
-            this.label_vol_balance39 = new System.Windows.Forms.Label();
-            this.label158 = new System.Windows.Forms.Label();
-            this.label_vol_data39 = new System.Windows.Forms.Label();
-            this.label160 = new System.Windows.Forms.Label();
-            this.label_vol_balance38 = new System.Windows.Forms.Label();
-            this.label154 = new System.Windows.Forms.Label();
-            this.label_vol_data38 = new System.Windows.Forms.Label();
-            this.label156 = new System.Windows.Forms.Label();
-            this.label_vol_balance37 = new System.Windows.Forms.Label();
-            this.label150 = new System.Windows.Forms.Label();
-            this.label_vol_data37 = new System.Windows.Forms.Label();
-            this.label152 = new System.Windows.Forms.Label();
-            this.label_vol_balance36 = new System.Windows.Forms.Label();
-            this.label146 = new System.Windows.Forms.Label();
-            this.label_vol_data36 = new System.Windows.Forms.Label();
-            this.label148 = new System.Windows.Forms.Label();
-            this.label_vol_balance35 = new System.Windows.Forms.Label();
-            this.label142 = new System.Windows.Forms.Label();
-            this.label_vol_data35 = new System.Windows.Forms.Label();
-            this.label144 = new System.Windows.Forms.Label();
-            this.label_vol_balance34 = new System.Windows.Forms.Label();
-            this.label138 = new System.Windows.Forms.Label();
-            this.label_vol_data34 = new System.Windows.Forms.Label();
-            this.label140 = new System.Windows.Forms.Label();
-            this.label_vol_balance33 = new System.Windows.Forms.Label();
-            this.label134 = new System.Windows.Forms.Label();
-            this.label_vol_data33 = new System.Windows.Forms.Label();
-            this.label136 = new System.Windows.Forms.Label();
-            this.label_vol_balance32 = new System.Windows.Forms.Label();
-            this.label130 = new System.Windows.Forms.Label();
-            this.label_vol_data32 = new System.Windows.Forms.Label();
-            this.label132 = new System.Windows.Forms.Label();
-            this.label_vol_balance31 = new System.Windows.Forms.Label();
-            this.label126 = new System.Windows.Forms.Label();
-            this.label_vol_data31 = new System.Windows.Forms.Label();
-            this.label128 = new System.Windows.Forms.Label();
-            this.label_vol_balance30 = new System.Windows.Forms.Label();
-            this.label122 = new System.Windows.Forms.Label();
-            this.label_vol_data30 = new System.Windows.Forms.Label();
-            this.label124 = new System.Windows.Forms.Label();
-            this.label_vol_balance29 = new System.Windows.Forms.Label();
-            this.label118 = new System.Windows.Forms.Label();
-            this.label_vol_data29 = new System.Windows.Forms.Label();
-            this.label120 = new System.Windows.Forms.Label();
-            this.label_vol_balance28 = new System.Windows.Forms.Label();
-            this.label114 = new System.Windows.Forms.Label();
-            this.label_vol_data28 = new System.Windows.Forms.Label();
-            this.label116 = new System.Windows.Forms.Label();
-            this.label_vol_balance27 = new System.Windows.Forms.Label();
-            this.label110 = new System.Windows.Forms.Label();
-            this.label_vol_data27 = new System.Windows.Forms.Label();
-            this.label112 = new System.Windows.Forms.Label();
-            this.label_vol_balance26 = new System.Windows.Forms.Label();
-            this.label106 = new System.Windows.Forms.Label();
-            this.label_vol_data26 = new System.Windows.Forms.Label();
-            this.label108 = new System.Windows.Forms.Label();
-            this.label_vol_balance25 = new System.Windows.Forms.Label();
-            this.label102 = new System.Windows.Forms.Label();
-            this.label_vol_data25 = new System.Windows.Forms.Label();
-            this.label104 = new System.Windows.Forms.Label();
-            this.label_vol_balance19 = new System.Windows.Forms.Label();
-            this.label82 = new System.Windows.Forms.Label();
-            this.label_vol_data19 = new System.Windows.Forms.Label();
-            this.label84 = new System.Windows.Forms.Label();
-            this.label_vol_balance18 = new System.Windows.Forms.Label();
-            this.label78 = new System.Windows.Forms.Label();
-            this.label_vol_data18 = new System.Windows.Forms.Label();
-            this.label80 = new System.Windows.Forms.Label();
-            this.label_vol_balance17 = new System.Windows.Forms.Label();
-            this.label74 = new System.Windows.Forms.Label();
-            this.label_vol_data17 = new System.Windows.Forms.Label();
-            this.label76 = new System.Windows.Forms.Label();
-            this.label_vol_balance16 = new System.Windows.Forms.Label();
-            this.label70 = new System.Windows.Forms.Label();
-            this.label_vol_data16 = new System.Windows.Forms.Label();
-            this.label72 = new System.Windows.Forms.Label();
-            this.label_vol_balance15 = new System.Windows.Forms.Label();
-            this.label66 = new System.Windows.Forms.Label();
-            this.label_vol_data15 = new System.Windows.Forms.Label();
-            this.label68 = new System.Windows.Forms.Label();
-            this.label_vol_balance14 = new System.Windows.Forms.Label();
-            this.label62 = new System.Windows.Forms.Label();
-            this.label_vol_data14 = new System.Windows.Forms.Label();
-            this.label64 = new System.Windows.Forms.Label();
-            this.label_vol_balance13 = new System.Windows.Forms.Label();
-            this.label58 = new System.Windows.Forms.Label();
-            this.label_vol_data13 = new System.Windows.Forms.Label();
-            this.label60 = new System.Windows.Forms.Label();
-            this.label_vol_balance12 = new System.Windows.Forms.Label();
-            this.label54 = new System.Windows.Forms.Label();
-            this.label_vol_data12 = new System.Windows.Forms.Label();
-            this.label56 = new System.Windows.Forms.Label();
-            this.label_vol_balance11 = new System.Windows.Forms.Label();
-            this.label50 = new System.Windows.Forms.Label();
-            this.label_vol_data11 = new System.Windows.Forms.Label();
-            this.label52 = new System.Windows.Forms.Label();
-            this.label_vol_balance10 = new System.Windows.Forms.Label();
-            this.label46 = new System.Windows.Forms.Label();
-            this.label_vol_data10 = new System.Windows.Forms.Label();
-            this.label48 = new System.Windows.Forms.Label();
-            this.label_vol_balance9 = new System.Windows.Forms.Label();
-            this.label42 = new System.Windows.Forms.Label();
-            this.label_vol_data9 = new System.Windows.Forms.Label();
-            this.label44 = new System.Windows.Forms.Label();
-            this.label_vol_balance8 = new System.Windows.Forms.Label();
-            this.label38 = new System.Windows.Forms.Label();
-            this.label_vol_data8 = new System.Windows.Forms.Label();
-            this.label40 = new System.Windows.Forms.Label();
-            this.label_vol_balance7 = new System.Windows.Forms.Label();
-            this.label34 = new System.Windows.Forms.Label();
-            this.label_vol_data7 = new System.Windows.Forms.Label();
-            this.label36 = new System.Windows.Forms.Label();
-            this.label_vol_balance6 = new System.Windows.Forms.Label();
-            this.label30 = new System.Windows.Forms.Label();
-            this.label_vol_data6 = new System.Windows.Forms.Label();
-            this.label32 = new System.Windows.Forms.Label();
-            this.label_vol_balance5 = new System.Windows.Forms.Label();
-            this.label26 = new System.Windows.Forms.Label();
-            this.label_vol_data5 = new System.Windows.Forms.Label();
-            this.label28 = new System.Windows.Forms.Label();
-            this.label_vol_balance4 = new System.Windows.Forms.Label();
-            this.label22 = new System.Windows.Forms.Label();
-            this.label_vol_data4 = new System.Windows.Forms.Label();
-            this.label24 = new System.Windows.Forms.Label();
-            this.label_vol_balance3 = new System.Windows.Forms.Label();
-            this.label18 = new System.Windows.Forms.Label();
-            this.label_vol_data3 = new System.Windows.Forms.Label();
-            this.label20 = new System.Windows.Forms.Label();
-            this.label_vol_balance2 = new System.Windows.Forms.Label();
-            this.label14 = new System.Windows.Forms.Label();
-            this.label_vol_data2 = new System.Windows.Forms.Label();
-            this.label16 = new System.Windows.Forms.Label();
-            this.label_vol_balance1 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
-            this.label_vol_data1 = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
-            this.label_vol_balance24 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label_vol_data24 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label_vol_balance0 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label_vol_data0 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.cell_vol96_143 = new System.Windows.Forms.TabPage();
-            this.label21 = new System.Windows.Forms.Label();
-            this.label_vol_balance139 = new System.Windows.Forms.Label();
-            this.label35 = new System.Windows.Forms.Label();
-            this.label_vol_data139 = new System.Windows.Forms.Label();
-            this.label39 = new System.Windows.Forms.Label();
-            this.label_vol_balance138 = new System.Windows.Forms.Label();
-            this.label43 = new System.Windows.Forms.Label();
-            this.label_vol_data138 = new System.Windows.Forms.Label();
-            this.label47 = new System.Windows.Forms.Label();
-            this.label_vol_balance137 = new System.Windows.Forms.Label();
-            this.label51 = new System.Windows.Forms.Label();
-            this.label_vol_data137 = new System.Windows.Forms.Label();
-            this.label55 = new System.Windows.Forms.Label();
-            this.label_vol_balance136 = new System.Windows.Forms.Label();
-            this.label59 = new System.Windows.Forms.Label();
-            this.label_vol_data136 = new System.Windows.Forms.Label();
-            this.label63 = new System.Windows.Forms.Label();
-            this.label_vol_balance135 = new System.Windows.Forms.Label();
-            this.label67 = new System.Windows.Forms.Label();
-            this.label_vol_data135 = new System.Windows.Forms.Label();
-            this.label71 = new System.Windows.Forms.Label();
-            this.label_vol_balance134 = new System.Windows.Forms.Label();
-            this.label75 = new System.Windows.Forms.Label();
-            this.label_vol_data134 = new System.Windows.Forms.Label();
-            this.label79 = new System.Windows.Forms.Label();
-            this.label_vol_balance133 = new System.Windows.Forms.Label();
-            this.label83 = new System.Windows.Forms.Label();
-            this.label_vol_data133 = new System.Windows.Forms.Label();
-            this.label87 = new System.Windows.Forms.Label();
-            this.label_vol_balance132 = new System.Windows.Forms.Label();
-            this.label91 = new System.Windows.Forms.Label();
-            this.label_vol_data132 = new System.Windows.Forms.Label();
-            this.label95 = new System.Windows.Forms.Label();
-            this.label_vol_balance131 = new System.Windows.Forms.Label();
-            this.label99 = new System.Windows.Forms.Label();
-            this.label_vol_data131 = new System.Windows.Forms.Label();
-            this.label103 = new System.Windows.Forms.Label();
-            this.label_vol_balance130 = new System.Windows.Forms.Label();
-            this.label107 = new System.Windows.Forms.Label();
-            this.label_vol_data130 = new System.Windows.Forms.Label();
-            this.label111 = new System.Windows.Forms.Label();
-            this.label_vol_balance129 = new System.Windows.Forms.Label();
-            this.label115 = new System.Windows.Forms.Label();
-            this.label_vol_data129 = new System.Windows.Forms.Label();
-            this.label119 = new System.Windows.Forms.Label();
-            this.label_vol_balance128 = new System.Windows.Forms.Label();
-            this.label123 = new System.Windows.Forms.Label();
-            this.label_vol_data128 = new System.Windows.Forms.Label();
-            this.label127 = new System.Windows.Forms.Label();
-            this.label_vol_balance127 = new System.Windows.Forms.Label();
-            this.label131 = new System.Windows.Forms.Label();
-            this.label_vol_data127 = new System.Windows.Forms.Label();
-            this.label135 = new System.Windows.Forms.Label();
-            this.label_vol_balance126 = new System.Windows.Forms.Label();
-            this.label139 = new System.Windows.Forms.Label();
-            this.label_vol_data126 = new System.Windows.Forms.Label();
-            this.label143 = new System.Windows.Forms.Label();
-            this.label_vol_balance125 = new System.Windows.Forms.Label();
-            this.label147 = new System.Windows.Forms.Label();
-            this.label_vol_data125 = new System.Windows.Forms.Label();
-            this.label151 = new System.Windows.Forms.Label();
-            this.label_vol_balance124 = new System.Windows.Forms.Label();
-            this.label155 = new System.Windows.Forms.Label();
-            this.label_vol_data124 = new System.Windows.Forms.Label();
-            this.label159 = new System.Windows.Forms.Label();
-            this.label_vol_balance123 = new System.Windows.Forms.Label();
-            this.label163 = new System.Windows.Forms.Label();
-            this.label_vol_data123 = new System.Windows.Forms.Label();
-            this.label167 = new System.Windows.Forms.Label();
-            this.label_vol_balance122 = new System.Windows.Forms.Label();
-            this.label171 = new System.Windows.Forms.Label();
-            this.label_vol_data122 = new System.Windows.Forms.Label();
-            this.label175 = new System.Windows.Forms.Label();
-            this.label_vol_balance121 = new System.Windows.Forms.Label();
-            this.label179 = new System.Windows.Forms.Label();
-            this.label_vol_data121 = new System.Windows.Forms.Label();
-            this.label183 = new System.Windows.Forms.Label();
-            this.label_vol_balance120 = new System.Windows.Forms.Label();
-            this.label371 = new System.Windows.Forms.Label();
-            this.label_vol_data120 = new System.Windows.Forms.Label();
-            this.label375 = new System.Windows.Forms.Label();
             this.tabPage1 = new System.Windows.Forms.TabPage();
-            this.label_vol_balance143 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label_vol_data143 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label_vol_balance142 = new System.Windows.Forms.Label();
-            this.label11 = new System.Windows.Forms.Label();
-            this.label_vol_data142 = new System.Windows.Forms.Label();
-            this.label15 = new System.Windows.Forms.Label();
-            this.label_vol_balance141 = new System.Windows.Forms.Label();
-            this.label19 = new System.Windows.Forms.Label();
-            this.label_vol_data141 = new System.Windows.Forms.Label();
-            this.label23 = new System.Windows.Forms.Label();
-            this.label_vol_balance140 = new System.Windows.Forms.Label();
-            this.label27 = new System.Windows.Forms.Label();
-            this.label_vol_data140 = new System.Windows.Forms.Label();
             this.label31 = new System.Windows.Forms.Label();
-            this.cell_vol48_95.SuspendLayout();
-            this.tabControl1.SuspendLayout();
-            this.cell_vol0_47.SuspendLayout();
-            this.cell_vol96_143.SuspendLayout();
+            this.label_vol_data140 = new System.Windows.Forms.Label();
+            this.label27 = new System.Windows.Forms.Label();
+            this.label_vol_balance140 = new System.Windows.Forms.Label();
+            this.label23 = new System.Windows.Forms.Label();
+            this.label_vol_data141 = new System.Windows.Forms.Label();
+            this.label19 = new System.Windows.Forms.Label();
+            this.label_vol_balance141 = new System.Windows.Forms.Label();
+            this.label15 = new System.Windows.Forms.Label();
+            this.label_vol_data142 = new System.Windows.Forms.Label();
+            this.label11 = new System.Windows.Forms.Label();
+            this.label_vol_balance142 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label_vol_data143 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label_vol_balance143 = new System.Windows.Forms.Label();
+            this.cell_vol96_143 = new System.Windows.Forms.TabPage();
+            this.label375 = new System.Windows.Forms.Label();
+            this.label_vol_data120 = new System.Windows.Forms.Label();
+            this.label371 = new System.Windows.Forms.Label();
+            this.label_vol_balance120 = new System.Windows.Forms.Label();
+            this.label183 = new System.Windows.Forms.Label();
+            this.label_vol_data121 = new System.Windows.Forms.Label();
+            this.label179 = new System.Windows.Forms.Label();
+            this.label_vol_balance121 = new System.Windows.Forms.Label();
+            this.label175 = new System.Windows.Forms.Label();
+            this.label_vol_data122 = new System.Windows.Forms.Label();
+            this.label171 = new System.Windows.Forms.Label();
+            this.label_vol_balance122 = new System.Windows.Forms.Label();
+            this.label167 = new System.Windows.Forms.Label();
+            this.label_vol_data123 = new System.Windows.Forms.Label();
+            this.label163 = new System.Windows.Forms.Label();
+            this.label_vol_balance123 = new System.Windows.Forms.Label();
+            this.label159 = new System.Windows.Forms.Label();
+            this.label_vol_data124 = new System.Windows.Forms.Label();
+            this.label155 = new System.Windows.Forms.Label();
+            this.label_vol_balance124 = new System.Windows.Forms.Label();
+            this.label151 = new System.Windows.Forms.Label();
+            this.label_vol_data125 = new System.Windows.Forms.Label();
+            this.label147 = new System.Windows.Forms.Label();
+            this.label_vol_balance125 = new System.Windows.Forms.Label();
+            this.label143 = new System.Windows.Forms.Label();
+            this.label_vol_data126 = new System.Windows.Forms.Label();
+            this.label139 = new System.Windows.Forms.Label();
+            this.label_vol_balance126 = new System.Windows.Forms.Label();
+            this.label135 = new System.Windows.Forms.Label();
+            this.label_vol_data127 = new System.Windows.Forms.Label();
+            this.label131 = new System.Windows.Forms.Label();
+            this.label_vol_balance127 = new System.Windows.Forms.Label();
+            this.label127 = new System.Windows.Forms.Label();
+            this.label_vol_data128 = new System.Windows.Forms.Label();
+            this.label123 = new System.Windows.Forms.Label();
+            this.label_vol_balance128 = new System.Windows.Forms.Label();
+            this.label119 = new System.Windows.Forms.Label();
+            this.label_vol_data129 = new System.Windows.Forms.Label();
+            this.label115 = new System.Windows.Forms.Label();
+            this.label_vol_balance129 = new System.Windows.Forms.Label();
+            this.label111 = new System.Windows.Forms.Label();
+            this.label_vol_data130 = new System.Windows.Forms.Label();
+            this.label107 = new System.Windows.Forms.Label();
+            this.label_vol_balance130 = new System.Windows.Forms.Label();
+            this.label103 = new System.Windows.Forms.Label();
+            this.label_vol_data131 = new System.Windows.Forms.Label();
+            this.label99 = new System.Windows.Forms.Label();
+            this.label_vol_balance131 = new System.Windows.Forms.Label();
+            this.label95 = new System.Windows.Forms.Label();
+            this.label_vol_data132 = new System.Windows.Forms.Label();
+            this.label91 = new System.Windows.Forms.Label();
+            this.label_vol_balance132 = new System.Windows.Forms.Label();
+            this.label87 = new System.Windows.Forms.Label();
+            this.label_vol_data133 = new System.Windows.Forms.Label();
+            this.label83 = new System.Windows.Forms.Label();
+            this.label_vol_balance133 = new System.Windows.Forms.Label();
+            this.label79 = new System.Windows.Forms.Label();
+            this.label_vol_data134 = new System.Windows.Forms.Label();
+            this.label75 = new System.Windows.Forms.Label();
+            this.label_vol_balance134 = new System.Windows.Forms.Label();
+            this.label71 = new System.Windows.Forms.Label();
+            this.label_vol_data135 = new System.Windows.Forms.Label();
+            this.label67 = new System.Windows.Forms.Label();
+            this.label_vol_balance135 = new System.Windows.Forms.Label();
+            this.label63 = new System.Windows.Forms.Label();
+            this.label_vol_data136 = new System.Windows.Forms.Label();
+            this.label59 = new System.Windows.Forms.Label();
+            this.label_vol_balance136 = new System.Windows.Forms.Label();
+            this.label55 = new System.Windows.Forms.Label();
+            this.label_vol_data137 = new System.Windows.Forms.Label();
+            this.label51 = new System.Windows.Forms.Label();
+            this.label_vol_balance137 = new System.Windows.Forms.Label();
+            this.label47 = new System.Windows.Forms.Label();
+            this.label_vol_data138 = new System.Windows.Forms.Label();
+            this.label43 = new System.Windows.Forms.Label();
+            this.label_vol_balance138 = new System.Windows.Forms.Label();
+            this.label39 = new System.Windows.Forms.Label();
+            this.label_vol_data139 = new System.Windows.Forms.Label();
+            this.label35 = new System.Windows.Forms.Label();
+            this.label_vol_balance139 = new System.Windows.Forms.Label();
+            this.label21 = new System.Windows.Forms.Label();
+            this.cell_vol48_95 = new System.Windows.Forms.TabPage();
+            this.label380 = new System.Windows.Forms.Label();
+            this.label_vol_data72 = new System.Windows.Forms.Label();
+            this.label378 = new System.Windows.Forms.Label();
+            this.label_vol_balance72 = new System.Windows.Forms.Label();
+            this.label332 = new System.Windows.Forms.Label();
+            this.label_vol_data60 = new System.Windows.Forms.Label();
+            this.label330 = new System.Windows.Forms.Label();
+            this.label_vol_balance60 = new System.Windows.Forms.Label();
+            this.label328 = new System.Windows.Forms.Label();
+            this.label_vol_data61 = new System.Windows.Forms.Label();
+            this.label326 = new System.Windows.Forms.Label();
+            this.label_vol_balance61 = new System.Windows.Forms.Label();
+            this.label324 = new System.Windows.Forms.Label();
+            this.label_vol_data62 = new System.Windows.Forms.Label();
+            this.label322 = new System.Windows.Forms.Label();
+            this.label_vol_balance62 = new System.Windows.Forms.Label();
+            this.label320 = new System.Windows.Forms.Label();
+            this.label_vol_data63 = new System.Windows.Forms.Label();
+            this.label318 = new System.Windows.Forms.Label();
+            this.label_vol_balance63 = new System.Windows.Forms.Label();
+            this.label316 = new System.Windows.Forms.Label();
+            this.label_vol_data64 = new System.Windows.Forms.Label();
+            this.label314 = new System.Windows.Forms.Label();
+            this.label_vol_balance64 = new System.Windows.Forms.Label();
+            this.label312 = new System.Windows.Forms.Label();
+            this.label_vol_data65 = new System.Windows.Forms.Label();
+            this.label310 = new System.Windows.Forms.Label();
+            this.label_vol_balance65 = new System.Windows.Forms.Label();
+            this.label308 = new System.Windows.Forms.Label();
+            this.label_vol_data66 = new System.Windows.Forms.Label();
+            this.label306 = new System.Windows.Forms.Label();
+            this.label_vol_balance66 = new System.Windows.Forms.Label();
+            this.label304 = new System.Windows.Forms.Label();
+            this.label_vol_data67 = new System.Windows.Forms.Label();
+            this.label302 = new System.Windows.Forms.Label();
+            this.label_vol_balance67 = new System.Windows.Forms.Label();
+            this.label300 = new System.Windows.Forms.Label();
+            this.label_vol_data68 = new System.Windows.Forms.Label();
+            this.label298 = new System.Windows.Forms.Label();
+            this.label_vol_balance68 = new System.Windows.Forms.Label();
+            this.label296 = new System.Windows.Forms.Label();
+            this.label_vol_data69 = new System.Windows.Forms.Label();
+            this.label294 = new System.Windows.Forms.Label();
+            this.label_vol_balance69 = new System.Windows.Forms.Label();
+            this.label292 = new System.Windows.Forms.Label();
+            this.label_vol_data70 = new System.Windows.Forms.Label();
+            this.label290 = new System.Windows.Forms.Label();
+            this.label_vol_balance70 = new System.Windows.Forms.Label();
+            this.label288 = new System.Windows.Forms.Label();
+            this.label_vol_data71 = new System.Windows.Forms.Label();
+            this.label286 = new System.Windows.Forms.Label();
+            this.label_vol_balance71 = new System.Windows.Forms.Label();
+            this.label284 = new System.Windows.Forms.Label();
+            this.label_vol_data73 = new System.Windows.Forms.Label();
+            this.label282 = new System.Windows.Forms.Label();
+            this.label_vol_balance73 = new System.Windows.Forms.Label();
+            this.label280 = new System.Windows.Forms.Label();
+            this.label_vol_data74 = new System.Windows.Forms.Label();
+            this.label278 = new System.Windows.Forms.Label();
+            this.label_vol_balance74 = new System.Windows.Forms.Label();
+            this.label276 = new System.Windows.Forms.Label();
+            this.label_vol_data75 = new System.Windows.Forms.Label();
+            this.label274 = new System.Windows.Forms.Label();
+            this.label_vol_balance75 = new System.Windows.Forms.Label();
+            this.label272 = new System.Windows.Forms.Label();
+            this.label_vol_data76 = new System.Windows.Forms.Label();
+            this.label270 = new System.Windows.Forms.Label();
+            this.label_vol_balance76 = new System.Windows.Forms.Label();
+            this.label268 = new System.Windows.Forms.Label();
+            this.label_vol_data77 = new System.Windows.Forms.Label();
+            this.label266 = new System.Windows.Forms.Label();
+            this.label_vol_balance77 = new System.Windows.Forms.Label();
+            this.label264 = new System.Windows.Forms.Label();
+            this.label_vol_data78 = new System.Windows.Forms.Label();
+            this.label262 = new System.Windows.Forms.Label();
+            this.label_vol_balance78 = new System.Windows.Forms.Label();
+            this.label260 = new System.Windows.Forms.Label();
+            this.label_vol_data79 = new System.Windows.Forms.Label();
+            this.label258 = new System.Windows.Forms.Label();
+            this.label_vol_balance79 = new System.Windows.Forms.Label();
+            this.label256 = new System.Windows.Forms.Label();
+            this.label_vol_data80 = new System.Windows.Forms.Label();
+            this.label254 = new System.Windows.Forms.Label();
+            this.label_vol_balance80 = new System.Windows.Forms.Label();
+            this.label252 = new System.Windows.Forms.Label();
+            this.label_vol_data81 = new System.Windows.Forms.Label();
+            this.label250 = new System.Windows.Forms.Label();
+            this.label_vol_balance81 = new System.Windows.Forms.Label();
+            this.label248 = new System.Windows.Forms.Label();
+            this.label_vol_data82 = new System.Windows.Forms.Label();
+            this.label246 = new System.Windows.Forms.Label();
+            this.label_vol_balance82 = new System.Windows.Forms.Label();
+            this.label244 = new System.Windows.Forms.Label();
+            this.label_vol_data83 = new System.Windows.Forms.Label();
+            this.label242 = new System.Windows.Forms.Label();
+            this.label_vol_balance83 = new System.Windows.Forms.Label();
+            this.label240 = new System.Windows.Forms.Label();
+            this.label_vol_data84 = new System.Windows.Forms.Label();
+            this.label238 = new System.Windows.Forms.Label();
+            this.label_vol_balance84 = new System.Windows.Forms.Label();
+            this.label236 = new System.Windows.Forms.Label();
+            this.label_vol_data85 = new System.Windows.Forms.Label();
+            this.label234 = new System.Windows.Forms.Label();
+            this.label_vol_balance85 = new System.Windows.Forms.Label();
+            this.label232 = new System.Windows.Forms.Label();
+            this.label_vol_data86 = new System.Windows.Forms.Label();
+            this.label230 = new System.Windows.Forms.Label();
+            this.label_vol_balance86 = new System.Windows.Forms.Label();
+            this.label228 = new System.Windows.Forms.Label();
+            this.label_vol_data87 = new System.Windows.Forms.Label();
+            this.label226 = new System.Windows.Forms.Label();
+            this.label_vol_balance87 = new System.Windows.Forms.Label();
+            this.label224 = new System.Windows.Forms.Label();
+            this.label_vol_data88 = new System.Windows.Forms.Label();
+            this.label222 = new System.Windows.Forms.Label();
+            this.label_vol_balance88 = new System.Windows.Forms.Label();
+            this.label220 = new System.Windows.Forms.Label();
+            this.label_vol_data89 = new System.Windows.Forms.Label();
+            this.label218 = new System.Windows.Forms.Label();
+            this.label_vol_balance89 = new System.Windows.Forms.Label();
+            this.label216 = new System.Windows.Forms.Label();
+            this.label_vol_data90 = new System.Windows.Forms.Label();
+            this.label214 = new System.Windows.Forms.Label();
+            this.label_vol_balance90 = new System.Windows.Forms.Label();
+            this.label212 = new System.Windows.Forms.Label();
+            this.label_vol_data91 = new System.Windows.Forms.Label();
+            this.label210 = new System.Windows.Forms.Label();
+            this.label_vol_balance91 = new System.Windows.Forms.Label();
+            this.label208 = new System.Windows.Forms.Label();
+            this.label_vol_data92 = new System.Windows.Forms.Label();
+            this.label206 = new System.Windows.Forms.Label();
+            this.label_vol_balance92 = new System.Windows.Forms.Label();
+            this.label204 = new System.Windows.Forms.Label();
+            this.label_vol_data93 = new System.Windows.Forms.Label();
+            this.label202 = new System.Windows.Forms.Label();
+            this.label_vol_balance93 = new System.Windows.Forms.Label();
+            this.label200 = new System.Windows.Forms.Label();
+            this.label_vol_data94 = new System.Windows.Forms.Label();
+            this.label198 = new System.Windows.Forms.Label();
+            this.label_vol_balance94 = new System.Windows.Forms.Label();
+            this.label196 = new System.Windows.Forms.Label();
+            this.label_vol_data95 = new System.Windows.Forms.Label();
+            this.label194 = new System.Windows.Forms.Label();
+            this.label_vol_balance95 = new System.Windows.Forms.Label();
+            this.label383 = new System.Windows.Forms.Label();
+            this.label_vol_data96 = new System.Windows.Forms.Label();
+            this.label379 = new System.Windows.Forms.Label();
+            this.label_vol_balance96 = new System.Windows.Forms.Label();
+            this.label367 = new System.Windows.Forms.Label();
+            this.label_vol_data97 = new System.Windows.Forms.Label();
+            this.label363 = new System.Windows.Forms.Label();
+            this.label_vol_balance97 = new System.Windows.Forms.Label();
+            this.label359 = new System.Windows.Forms.Label();
+            this.label_vol_data98 = new System.Windows.Forms.Label();
+            this.label355 = new System.Windows.Forms.Label();
+            this.label_vol_balance98 = new System.Windows.Forms.Label();
+            this.label351 = new System.Windows.Forms.Label();
+            this.label_vol_data99 = new System.Windows.Forms.Label();
+            this.label347 = new System.Windows.Forms.Label();
+            this.label_vol_balance99 = new System.Windows.Forms.Label();
+            this.label343 = new System.Windows.Forms.Label();
+            this.label_vol_data100 = new System.Windows.Forms.Label();
+            this.label339 = new System.Windows.Forms.Label();
+            this.label_vol_balance100 = new System.Windows.Forms.Label();
+            this.label335 = new System.Windows.Forms.Label();
+            this.label_vol_data101 = new System.Windows.Forms.Label();
+            this.label331 = new System.Windows.Forms.Label();
+            this.label_vol_balance101 = new System.Windows.Forms.Label();
+            this.label327 = new System.Windows.Forms.Label();
+            this.label_vol_data102 = new System.Windows.Forms.Label();
+            this.label323 = new System.Windows.Forms.Label();
+            this.label_vol_balance102 = new System.Windows.Forms.Label();
+            this.label319 = new System.Windows.Forms.Label();
+            this.label_vol_data103 = new System.Windows.Forms.Label();
+            this.label315 = new System.Windows.Forms.Label();
+            this.label_vol_balance103 = new System.Windows.Forms.Label();
+            this.label311 = new System.Windows.Forms.Label();
+            this.label_vol_data104 = new System.Windows.Forms.Label();
+            this.label307 = new System.Windows.Forms.Label();
+            this.label_vol_balance104 = new System.Windows.Forms.Label();
+            this.label303 = new System.Windows.Forms.Label();
+            this.label_vol_data105 = new System.Windows.Forms.Label();
+            this.label299 = new System.Windows.Forms.Label();
+            this.label_vol_balance105 = new System.Windows.Forms.Label();
+            this.label295 = new System.Windows.Forms.Label();
+            this.label_vol_data106 = new System.Windows.Forms.Label();
+            this.label291 = new System.Windows.Forms.Label();
+            this.label_vol_balance106 = new System.Windows.Forms.Label();
+            this.label287 = new System.Windows.Forms.Label();
+            this.label_vol_data107 = new System.Windows.Forms.Label();
+            this.label283 = new System.Windows.Forms.Label();
+            this.label_vol_balance107 = new System.Windows.Forms.Label();
+            this.label279 = new System.Windows.Forms.Label();
+            this.label_vol_data108 = new System.Windows.Forms.Label();
+            this.label275 = new System.Windows.Forms.Label();
+            this.label_vol_balance108 = new System.Windows.Forms.Label();
+            this.label271 = new System.Windows.Forms.Label();
+            this.label_vol_data109 = new System.Windows.Forms.Label();
+            this.label267 = new System.Windows.Forms.Label();
+            this.label_vol_balance109 = new System.Windows.Forms.Label();
+            this.label263 = new System.Windows.Forms.Label();
+            this.label_vol_data110 = new System.Windows.Forms.Label();
+            this.label259 = new System.Windows.Forms.Label();
+            this.label_vol_balance110 = new System.Windows.Forms.Label();
+            this.label255 = new System.Windows.Forms.Label();
+            this.label_vol_data111 = new System.Windows.Forms.Label();
+            this.label251 = new System.Windows.Forms.Label();
+            this.label_vol_balance111 = new System.Windows.Forms.Label();
+            this.label247 = new System.Windows.Forms.Label();
+            this.label_vol_data112 = new System.Windows.Forms.Label();
+            this.label243 = new System.Windows.Forms.Label();
+            this.label_vol_balance112 = new System.Windows.Forms.Label();
+            this.label239 = new System.Windows.Forms.Label();
+            this.label_vol_data113 = new System.Windows.Forms.Label();
+            this.label235 = new System.Windows.Forms.Label();
+            this.label_vol_balance113 = new System.Windows.Forms.Label();
+            this.label231 = new System.Windows.Forms.Label();
+            this.label_vol_data114 = new System.Windows.Forms.Label();
+            this.label227 = new System.Windows.Forms.Label();
+            this.label_vol_balance114 = new System.Windows.Forms.Label();
+            this.label223 = new System.Windows.Forms.Label();
+            this.label_vol_data115 = new System.Windows.Forms.Label();
+            this.label219 = new System.Windows.Forms.Label();
+            this.label_vol_balance115 = new System.Windows.Forms.Label();
+            this.label215 = new System.Windows.Forms.Label();
+            this.label_vol_data116 = new System.Windows.Forms.Label();
+            this.label211 = new System.Windows.Forms.Label();
+            this.label_vol_balance116 = new System.Windows.Forms.Label();
+            this.label207 = new System.Windows.Forms.Label();
+            this.label_vol_data117 = new System.Windows.Forms.Label();
+            this.label203 = new System.Windows.Forms.Label();
+            this.label_vol_balance117 = new System.Windows.Forms.Label();
+            this.label199 = new System.Windows.Forms.Label();
+            this.label_vol_data118 = new System.Windows.Forms.Label();
+            this.label195 = new System.Windows.Forms.Label();
+            this.label_vol_balance118 = new System.Windows.Forms.Label();
+            this.label191 = new System.Windows.Forms.Label();
+            this.label_vol_data119 = new System.Windows.Forms.Label();
+            this.label187 = new System.Windows.Forms.Label();
+            this.label_vol_balance119 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label13 = new System.Windows.Forms.Label();
+            this.label17 = new System.Windows.Forms.Label();
+            this.cell_vol0_47 = new System.Windows.Forms.TabPage();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label_vol_data0 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label_vol_balance0 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label_vol_data24 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label_vol_balance24 = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.label_vol_data1 = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
+            this.label_vol_balance1 = new System.Windows.Forms.Label();
+            this.label16 = new System.Windows.Forms.Label();
+            this.label_vol_data2 = new System.Windows.Forms.Label();
+            this.label14 = new System.Windows.Forms.Label();
+            this.label_vol_balance2 = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
+            this.label_vol_data3 = new System.Windows.Forms.Label();
+            this.label18 = new System.Windows.Forms.Label();
+            this.label_vol_balance3 = new System.Windows.Forms.Label();
+            this.label24 = new System.Windows.Forms.Label();
+            this.label_vol_data4 = new System.Windows.Forms.Label();
+            this.label22 = new System.Windows.Forms.Label();
+            this.label_vol_balance4 = new System.Windows.Forms.Label();
+            this.label28 = new System.Windows.Forms.Label();
+            this.label_vol_data5 = new System.Windows.Forms.Label();
+            this.label26 = new System.Windows.Forms.Label();
+            this.label_vol_balance5 = new System.Windows.Forms.Label();
+            this.label32 = new System.Windows.Forms.Label();
+            this.label_vol_data6 = new System.Windows.Forms.Label();
+            this.label30 = new System.Windows.Forms.Label();
+            this.label_vol_balance6 = new System.Windows.Forms.Label();
+            this.label36 = new System.Windows.Forms.Label();
+            this.label_vol_data7 = new System.Windows.Forms.Label();
+            this.label34 = new System.Windows.Forms.Label();
+            this.label_vol_balance7 = new System.Windows.Forms.Label();
+            this.label40 = new System.Windows.Forms.Label();
+            this.label_vol_data8 = new System.Windows.Forms.Label();
+            this.label38 = new System.Windows.Forms.Label();
+            this.label_vol_balance8 = new System.Windows.Forms.Label();
+            this.label44 = new System.Windows.Forms.Label();
+            this.label_vol_data9 = new System.Windows.Forms.Label();
+            this.label42 = new System.Windows.Forms.Label();
+            this.label_vol_balance9 = new System.Windows.Forms.Label();
+            this.label48 = new System.Windows.Forms.Label();
+            this.label_vol_data10 = new System.Windows.Forms.Label();
+            this.label46 = new System.Windows.Forms.Label();
+            this.label_vol_balance10 = new System.Windows.Forms.Label();
+            this.label52 = new System.Windows.Forms.Label();
+            this.label_vol_data11 = new System.Windows.Forms.Label();
+            this.label50 = new System.Windows.Forms.Label();
+            this.label_vol_balance11 = new System.Windows.Forms.Label();
+            this.label56 = new System.Windows.Forms.Label();
+            this.label_vol_data12 = new System.Windows.Forms.Label();
+            this.label54 = new System.Windows.Forms.Label();
+            this.label_vol_balance12 = new System.Windows.Forms.Label();
+            this.label60 = new System.Windows.Forms.Label();
+            this.label_vol_data13 = new System.Windows.Forms.Label();
+            this.label58 = new System.Windows.Forms.Label();
+            this.label_vol_balance13 = new System.Windows.Forms.Label();
+            this.label64 = new System.Windows.Forms.Label();
+            this.label_vol_data14 = new System.Windows.Forms.Label();
+            this.label62 = new System.Windows.Forms.Label();
+            this.label_vol_balance14 = new System.Windows.Forms.Label();
+            this.label68 = new System.Windows.Forms.Label();
+            this.label_vol_data15 = new System.Windows.Forms.Label();
+            this.label66 = new System.Windows.Forms.Label();
+            this.label_vol_balance15 = new System.Windows.Forms.Label();
+            this.label72 = new System.Windows.Forms.Label();
+            this.label_vol_data16 = new System.Windows.Forms.Label();
+            this.label70 = new System.Windows.Forms.Label();
+            this.label_vol_balance16 = new System.Windows.Forms.Label();
+            this.label76 = new System.Windows.Forms.Label();
+            this.label_vol_data17 = new System.Windows.Forms.Label();
+            this.label74 = new System.Windows.Forms.Label();
+            this.label_vol_balance17 = new System.Windows.Forms.Label();
+            this.label80 = new System.Windows.Forms.Label();
+            this.label_vol_data18 = new System.Windows.Forms.Label();
+            this.label78 = new System.Windows.Forms.Label();
+            this.label_vol_balance18 = new System.Windows.Forms.Label();
+            this.label84 = new System.Windows.Forms.Label();
+            this.label_vol_data19 = new System.Windows.Forms.Label();
+            this.label82 = new System.Windows.Forms.Label();
+            this.label_vol_balance19 = new System.Windows.Forms.Label();
+            this.label104 = new System.Windows.Forms.Label();
+            this.label_vol_data25 = new System.Windows.Forms.Label();
+            this.label102 = new System.Windows.Forms.Label();
+            this.label_vol_balance25 = new System.Windows.Forms.Label();
+            this.label108 = new System.Windows.Forms.Label();
+            this.label_vol_data26 = new System.Windows.Forms.Label();
+            this.label106 = new System.Windows.Forms.Label();
+            this.label_vol_balance26 = new System.Windows.Forms.Label();
+            this.label112 = new System.Windows.Forms.Label();
+            this.label_vol_data27 = new System.Windows.Forms.Label();
+            this.label110 = new System.Windows.Forms.Label();
+            this.label_vol_balance27 = new System.Windows.Forms.Label();
+            this.label116 = new System.Windows.Forms.Label();
+            this.label_vol_data28 = new System.Windows.Forms.Label();
+            this.label114 = new System.Windows.Forms.Label();
+            this.label_vol_balance28 = new System.Windows.Forms.Label();
+            this.label120 = new System.Windows.Forms.Label();
+            this.label_vol_data29 = new System.Windows.Forms.Label();
+            this.label118 = new System.Windows.Forms.Label();
+            this.label_vol_balance29 = new System.Windows.Forms.Label();
+            this.label124 = new System.Windows.Forms.Label();
+            this.label_vol_data30 = new System.Windows.Forms.Label();
+            this.label122 = new System.Windows.Forms.Label();
+            this.label_vol_balance30 = new System.Windows.Forms.Label();
+            this.label128 = new System.Windows.Forms.Label();
+            this.label_vol_data31 = new System.Windows.Forms.Label();
+            this.label126 = new System.Windows.Forms.Label();
+            this.label_vol_balance31 = new System.Windows.Forms.Label();
+            this.label132 = new System.Windows.Forms.Label();
+            this.label_vol_data32 = new System.Windows.Forms.Label();
+            this.label130 = new System.Windows.Forms.Label();
+            this.label_vol_balance32 = new System.Windows.Forms.Label();
+            this.label136 = new System.Windows.Forms.Label();
+            this.label_vol_data33 = new System.Windows.Forms.Label();
+            this.label134 = new System.Windows.Forms.Label();
+            this.label_vol_balance33 = new System.Windows.Forms.Label();
+            this.label140 = new System.Windows.Forms.Label();
+            this.label_vol_data34 = new System.Windows.Forms.Label();
+            this.label138 = new System.Windows.Forms.Label();
+            this.label_vol_balance34 = new System.Windows.Forms.Label();
+            this.label144 = new System.Windows.Forms.Label();
+            this.label_vol_data35 = new System.Windows.Forms.Label();
+            this.label142 = new System.Windows.Forms.Label();
+            this.label_vol_balance35 = new System.Windows.Forms.Label();
+            this.label148 = new System.Windows.Forms.Label();
+            this.label_vol_data36 = new System.Windows.Forms.Label();
+            this.label146 = new System.Windows.Forms.Label();
+            this.label_vol_balance36 = new System.Windows.Forms.Label();
+            this.label152 = new System.Windows.Forms.Label();
+            this.label_vol_data37 = new System.Windows.Forms.Label();
+            this.label150 = new System.Windows.Forms.Label();
+            this.label_vol_balance37 = new System.Windows.Forms.Label();
+            this.label156 = new System.Windows.Forms.Label();
+            this.label_vol_data38 = new System.Windows.Forms.Label();
+            this.label154 = new System.Windows.Forms.Label();
+            this.label_vol_balance38 = new System.Windows.Forms.Label();
+            this.label160 = new System.Windows.Forms.Label();
+            this.label_vol_data39 = new System.Windows.Forms.Label();
+            this.label158 = new System.Windows.Forms.Label();
+            this.label_vol_balance39 = new System.Windows.Forms.Label();
+            this.label88 = new System.Windows.Forms.Label();
+            this.label_vol_data20 = new System.Windows.Forms.Label();
+            this.label86 = new System.Windows.Forms.Label();
+            this.label_vol_balance20 = new System.Windows.Forms.Label();
+            this.label92 = new System.Windows.Forms.Label();
+            this.label_vol_data21 = new System.Windows.Forms.Label();
+            this.label90 = new System.Windows.Forms.Label();
+            this.label_vol_balance21 = new System.Windows.Forms.Label();
+            this.label96 = new System.Windows.Forms.Label();
+            this.label_vol_data22 = new System.Windows.Forms.Label();
+            this.label94 = new System.Windows.Forms.Label();
+            this.label_vol_balance22 = new System.Windows.Forms.Label();
+            this.label100 = new System.Windows.Forms.Label();
+            this.label_vol_data23 = new System.Windows.Forms.Label();
+            this.label98 = new System.Windows.Forms.Label();
+            this.label_vol_balance23 = new System.Windows.Forms.Label();
+            this.label164 = new System.Windows.Forms.Label();
+            this.label_vol_data40 = new System.Windows.Forms.Label();
+            this.label162 = new System.Windows.Forms.Label();
+            this.label_vol_balance40 = new System.Windows.Forms.Label();
+            this.label168 = new System.Windows.Forms.Label();
+            this.label_vol_data41 = new System.Windows.Forms.Label();
+            this.label166 = new System.Windows.Forms.Label();
+            this.label_vol_balance41 = new System.Windows.Forms.Label();
+            this.label172 = new System.Windows.Forms.Label();
+            this.label_vol_data42 = new System.Windows.Forms.Label();
+            this.label170 = new System.Windows.Forms.Label();
+            this.label_vol_balance42 = new System.Windows.Forms.Label();
+            this.label176 = new System.Windows.Forms.Label();
+            this.label_vol_data43 = new System.Windows.Forms.Label();
+            this.label174 = new System.Windows.Forms.Label();
+            this.label_vol_balance43 = new System.Windows.Forms.Label();
+            this.label180 = new System.Windows.Forms.Label();
+            this.label_vol_data44 = new System.Windows.Forms.Label();
+            this.label178 = new System.Windows.Forms.Label();
+            this.label_vol_balance44 = new System.Windows.Forms.Label();
+            this.label184 = new System.Windows.Forms.Label();
+            this.label_vol_data45 = new System.Windows.Forms.Label();
+            this.label182 = new System.Windows.Forms.Label();
+            this.label_vol_balance45 = new System.Windows.Forms.Label();
+            this.label188 = new System.Windows.Forms.Label();
+            this.label_vol_data46 = new System.Windows.Forms.Label();
+            this.label186 = new System.Windows.Forms.Label();
+            this.label_vol_balance46 = new System.Windows.Forms.Label();
+            this.label192 = new System.Windows.Forms.Label();
+            this.label_vol_data47 = new System.Windows.Forms.Label();
+            this.label190 = new System.Windows.Forms.Label();
+            this.label_vol_balance47 = new System.Windows.Forms.Label();
+            this.label384 = new System.Windows.Forms.Label();
+            this.label_vol_data48 = new System.Windows.Forms.Label();
+            this.label382 = new System.Windows.Forms.Label();
+            this.label_vol_balance48 = new System.Windows.Forms.Label();
+            this.label376 = new System.Windows.Forms.Label();
+            this.label_vol_data49 = new System.Windows.Forms.Label();
+            this.label374 = new System.Windows.Forms.Label();
+            this.label_vol_balance49 = new System.Windows.Forms.Label();
+            this.label372 = new System.Windows.Forms.Label();
+            this.label_vol_data50 = new System.Windows.Forms.Label();
+            this.label370 = new System.Windows.Forms.Label();
+            this.label_vol_balance50 = new System.Windows.Forms.Label();
+            this.label368 = new System.Windows.Forms.Label();
+            this.label_vol_data51 = new System.Windows.Forms.Label();
+            this.label366 = new System.Windows.Forms.Label();
+            this.label_vol_balance51 = new System.Windows.Forms.Label();
+            this.label364 = new System.Windows.Forms.Label();
+            this.label_vol_data52 = new System.Windows.Forms.Label();
+            this.label362 = new System.Windows.Forms.Label();
+            this.label_vol_balance52 = new System.Windows.Forms.Label();
+            this.label360 = new System.Windows.Forms.Label();
+            this.label_vol_data53 = new System.Windows.Forms.Label();
+            this.label358 = new System.Windows.Forms.Label();
+            this.label_vol_balance53 = new System.Windows.Forms.Label();
+            this.label356 = new System.Windows.Forms.Label();
+            this.label_vol_data54 = new System.Windows.Forms.Label();
+            this.label354 = new System.Windows.Forms.Label();
+            this.label_vol_balance54 = new System.Windows.Forms.Label();
+            this.label352 = new System.Windows.Forms.Label();
+            this.label_vol_data55 = new System.Windows.Forms.Label();
+            this.label350 = new System.Windows.Forms.Label();
+            this.label_vol_balance55 = new System.Windows.Forms.Label();
+            this.label348 = new System.Windows.Forms.Label();
+            this.label_vol_data56 = new System.Windows.Forms.Label();
+            this.label346 = new System.Windows.Forms.Label();
+            this.label_vol_balance56 = new System.Windows.Forms.Label();
+            this.label344 = new System.Windows.Forms.Label();
+            this.label_vol_data57 = new System.Windows.Forms.Label();
+            this.label342 = new System.Windows.Forms.Label();
+            this.label_vol_balance57 = new System.Windows.Forms.Label();
+            this.label340 = new System.Windows.Forms.Label();
+            this.label_vol_data58 = new System.Windows.Forms.Label();
+            this.label338 = new System.Windows.Forms.Label();
+            this.label_vol_balance58 = new System.Windows.Forms.Label();
+            this.label336 = new System.Windows.Forms.Label();
+            this.label_vol_data59 = new System.Windows.Forms.Label();
+            this.label334 = new System.Windows.Forms.Label();
+            this.label_vol_balance59 = new System.Windows.Forms.Label();
+            this.label77 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1.SuspendLayout();
+            this.cell_vol96_143.SuspendLayout();
+            this.cell_vol48_95.SuspendLayout();
+            this.cell_vol0_47.SuspendLayout();
+            this.tabControl1.SuspendLayout();
             this.SuspendLayout();
             // 
             // timer_vol
             // 
             this.timer_vol.Enabled = true;
             this.timer_vol.Tick += new System.EventHandler(this.timer_vol_Tick);
+            // 
+            // tabPage1
+            // 
+            this.tabPage1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
+            this.tabPage1.Controls.Add(this.label_vol_balance143);
+            this.tabPage1.Controls.Add(this.label4);
+            this.tabPage1.Controls.Add(this.label_vol_data143);
+            this.tabPage1.Controls.Add(this.label8);
+            this.tabPage1.Controls.Add(this.label_vol_balance142);
+            this.tabPage1.Controls.Add(this.label11);
+            this.tabPage1.Controls.Add(this.label_vol_data142);
+            this.tabPage1.Controls.Add(this.label15);
+            this.tabPage1.Controls.Add(this.label_vol_balance141);
+            this.tabPage1.Controls.Add(this.label19);
+            this.tabPage1.Controls.Add(this.label_vol_data141);
+            this.tabPage1.Controls.Add(this.label23);
+            this.tabPage1.Controls.Add(this.label_vol_balance140);
+            this.tabPage1.Controls.Add(this.label27);
+            this.tabPage1.Controls.Add(this.label_vol_data140);
+            this.tabPage1.Controls.Add(this.label31);
+            this.tabPage1.Location = new System.Drawing.Point(4, 44);
+            this.tabPage1.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.tabPage1.Name = "tabPage1";
+            this.tabPage1.Padding = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.tabPage1.Size = new System.Drawing.Size(1213, 789);
+            this.tabPage1.TabIndex = 4;
+            this.tabPage1.Text = "standby";
+            // 
+            // label31
+            // 
+            this.label31.AutoSize = true;
+            this.label31.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label31.ForeColor = System.Drawing.Color.White;
+            this.label31.Location = new System.Drawing.Point(46, 63);
+            this.label31.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label31.Name = "label31";
+            this.label31.Size = new System.Drawing.Size(140, 30);
+            this.label31.TabIndex = 576;
+            this.label31.Text = "单体电压140";
+            // 
+            // label_vol_data140
+            // 
+            this.label_vol_data140.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data140.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data140.Location = new System.Drawing.Point(226, 63);
+            this.label_vol_data140.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data140.Name = "label_vol_data140";
+            this.label_vol_data140.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data140.TabIndex = 577;
+            this.label_vol_data140.Text = "--";
+            // 
+            // label27
+            // 
+            this.label27.AutoSize = true;
+            this.label27.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label27.ForeColor = System.Drawing.Color.White;
+            this.label27.Location = new System.Drawing.Point(326, 63);
+            this.label27.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label27.Name = "label27";
+            this.label27.Size = new System.Drawing.Size(49, 30);
+            this.label27.TabIndex = 578;
+            this.label27.Text = "mV";
+            // 
+            // label_vol_balance140
+            // 
+            this.label_vol_balance140.AutoSize = true;
+            this.label_vol_balance140.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance140.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance140.Location = new System.Drawing.Point(466, 63);
+            this.label_vol_balance140.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance140.Name = "label_vol_balance140";
+            this.label_vol_balance140.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance140.TabIndex = 579;
+            this.label_vol_balance140.Text = "◉";
+            // 
+            // label23
+            // 
+            this.label23.AutoSize = true;
+            this.label23.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label23.ForeColor = System.Drawing.Color.White;
+            this.label23.Location = new System.Drawing.Point(46, 95);
+            this.label23.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label23.Name = "label23";
+            this.label23.Size = new System.Drawing.Size(140, 30);
+            this.label23.TabIndex = 580;
+            this.label23.Text = "单体电压141";
+            // 
+            // label_vol_data141
+            // 
+            this.label_vol_data141.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data141.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data141.Location = new System.Drawing.Point(226, 95);
+            this.label_vol_data141.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data141.Name = "label_vol_data141";
+            this.label_vol_data141.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data141.TabIndex = 581;
+            this.label_vol_data141.Text = "--";
+            // 
+            // label19
+            // 
+            this.label19.AutoSize = true;
+            this.label19.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label19.ForeColor = System.Drawing.Color.White;
+            this.label19.Location = new System.Drawing.Point(326, 95);
+            this.label19.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label19.Name = "label19";
+            this.label19.Size = new System.Drawing.Size(49, 30);
+            this.label19.TabIndex = 582;
+            this.label19.Text = "mV";
+            // 
+            // label_vol_balance141
+            // 
+            this.label_vol_balance141.AutoSize = true;
+            this.label_vol_balance141.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance141.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance141.Location = new System.Drawing.Point(466, 95);
+            this.label_vol_balance141.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance141.Name = "label_vol_balance141";
+            this.label_vol_balance141.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance141.TabIndex = 583;
+            this.label_vol_balance141.Text = "◉";
+            // 
+            // label15
+            // 
+            this.label15.AutoSize = true;
+            this.label15.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label15.ForeColor = System.Drawing.Color.White;
+            this.label15.Location = new System.Drawing.Point(46, 125);
+            this.label15.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label15.Name = "label15";
+            this.label15.Size = new System.Drawing.Size(140, 30);
+            this.label15.TabIndex = 584;
+            this.label15.Text = "单体电压142";
+            // 
+            // label_vol_data142
+            // 
+            this.label_vol_data142.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data142.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data142.Location = new System.Drawing.Point(226, 125);
+            this.label_vol_data142.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data142.Name = "label_vol_data142";
+            this.label_vol_data142.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data142.TabIndex = 585;
+            this.label_vol_data142.Text = "--";
+            // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.ForeColor = System.Drawing.Color.White;
+            this.label11.Location = new System.Drawing.Point(326, 125);
+            this.label11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(49, 30);
+            this.label11.TabIndex = 586;
+            this.label11.Text = "mV";
+            // 
+            // label_vol_balance142
+            // 
+            this.label_vol_balance142.AutoSize = true;
+            this.label_vol_balance142.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance142.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance142.Location = new System.Drawing.Point(466, 125);
+            this.label_vol_balance142.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance142.Name = "label_vol_balance142";
+            this.label_vol_balance142.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance142.TabIndex = 587;
+            this.label_vol_balance142.Text = "◉";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label8.ForeColor = System.Drawing.Color.White;
+            this.label8.Location = new System.Drawing.Point(46, 156);
+            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(140, 30);
+            this.label8.TabIndex = 588;
+            this.label8.Text = "单体电压143";
+            // 
+            // label_vol_data143
+            // 
+            this.label_vol_data143.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data143.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data143.Location = new System.Drawing.Point(226, 156);
+            this.label_vol_data143.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data143.Name = "label_vol_data143";
+            this.label_vol_data143.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data143.TabIndex = 589;
+            this.label_vol_data143.Text = "--";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.White;
+            this.label4.Location = new System.Drawing.Point(326, 156);
+            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(49, 30);
+            this.label4.TabIndex = 590;
+            this.label4.Text = "mV";
+            // 
+            // label_vol_balance143
+            // 
+            this.label_vol_balance143.AutoSize = true;
+            this.label_vol_balance143.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance143.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance143.Location = new System.Drawing.Point(466, 156);
+            this.label_vol_balance143.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance143.Name = "label_vol_balance143";
+            this.label_vol_balance143.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance143.TabIndex = 591;
+            this.label_vol_balance143.Text = "◉";
+            // 
+            // cell_vol96_143
+            // 
+            this.cell_vol96_143.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
+            this.cell_vol96_143.Controls.Add(this.label21);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance139);
+            this.cell_vol96_143.Controls.Add(this.label35);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data139);
+            this.cell_vol96_143.Controls.Add(this.label39);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance138);
+            this.cell_vol96_143.Controls.Add(this.label43);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data138);
+            this.cell_vol96_143.Controls.Add(this.label47);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance137);
+            this.cell_vol96_143.Controls.Add(this.label51);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data137);
+            this.cell_vol96_143.Controls.Add(this.label55);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance136);
+            this.cell_vol96_143.Controls.Add(this.label59);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data136);
+            this.cell_vol96_143.Controls.Add(this.label63);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance135);
+            this.cell_vol96_143.Controls.Add(this.label67);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data135);
+            this.cell_vol96_143.Controls.Add(this.label71);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance134);
+            this.cell_vol96_143.Controls.Add(this.label75);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data134);
+            this.cell_vol96_143.Controls.Add(this.label79);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance133);
+            this.cell_vol96_143.Controls.Add(this.label83);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data133);
+            this.cell_vol96_143.Controls.Add(this.label87);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance132);
+            this.cell_vol96_143.Controls.Add(this.label91);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data132);
+            this.cell_vol96_143.Controls.Add(this.label95);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance131);
+            this.cell_vol96_143.Controls.Add(this.label99);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data131);
+            this.cell_vol96_143.Controls.Add(this.label103);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance130);
+            this.cell_vol96_143.Controls.Add(this.label107);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data130);
+            this.cell_vol96_143.Controls.Add(this.label111);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance129);
+            this.cell_vol96_143.Controls.Add(this.label115);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data129);
+            this.cell_vol96_143.Controls.Add(this.label119);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance128);
+            this.cell_vol96_143.Controls.Add(this.label123);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data128);
+            this.cell_vol96_143.Controls.Add(this.label127);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance127);
+            this.cell_vol96_143.Controls.Add(this.label131);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data127);
+            this.cell_vol96_143.Controls.Add(this.label135);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance126);
+            this.cell_vol96_143.Controls.Add(this.label139);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data126);
+            this.cell_vol96_143.Controls.Add(this.label143);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance125);
+            this.cell_vol96_143.Controls.Add(this.label147);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data125);
+            this.cell_vol96_143.Controls.Add(this.label151);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance124);
+            this.cell_vol96_143.Controls.Add(this.label155);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data124);
+            this.cell_vol96_143.Controls.Add(this.label159);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance123);
+            this.cell_vol96_143.Controls.Add(this.label163);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data123);
+            this.cell_vol96_143.Controls.Add(this.label167);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance122);
+            this.cell_vol96_143.Controls.Add(this.label171);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data122);
+            this.cell_vol96_143.Controls.Add(this.label175);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance121);
+            this.cell_vol96_143.Controls.Add(this.label179);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data121);
+            this.cell_vol96_143.Controls.Add(this.label183);
+            this.cell_vol96_143.Controls.Add(this.label_vol_balance120);
+            this.cell_vol96_143.Controls.Add(this.label371);
+            this.cell_vol96_143.Controls.Add(this.label_vol_data120);
+            this.cell_vol96_143.Controls.Add(this.label375);
+            this.cell_vol96_143.Location = new System.Drawing.Point(4, 44);
+            this.cell_vol96_143.Margin = new System.Windows.Forms.Padding(4);
+            this.cell_vol96_143.Name = "cell_vol96_143";
+            this.cell_vol96_143.Size = new System.Drawing.Size(1213, 789);
+            this.cell_vol96_143.TabIndex = 3;
+            this.cell_vol96_143.Text = "cell_vol120~139";
+            // 
+            // label375
+            // 
+            this.label375.AutoSize = true;
+            this.label375.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label375.ForeColor = System.Drawing.Color.White;
+            this.label375.Location = new System.Drawing.Point(38, 86);
+            this.label375.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label375.Name = "label375";
+            this.label375.Size = new System.Drawing.Size(140, 30);
+            this.label375.TabIndex = 388;
+            this.label375.Text = "单体电压120";
+            // 
+            // label_vol_data120
+            // 
+            this.label_vol_data120.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data120.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data120.Location = new System.Drawing.Point(216, 86);
+            this.label_vol_data120.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data120.Name = "label_vol_data120";
+            this.label_vol_data120.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data120.TabIndex = 389;
+            this.label_vol_data120.Text = "--";
+            // 
+            // label371
+            // 
+            this.label371.AutoSize = true;
+            this.label371.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label371.ForeColor = System.Drawing.Color.White;
+            this.label371.Location = new System.Drawing.Point(316, 86);
+            this.label371.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label371.Name = "label371";
+            this.label371.Size = new System.Drawing.Size(49, 30);
+            this.label371.TabIndex = 390;
+            this.label371.Text = "mV";
+            // 
+            // label_vol_balance120
+            // 
+            this.label_vol_balance120.AutoSize = true;
+            this.label_vol_balance120.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance120.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance120.Location = new System.Drawing.Point(390, 88);
+            this.label_vol_balance120.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance120.Name = "label_vol_balance120";
+            this.label_vol_balance120.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance120.TabIndex = 391;
+            this.label_vol_balance120.Text = "◉";
+            // 
+            // label183
+            // 
+            this.label183.AutoSize = true;
+            this.label183.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label183.ForeColor = System.Drawing.Color.White;
+            this.label183.Location = new System.Drawing.Point(38, 120);
+            this.label183.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label183.Name = "label183";
+            this.label183.Size = new System.Drawing.Size(140, 30);
+            this.label183.TabIndex = 484;
+            this.label183.Text = "单体电压121";
+            // 
+            // label_vol_data121
+            // 
+            this.label_vol_data121.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data121.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data121.Location = new System.Drawing.Point(216, 120);
+            this.label_vol_data121.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data121.Name = "label_vol_data121";
+            this.label_vol_data121.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data121.TabIndex = 485;
+            this.label_vol_data121.Text = "--";
+            // 
+            // label179
+            // 
+            this.label179.AutoSize = true;
+            this.label179.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label179.ForeColor = System.Drawing.Color.White;
+            this.label179.Location = new System.Drawing.Point(316, 120);
+            this.label179.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label179.Name = "label179";
+            this.label179.Size = new System.Drawing.Size(49, 30);
+            this.label179.TabIndex = 486;
+            this.label179.Text = "mV";
+            // 
+            // label_vol_balance121
+            // 
+            this.label_vol_balance121.AutoSize = true;
+            this.label_vol_balance121.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance121.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance121.Location = new System.Drawing.Point(390, 121);
+            this.label_vol_balance121.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance121.Name = "label_vol_balance121";
+            this.label_vol_balance121.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance121.TabIndex = 487;
+            this.label_vol_balance121.Text = "◉";
+            // 
+            // label175
+            // 
+            this.label175.AutoSize = true;
+            this.label175.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label175.ForeColor = System.Drawing.Color.White;
+            this.label175.Location = new System.Drawing.Point(38, 153);
+            this.label175.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label175.Name = "label175";
+            this.label175.Size = new System.Drawing.Size(140, 30);
+            this.label175.TabIndex = 488;
+            this.label175.Text = "单体电压122";
+            // 
+            // label_vol_data122
+            // 
+            this.label_vol_data122.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data122.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data122.Location = new System.Drawing.Point(216, 153);
+            this.label_vol_data122.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data122.Name = "label_vol_data122";
+            this.label_vol_data122.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data122.TabIndex = 489;
+            this.label_vol_data122.Text = "--";
+            // 
+            // label171
+            // 
+            this.label171.AutoSize = true;
+            this.label171.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label171.ForeColor = System.Drawing.Color.White;
+            this.label171.Location = new System.Drawing.Point(316, 153);
+            this.label171.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label171.Name = "label171";
+            this.label171.Size = new System.Drawing.Size(49, 30);
+            this.label171.TabIndex = 490;
+            this.label171.Text = "mV";
+            // 
+            // label_vol_balance122
+            // 
+            this.label_vol_balance122.AutoSize = true;
+            this.label_vol_balance122.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance122.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance122.Location = new System.Drawing.Point(390, 155);
+            this.label_vol_balance122.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance122.Name = "label_vol_balance122";
+            this.label_vol_balance122.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance122.TabIndex = 491;
+            this.label_vol_balance122.Text = "◉";
+            // 
+            // label167
+            // 
+            this.label167.AutoSize = true;
+            this.label167.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label167.ForeColor = System.Drawing.Color.White;
+            this.label167.Location = new System.Drawing.Point(38, 187);
+            this.label167.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label167.Name = "label167";
+            this.label167.Size = new System.Drawing.Size(140, 30);
+            this.label167.TabIndex = 492;
+            this.label167.Text = "单体电压123";
+            // 
+            // label_vol_data123
+            // 
+            this.label_vol_data123.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data123.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data123.Location = new System.Drawing.Point(216, 187);
+            this.label_vol_data123.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data123.Name = "label_vol_data123";
+            this.label_vol_data123.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data123.TabIndex = 493;
+            this.label_vol_data123.Text = "--";
+            // 
+            // label163
+            // 
+            this.label163.AutoSize = true;
+            this.label163.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label163.ForeColor = System.Drawing.Color.White;
+            this.label163.Location = new System.Drawing.Point(316, 187);
+            this.label163.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label163.Name = "label163";
+            this.label163.Size = new System.Drawing.Size(49, 30);
+            this.label163.TabIndex = 494;
+            this.label163.Text = "mV";
+            // 
+            // label_vol_balance123
+            // 
+            this.label_vol_balance123.AutoSize = true;
+            this.label_vol_balance123.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance123.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance123.Location = new System.Drawing.Point(390, 188);
+            this.label_vol_balance123.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance123.Name = "label_vol_balance123";
+            this.label_vol_balance123.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance123.TabIndex = 495;
+            this.label_vol_balance123.Text = "◉";
+            // 
+            // label159
+            // 
+            this.label159.AutoSize = true;
+            this.label159.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label159.ForeColor = System.Drawing.Color.White;
+            this.label159.Location = new System.Drawing.Point(38, 220);
+            this.label159.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label159.Name = "label159";
+            this.label159.Size = new System.Drawing.Size(140, 30);
+            this.label159.TabIndex = 496;
+            this.label159.Text = "单体电压124";
+            // 
+            // label_vol_data124
+            // 
+            this.label_vol_data124.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data124.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data124.Location = new System.Drawing.Point(216, 220);
+            this.label_vol_data124.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data124.Name = "label_vol_data124";
+            this.label_vol_data124.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data124.TabIndex = 497;
+            this.label_vol_data124.Text = "--";
+            // 
+            // label155
+            // 
+            this.label155.AutoSize = true;
+            this.label155.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label155.ForeColor = System.Drawing.Color.White;
+            this.label155.Location = new System.Drawing.Point(316, 220);
+            this.label155.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label155.Name = "label155";
+            this.label155.Size = new System.Drawing.Size(49, 30);
+            this.label155.TabIndex = 498;
+            this.label155.Text = "mV";
+            // 
+            // label_vol_balance124
+            // 
+            this.label_vol_balance124.AutoSize = true;
+            this.label_vol_balance124.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance124.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance124.Location = new System.Drawing.Point(390, 222);
+            this.label_vol_balance124.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance124.Name = "label_vol_balance124";
+            this.label_vol_balance124.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance124.TabIndex = 499;
+            this.label_vol_balance124.Text = "◉";
+            // 
+            // label151
+            // 
+            this.label151.AutoSize = true;
+            this.label151.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label151.ForeColor = System.Drawing.Color.White;
+            this.label151.Location = new System.Drawing.Point(38, 253);
+            this.label151.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label151.Name = "label151";
+            this.label151.Size = new System.Drawing.Size(140, 30);
+            this.label151.TabIndex = 500;
+            this.label151.Text = "单体电压125";
+            // 
+            // label_vol_data125
+            // 
+            this.label_vol_data125.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data125.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data125.Location = new System.Drawing.Point(216, 253);
+            this.label_vol_data125.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data125.Name = "label_vol_data125";
+            this.label_vol_data125.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data125.TabIndex = 501;
+            this.label_vol_data125.Text = "--";
+            // 
+            // label147
+            // 
+            this.label147.AutoSize = true;
+            this.label147.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label147.ForeColor = System.Drawing.Color.White;
+            this.label147.Location = new System.Drawing.Point(316, 253);
+            this.label147.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label147.Name = "label147";
+            this.label147.Size = new System.Drawing.Size(49, 30);
+            this.label147.TabIndex = 502;
+            this.label147.Text = "mV";
+            // 
+            // label_vol_balance125
+            // 
+            this.label_vol_balance125.AutoSize = true;
+            this.label_vol_balance125.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance125.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance125.Location = new System.Drawing.Point(390, 255);
+            this.label_vol_balance125.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance125.Name = "label_vol_balance125";
+            this.label_vol_balance125.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance125.TabIndex = 503;
+            this.label_vol_balance125.Text = "◉";
+            // 
+            // label143
+            // 
+            this.label143.AutoSize = true;
+            this.label143.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label143.ForeColor = System.Drawing.Color.White;
+            this.label143.Location = new System.Drawing.Point(38, 287);
+            this.label143.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label143.Name = "label143";
+            this.label143.Size = new System.Drawing.Size(140, 30);
+            this.label143.TabIndex = 504;
+            this.label143.Text = "单体电压126";
+            // 
+            // label_vol_data126
+            // 
+            this.label_vol_data126.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data126.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data126.Location = new System.Drawing.Point(216, 287);
+            this.label_vol_data126.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data126.Name = "label_vol_data126";
+            this.label_vol_data126.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data126.TabIndex = 505;
+            this.label_vol_data126.Text = "--";
+            // 
+            // label139
+            // 
+            this.label139.AutoSize = true;
+            this.label139.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label139.ForeColor = System.Drawing.Color.White;
+            this.label139.Location = new System.Drawing.Point(316, 287);
+            this.label139.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label139.Name = "label139";
+            this.label139.Size = new System.Drawing.Size(49, 30);
+            this.label139.TabIndex = 506;
+            this.label139.Text = "mV";
+            // 
+            // label_vol_balance126
+            // 
+            this.label_vol_balance126.AutoSize = true;
+            this.label_vol_balance126.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance126.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance126.Location = new System.Drawing.Point(390, 289);
+            this.label_vol_balance126.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance126.Name = "label_vol_balance126";
+            this.label_vol_balance126.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance126.TabIndex = 507;
+            this.label_vol_balance126.Text = "◉";
+            // 
+            // label135
+            // 
+            this.label135.AutoSize = true;
+            this.label135.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label135.ForeColor = System.Drawing.Color.White;
+            this.label135.Location = new System.Drawing.Point(38, 320);
+            this.label135.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label135.Name = "label135";
+            this.label135.Size = new System.Drawing.Size(140, 30);
+            this.label135.TabIndex = 508;
+            this.label135.Text = "单体电压127";
+            // 
+            // label_vol_data127
+            // 
+            this.label_vol_data127.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data127.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data127.Location = new System.Drawing.Point(216, 320);
+            this.label_vol_data127.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data127.Name = "label_vol_data127";
+            this.label_vol_data127.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data127.TabIndex = 509;
+            this.label_vol_data127.Text = "--";
+            // 
+            // label131
+            // 
+            this.label131.AutoSize = true;
+            this.label131.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label131.ForeColor = System.Drawing.Color.White;
+            this.label131.Location = new System.Drawing.Point(316, 320);
+            this.label131.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label131.Name = "label131";
+            this.label131.Size = new System.Drawing.Size(49, 30);
+            this.label131.TabIndex = 510;
+            this.label131.Text = "mV";
+            // 
+            // label_vol_balance127
+            // 
+            this.label_vol_balance127.AutoSize = true;
+            this.label_vol_balance127.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance127.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance127.Location = new System.Drawing.Point(390, 322);
+            this.label_vol_balance127.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance127.Name = "label_vol_balance127";
+            this.label_vol_balance127.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance127.TabIndex = 511;
+            this.label_vol_balance127.Text = "◉";
+            // 
+            // label127
+            // 
+            this.label127.AutoSize = true;
+            this.label127.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label127.ForeColor = System.Drawing.Color.White;
+            this.label127.Location = new System.Drawing.Point(38, 354);
+            this.label127.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label127.Name = "label127";
+            this.label127.Size = new System.Drawing.Size(140, 30);
+            this.label127.TabIndex = 512;
+            this.label127.Text = "单体电压128";
+            // 
+            // label_vol_data128
+            // 
+            this.label_vol_data128.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data128.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data128.Location = new System.Drawing.Point(216, 354);
+            this.label_vol_data128.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data128.Name = "label_vol_data128";
+            this.label_vol_data128.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data128.TabIndex = 513;
+            this.label_vol_data128.Text = "--";
+            // 
+            // label123
+            // 
+            this.label123.AutoSize = true;
+            this.label123.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label123.ForeColor = System.Drawing.Color.White;
+            this.label123.Location = new System.Drawing.Point(316, 354);
+            this.label123.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label123.Name = "label123";
+            this.label123.Size = new System.Drawing.Size(49, 30);
+            this.label123.TabIndex = 514;
+            this.label123.Text = "mV";
+            // 
+            // label_vol_balance128
+            // 
+            this.label_vol_balance128.AutoSize = true;
+            this.label_vol_balance128.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance128.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance128.Location = new System.Drawing.Point(390, 356);
+            this.label_vol_balance128.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance128.Name = "label_vol_balance128";
+            this.label_vol_balance128.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance128.TabIndex = 515;
+            this.label_vol_balance128.Text = "◉";
+            // 
+            // label119
+            // 
+            this.label119.AutoSize = true;
+            this.label119.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label119.ForeColor = System.Drawing.Color.DeepSkyBlue;
+            this.label119.Location = new System.Drawing.Point(38, 387);
+            this.label119.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label119.Name = "label119";
+            this.label119.Size = new System.Drawing.Size(140, 30);
+            this.label119.TabIndex = 516;
+            this.label119.Text = "单体电压129";
+            // 
+            // label_vol_data129
+            // 
+            this.label_vol_data129.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data129.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data129.Location = new System.Drawing.Point(216, 387);
+            this.label_vol_data129.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data129.Name = "label_vol_data129";
+            this.label_vol_data129.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data129.TabIndex = 517;
+            this.label_vol_data129.Text = "--";
+            // 
+            // label115
+            // 
+            this.label115.AutoSize = true;
+            this.label115.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label115.ForeColor = System.Drawing.Color.White;
+            this.label115.Location = new System.Drawing.Point(316, 387);
+            this.label115.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label115.Name = "label115";
+            this.label115.Size = new System.Drawing.Size(49, 30);
+            this.label115.TabIndex = 518;
+            this.label115.Text = "mV";
+            // 
+            // label_vol_balance129
+            // 
+            this.label_vol_balance129.AutoSize = true;
+            this.label_vol_balance129.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance129.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance129.Location = new System.Drawing.Point(390, 389);
+            this.label_vol_balance129.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance129.Name = "label_vol_balance129";
+            this.label_vol_balance129.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance129.TabIndex = 519;
+            this.label_vol_balance129.Text = "◉";
+            // 
+            // label111
+            // 
+            this.label111.AutoSize = true;
+            this.label111.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label111.ForeColor = System.Drawing.Color.White;
+            this.label111.Location = new System.Drawing.Point(38, 421);
+            this.label111.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label111.Name = "label111";
+            this.label111.Size = new System.Drawing.Size(140, 30);
+            this.label111.TabIndex = 520;
+            this.label111.Text = "单体电压130";
+            // 
+            // label_vol_data130
+            // 
+            this.label_vol_data130.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data130.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data130.Location = new System.Drawing.Point(216, 421);
+            this.label_vol_data130.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data130.Name = "label_vol_data130";
+            this.label_vol_data130.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data130.TabIndex = 521;
+            this.label_vol_data130.Text = "--";
+            // 
+            // label107
+            // 
+            this.label107.AutoSize = true;
+            this.label107.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label107.ForeColor = System.Drawing.Color.White;
+            this.label107.Location = new System.Drawing.Point(316, 421);
+            this.label107.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label107.Name = "label107";
+            this.label107.Size = new System.Drawing.Size(49, 30);
+            this.label107.TabIndex = 522;
+            this.label107.Text = "mV";
+            // 
+            // label_vol_balance130
+            // 
+            this.label_vol_balance130.AutoSize = true;
+            this.label_vol_balance130.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance130.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance130.Location = new System.Drawing.Point(390, 422);
+            this.label_vol_balance130.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance130.Name = "label_vol_balance130";
+            this.label_vol_balance130.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance130.TabIndex = 523;
+            this.label_vol_balance130.Text = "◉";
+            // 
+            // label103
+            // 
+            this.label103.AutoSize = true;
+            this.label103.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label103.ForeColor = System.Drawing.Color.White;
+            this.label103.Location = new System.Drawing.Point(38, 454);
+            this.label103.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label103.Name = "label103";
+            this.label103.Size = new System.Drawing.Size(140, 30);
+            this.label103.TabIndex = 524;
+            this.label103.Text = "单体电压131";
+            // 
+            // label_vol_data131
+            // 
+            this.label_vol_data131.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data131.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data131.Location = new System.Drawing.Point(216, 454);
+            this.label_vol_data131.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data131.Name = "label_vol_data131";
+            this.label_vol_data131.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data131.TabIndex = 525;
+            this.label_vol_data131.Text = "--";
+            // 
+            // label99
+            // 
+            this.label99.AutoSize = true;
+            this.label99.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label99.ForeColor = System.Drawing.Color.White;
+            this.label99.Location = new System.Drawing.Point(316, 454);
+            this.label99.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label99.Name = "label99";
+            this.label99.Size = new System.Drawing.Size(49, 30);
+            this.label99.TabIndex = 526;
+            this.label99.Text = "mV";
+            // 
+            // label_vol_balance131
+            // 
+            this.label_vol_balance131.AutoSize = true;
+            this.label_vol_balance131.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance131.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance131.Location = new System.Drawing.Point(390, 456);
+            this.label_vol_balance131.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance131.Name = "label_vol_balance131";
+            this.label_vol_balance131.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance131.TabIndex = 527;
+            this.label_vol_balance131.Text = "◉";
+            // 
+            // label95
+            // 
+            this.label95.AutoSize = true;
+            this.label95.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label95.ForeColor = System.Drawing.Color.White;
+            this.label95.Location = new System.Drawing.Point(38, 488);
+            this.label95.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label95.Name = "label95";
+            this.label95.Size = new System.Drawing.Size(140, 30);
+            this.label95.TabIndex = 528;
+            this.label95.Text = "单体电压132";
+            // 
+            // label_vol_data132
+            // 
+            this.label_vol_data132.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data132.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data132.Location = new System.Drawing.Point(216, 488);
+            this.label_vol_data132.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data132.Name = "label_vol_data132";
+            this.label_vol_data132.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data132.TabIndex = 529;
+            this.label_vol_data132.Text = "--";
+            // 
+            // label91
+            // 
+            this.label91.AutoSize = true;
+            this.label91.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label91.ForeColor = System.Drawing.Color.White;
+            this.label91.Location = new System.Drawing.Point(316, 488);
+            this.label91.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label91.Name = "label91";
+            this.label91.Size = new System.Drawing.Size(49, 30);
+            this.label91.TabIndex = 530;
+            this.label91.Text = "mV";
+            // 
+            // label_vol_balance132
+            // 
+            this.label_vol_balance132.AutoSize = true;
+            this.label_vol_balance132.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance132.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance132.Location = new System.Drawing.Point(390, 489);
+            this.label_vol_balance132.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance132.Name = "label_vol_balance132";
+            this.label_vol_balance132.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance132.TabIndex = 531;
+            this.label_vol_balance132.Text = "◉";
+            // 
+            // label87
+            // 
+            this.label87.AutoSize = true;
+            this.label87.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label87.ForeColor = System.Drawing.Color.White;
+            this.label87.Location = new System.Drawing.Point(38, 521);
+            this.label87.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label87.Name = "label87";
+            this.label87.Size = new System.Drawing.Size(140, 30);
+            this.label87.TabIndex = 532;
+            this.label87.Text = "单体电压133";
+            // 
+            // label_vol_data133
+            // 
+            this.label_vol_data133.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data133.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data133.Location = new System.Drawing.Point(216, 521);
+            this.label_vol_data133.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data133.Name = "label_vol_data133";
+            this.label_vol_data133.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data133.TabIndex = 533;
+            this.label_vol_data133.Text = "--";
+            // 
+            // label83
+            // 
+            this.label83.AutoSize = true;
+            this.label83.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label83.ForeColor = System.Drawing.Color.White;
+            this.label83.Location = new System.Drawing.Point(316, 521);
+            this.label83.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label83.Name = "label83";
+            this.label83.Size = new System.Drawing.Size(49, 30);
+            this.label83.TabIndex = 534;
+            this.label83.Text = "mV";
+            // 
+            // label_vol_balance133
+            // 
+            this.label_vol_balance133.AutoSize = true;
+            this.label_vol_balance133.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance133.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance133.Location = new System.Drawing.Point(390, 523);
+            this.label_vol_balance133.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance133.Name = "label_vol_balance133";
+            this.label_vol_balance133.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance133.TabIndex = 535;
+            this.label_vol_balance133.Text = "◉";
+            // 
+            // label79
+            // 
+            this.label79.AutoSize = true;
+            this.label79.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label79.ForeColor = System.Drawing.Color.White;
+            this.label79.Location = new System.Drawing.Point(38, 554);
+            this.label79.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label79.Name = "label79";
+            this.label79.Size = new System.Drawing.Size(140, 30);
+            this.label79.TabIndex = 536;
+            this.label79.Text = "单体电压134";
+            // 
+            // label_vol_data134
+            // 
+            this.label_vol_data134.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data134.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data134.Location = new System.Drawing.Point(216, 554);
+            this.label_vol_data134.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data134.Name = "label_vol_data134";
+            this.label_vol_data134.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data134.TabIndex = 537;
+            this.label_vol_data134.Text = "--";
+            // 
+            // label75
+            // 
+            this.label75.AutoSize = true;
+            this.label75.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label75.ForeColor = System.Drawing.Color.White;
+            this.label75.Location = new System.Drawing.Point(316, 554);
+            this.label75.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label75.Name = "label75";
+            this.label75.Size = new System.Drawing.Size(49, 30);
+            this.label75.TabIndex = 538;
+            this.label75.Text = "mV";
+            // 
+            // label_vol_balance134
+            // 
+            this.label_vol_balance134.AutoSize = true;
+            this.label_vol_balance134.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance134.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance134.Location = new System.Drawing.Point(390, 556);
+            this.label_vol_balance134.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance134.Name = "label_vol_balance134";
+            this.label_vol_balance134.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance134.TabIndex = 539;
+            this.label_vol_balance134.Text = "◉";
+            // 
+            // label71
+            // 
+            this.label71.AutoSize = true;
+            this.label71.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label71.ForeColor = System.Drawing.Color.White;
+            this.label71.Location = new System.Drawing.Point(38, 588);
+            this.label71.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label71.Name = "label71";
+            this.label71.Size = new System.Drawing.Size(140, 30);
+            this.label71.TabIndex = 540;
+            this.label71.Text = "单体电压135";
+            // 
+            // label_vol_data135
+            // 
+            this.label_vol_data135.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data135.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data135.Location = new System.Drawing.Point(216, 588);
+            this.label_vol_data135.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data135.Name = "label_vol_data135";
+            this.label_vol_data135.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data135.TabIndex = 541;
+            this.label_vol_data135.Text = "--";
+            // 
+            // label67
+            // 
+            this.label67.AutoSize = true;
+            this.label67.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label67.ForeColor = System.Drawing.Color.White;
+            this.label67.Location = new System.Drawing.Point(316, 588);
+            this.label67.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label67.Name = "label67";
+            this.label67.Size = new System.Drawing.Size(49, 30);
+            this.label67.TabIndex = 542;
+            this.label67.Text = "mV";
+            // 
+            // label_vol_balance135
+            // 
+            this.label_vol_balance135.AutoSize = true;
+            this.label_vol_balance135.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance135.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance135.Location = new System.Drawing.Point(390, 590);
+            this.label_vol_balance135.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance135.Name = "label_vol_balance135";
+            this.label_vol_balance135.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance135.TabIndex = 543;
+            this.label_vol_balance135.Text = "◉";
+            // 
+            // label63
+            // 
+            this.label63.AutoSize = true;
+            this.label63.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label63.ForeColor = System.Drawing.Color.White;
+            this.label63.Location = new System.Drawing.Point(38, 621);
+            this.label63.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label63.Name = "label63";
+            this.label63.Size = new System.Drawing.Size(140, 30);
+            this.label63.TabIndex = 544;
+            this.label63.Text = "单体电压136";
+            // 
+            // label_vol_data136
+            // 
+            this.label_vol_data136.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data136.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data136.Location = new System.Drawing.Point(216, 621);
+            this.label_vol_data136.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data136.Name = "label_vol_data136";
+            this.label_vol_data136.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data136.TabIndex = 545;
+            this.label_vol_data136.Text = "--";
+            // 
+            // label59
+            // 
+            this.label59.AutoSize = true;
+            this.label59.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label59.ForeColor = System.Drawing.Color.White;
+            this.label59.Location = new System.Drawing.Point(316, 621);
+            this.label59.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label59.Name = "label59";
+            this.label59.Size = new System.Drawing.Size(49, 30);
+            this.label59.TabIndex = 546;
+            this.label59.Text = "mV";
+            // 
+            // label_vol_balance136
+            // 
+            this.label_vol_balance136.AutoSize = true;
+            this.label_vol_balance136.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance136.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance136.Location = new System.Drawing.Point(390, 623);
+            this.label_vol_balance136.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance136.Name = "label_vol_balance136";
+            this.label_vol_balance136.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance136.TabIndex = 547;
+            this.label_vol_balance136.Text = "◉";
+            // 
+            // label55
+            // 
+            this.label55.AutoSize = true;
+            this.label55.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label55.ForeColor = System.Drawing.Color.White;
+            this.label55.Location = new System.Drawing.Point(38, 655);
+            this.label55.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label55.Name = "label55";
+            this.label55.Size = new System.Drawing.Size(140, 30);
+            this.label55.TabIndex = 548;
+            this.label55.Text = "单体电压137";
+            // 
+            // label_vol_data137
+            // 
+            this.label_vol_data137.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data137.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data137.Location = new System.Drawing.Point(216, 655);
+            this.label_vol_data137.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data137.Name = "label_vol_data137";
+            this.label_vol_data137.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data137.TabIndex = 549;
+            this.label_vol_data137.Text = "--";
+            // 
+            // label51
+            // 
+            this.label51.AutoSize = true;
+            this.label51.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label51.ForeColor = System.Drawing.Color.White;
+            this.label51.Location = new System.Drawing.Point(316, 655);
+            this.label51.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label51.Name = "label51";
+            this.label51.Size = new System.Drawing.Size(49, 30);
+            this.label51.TabIndex = 550;
+            this.label51.Text = "mV";
+            // 
+            // label_vol_balance137
+            // 
+            this.label_vol_balance137.AutoSize = true;
+            this.label_vol_balance137.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance137.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance137.Location = new System.Drawing.Point(390, 656);
+            this.label_vol_balance137.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance137.Name = "label_vol_balance137";
+            this.label_vol_balance137.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance137.TabIndex = 551;
+            this.label_vol_balance137.Text = "◉";
+            // 
+            // label47
+            // 
+            this.label47.AutoSize = true;
+            this.label47.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label47.ForeColor = System.Drawing.Color.White;
+            this.label47.Location = new System.Drawing.Point(38, 688);
+            this.label47.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label47.Name = "label47";
+            this.label47.Size = new System.Drawing.Size(140, 30);
+            this.label47.TabIndex = 552;
+            this.label47.Text = "单体电压138";
+            // 
+            // label_vol_data138
+            // 
+            this.label_vol_data138.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data138.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data138.Location = new System.Drawing.Point(216, 688);
+            this.label_vol_data138.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data138.Name = "label_vol_data138";
+            this.label_vol_data138.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data138.TabIndex = 553;
+            this.label_vol_data138.Text = "--";
+            // 
+            // label43
+            // 
+            this.label43.AutoSize = true;
+            this.label43.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label43.ForeColor = System.Drawing.Color.White;
+            this.label43.Location = new System.Drawing.Point(316, 688);
+            this.label43.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label43.Name = "label43";
+            this.label43.Size = new System.Drawing.Size(49, 30);
+            this.label43.TabIndex = 554;
+            this.label43.Text = "mV";
+            // 
+            // label_vol_balance138
+            // 
+            this.label_vol_balance138.AutoSize = true;
+            this.label_vol_balance138.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance138.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance138.Location = new System.Drawing.Point(390, 690);
+            this.label_vol_balance138.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance138.Name = "label_vol_balance138";
+            this.label_vol_balance138.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance138.TabIndex = 555;
+            this.label_vol_balance138.Text = "◉";
+            // 
+            // label39
+            // 
+            this.label39.AutoSize = true;
+            this.label39.Font = new System.Drawing.Font("微软雅黑", 11.14286F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label39.ForeColor = System.Drawing.Color.White;
+            this.label39.Location = new System.Drawing.Point(36, 722);
+            this.label39.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label39.Name = "label39";
+            this.label39.Size = new System.Drawing.Size(144, 30);
+            this.label39.TabIndex = 556;
+            this.label39.Text = "单体电压139";
+            // 
+            // label_vol_data139
+            // 
+            this.label_vol_data139.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data139.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data139.Location = new System.Drawing.Point(216, 722);
+            this.label_vol_data139.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data139.Name = "label_vol_data139";
+            this.label_vol_data139.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data139.TabIndex = 557;
+            this.label_vol_data139.Text = "--";
+            // 
+            // label35
+            // 
+            this.label35.AutoSize = true;
+            this.label35.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label35.ForeColor = System.Drawing.Color.White;
+            this.label35.Location = new System.Drawing.Point(316, 722);
+            this.label35.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label35.Name = "label35";
+            this.label35.Size = new System.Drawing.Size(49, 30);
+            this.label35.TabIndex = 558;
+            this.label35.Text = "mV";
+            // 
+            // label_vol_balance139
+            // 
+            this.label_vol_balance139.AutoSize = true;
+            this.label_vol_balance139.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance139.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance139.Location = new System.Drawing.Point(390, 723);
+            this.label_vol_balance139.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance139.Name = "label_vol_balance139";
+            this.label_vol_balance139.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance139.TabIndex = 559;
+            this.label_vol_balance139.Text = "◉";
+            // 
+            // label21
+            // 
+            this.label21.AutoSize = true;
+            this.label21.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label21.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label21.ForeColor = System.Drawing.Color.White;
+            this.label21.Location = new System.Drawing.Point(34, 26);
+            this.label21.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label21.Name = "label21";
+            this.label21.Size = new System.Drawing.Size(103, 43);
+            this.label21.TabIndex = 565;
+            this.label21.Text = "模组7";
             // 
             // cell_vol48_95
             // 
@@ -888,2604 +2147,46 @@ namespace BMS_E_UpperComputer
             this.cell_vol48_95.TabIndex = 1;
             this.cell_vol48_95.Text = "cell_vol_60~119";
             // 
-            // label17
-            // 
-            this.label17.AutoSize = true;
-            this.label17.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.label17.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label17.Location = new System.Drawing.Point(823, 25);
-            this.label17.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(103, 43);
-            this.label17.TabIndex = 564;
-            this.label17.Text = "模组6";
-            // 
-            // label13
-            // 
-            this.label13.AutoSize = true;
-            this.label13.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.label13.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label13.Location = new System.Drawing.Point(437, 25);
-            this.label13.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(103, 43);
-            this.label13.TabIndex = 564;
-            this.label13.Text = "模组5";
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.label9.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label9.Location = new System.Drawing.Point(32, 25);
-            this.label9.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(103, 43);
-            this.label9.TabIndex = 564;
-            this.label9.Text = "模组4";
-            // 
-            // label_vol_balance119
-            // 
-            this.label_vol_balance119.AutoSize = true;
-            this.label_vol_balance119.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance119.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance119.Location = new System.Drawing.Point(1154, 743);
-            this.label_vol_balance119.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance119.Name = "label_vol_balance119";
-            this.label_vol_balance119.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance119.TabIndex = 563;
-            this.label_vol_balance119.Text = "◉";
-            // 
-            // label187
-            // 
-            this.label187.AutoSize = true;
-            this.label187.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label187.ForeColor = System.Drawing.Color.White;
-            this.label187.Location = new System.Drawing.Point(1088, 743);
-            this.label187.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label187.Name = "label187";
-            this.label187.Size = new System.Drawing.Size(49, 30);
-            this.label187.TabIndex = 562;
-            this.label187.Text = "mV";
-            // 
-            // label_vol_data119
-            // 
-            this.label_vol_data119.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data119.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data119.Location = new System.Drawing.Point(979, 743);
-            this.label_vol_data119.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data119.Name = "label_vol_data119";
-            this.label_vol_data119.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data119.TabIndex = 561;
-            this.label_vol_data119.Text = "--";
-            // 
-            // label191
-            // 
-            this.label191.AutoSize = true;
-            this.label191.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label191.ForeColor = System.Drawing.Color.White;
-            this.label191.Location = new System.Drawing.Point(821, 744);
-            this.label191.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label191.Name = "label191";
-            this.label191.Size = new System.Drawing.Size(140, 30);
-            this.label191.TabIndex = 560;
-            this.label191.Text = "单体电压119";
-            // 
-            // label_vol_balance118
-            // 
-            this.label_vol_balance118.AutoSize = true;
-            this.label_vol_balance118.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance118.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance118.Location = new System.Drawing.Point(1154, 708);
-            this.label_vol_balance118.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance118.Name = "label_vol_balance118";
-            this.label_vol_balance118.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance118.TabIndex = 559;
-            this.label_vol_balance118.Text = "◉";
-            // 
-            // label195
-            // 
-            this.label195.AutoSize = true;
-            this.label195.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label195.ForeColor = System.Drawing.Color.White;
-            this.label195.Location = new System.Drawing.Point(1088, 708);
-            this.label195.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label195.Name = "label195";
-            this.label195.Size = new System.Drawing.Size(49, 30);
-            this.label195.TabIndex = 558;
-            this.label195.Text = "mV";
-            // 
-            // label_vol_data118
-            // 
-            this.label_vol_data118.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data118.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data118.Location = new System.Drawing.Point(979, 708);
-            this.label_vol_data118.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data118.Name = "label_vol_data118";
-            this.label_vol_data118.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data118.TabIndex = 557;
-            this.label_vol_data118.Text = "--";
-            // 
-            // label199
-            // 
-            this.label199.AutoSize = true;
-            this.label199.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label199.ForeColor = System.Drawing.Color.White;
-            this.label199.Location = new System.Drawing.Point(818, 711);
-            this.label199.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label199.Name = "label199";
-            this.label199.Size = new System.Drawing.Size(140, 30);
-            this.label199.TabIndex = 556;
-            this.label199.Text = "单体电压118";
-            // 
-            // label_vol_balance117
-            // 
-            this.label_vol_balance117.AutoSize = true;
-            this.label_vol_balance117.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance117.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance117.Location = new System.Drawing.Point(1154, 674);
-            this.label_vol_balance117.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance117.Name = "label_vol_balance117";
-            this.label_vol_balance117.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance117.TabIndex = 555;
-            this.label_vol_balance117.Text = "◉";
-            // 
-            // label203
-            // 
-            this.label203.AutoSize = true;
-            this.label203.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label203.ForeColor = System.Drawing.Color.White;
-            this.label203.Location = new System.Drawing.Point(1088, 674);
-            this.label203.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label203.Name = "label203";
-            this.label203.Size = new System.Drawing.Size(49, 30);
-            this.label203.TabIndex = 554;
-            this.label203.Text = "mV";
-            // 
-            // label_vol_data117
-            // 
-            this.label_vol_data117.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data117.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data117.Location = new System.Drawing.Point(979, 674);
-            this.label_vol_data117.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data117.Name = "label_vol_data117";
-            this.label_vol_data117.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data117.TabIndex = 553;
-            this.label_vol_data117.Text = "--";
-            // 
-            // label207
-            // 
-            this.label207.AutoSize = true;
-            this.label207.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label207.ForeColor = System.Drawing.Color.White;
-            this.label207.Location = new System.Drawing.Point(818, 677);
-            this.label207.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label207.Name = "label207";
-            this.label207.Size = new System.Drawing.Size(140, 30);
-            this.label207.TabIndex = 552;
-            this.label207.Text = "单体电压117";
-            // 
-            // label_vol_balance116
-            // 
-            this.label_vol_balance116.AutoSize = true;
-            this.label_vol_balance116.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance116.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance116.Location = new System.Drawing.Point(1154, 640);
-            this.label_vol_balance116.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance116.Name = "label_vol_balance116";
-            this.label_vol_balance116.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance116.TabIndex = 551;
-            this.label_vol_balance116.Text = "◉";
-            // 
-            // label211
-            // 
-            this.label211.AutoSize = true;
-            this.label211.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label211.ForeColor = System.Drawing.Color.White;
-            this.label211.Location = new System.Drawing.Point(1088, 640);
-            this.label211.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label211.Name = "label211";
-            this.label211.Size = new System.Drawing.Size(49, 30);
-            this.label211.TabIndex = 550;
-            this.label211.Text = "mV";
-            // 
-            // label_vol_data116
-            // 
-            this.label_vol_data116.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data116.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data116.Location = new System.Drawing.Point(979, 640);
-            this.label_vol_data116.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data116.Name = "label_vol_data116";
-            this.label_vol_data116.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data116.TabIndex = 549;
-            this.label_vol_data116.Text = "--";
-            // 
-            // label215
-            // 
-            this.label215.AutoSize = true;
-            this.label215.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label215.ForeColor = System.Drawing.Color.White;
-            this.label215.Location = new System.Drawing.Point(818, 642);
-            this.label215.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label215.Name = "label215";
-            this.label215.Size = new System.Drawing.Size(140, 30);
-            this.label215.TabIndex = 548;
-            this.label215.Text = "单体电压116";
-            // 
-            // label_vol_balance115
-            // 
-            this.label_vol_balance115.AutoSize = true;
-            this.label_vol_balance115.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance115.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance115.Location = new System.Drawing.Point(1154, 605);
-            this.label_vol_balance115.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance115.Name = "label_vol_balance115";
-            this.label_vol_balance115.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance115.TabIndex = 547;
-            this.label_vol_balance115.Text = "◉";
-            // 
-            // label219
-            // 
-            this.label219.AutoSize = true;
-            this.label219.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label219.ForeColor = System.Drawing.Color.White;
-            this.label219.Location = new System.Drawing.Point(1088, 605);
-            this.label219.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label219.Name = "label219";
-            this.label219.Size = new System.Drawing.Size(49, 30);
-            this.label219.TabIndex = 546;
-            this.label219.Text = "mV";
-            // 
-            // label_vol_data115
-            // 
-            this.label_vol_data115.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data115.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data115.Location = new System.Drawing.Point(979, 605);
-            this.label_vol_data115.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data115.Name = "label_vol_data115";
-            this.label_vol_data115.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data115.TabIndex = 545;
-            this.label_vol_data115.Text = "--";
-            // 
-            // label223
-            // 
-            this.label223.AutoSize = true;
-            this.label223.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label223.ForeColor = System.Drawing.Color.White;
-            this.label223.Location = new System.Drawing.Point(818, 608);
-            this.label223.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label223.Name = "label223";
-            this.label223.Size = new System.Drawing.Size(140, 30);
-            this.label223.TabIndex = 544;
-            this.label223.Text = "单体电压115";
-            // 
-            // label_vol_balance114
-            // 
-            this.label_vol_balance114.AutoSize = true;
-            this.label_vol_balance114.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance114.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance114.Location = new System.Drawing.Point(1154, 571);
-            this.label_vol_balance114.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance114.Name = "label_vol_balance114";
-            this.label_vol_balance114.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance114.TabIndex = 543;
-            this.label_vol_balance114.Text = "◉";
-            // 
-            // label227
-            // 
-            this.label227.AutoSize = true;
-            this.label227.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label227.ForeColor = System.Drawing.Color.White;
-            this.label227.Location = new System.Drawing.Point(1088, 574);
-            this.label227.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label227.Name = "label227";
-            this.label227.Size = new System.Drawing.Size(49, 30);
-            this.label227.TabIndex = 542;
-            this.label227.Text = "mV";
-            // 
-            // label_vol_data114
-            // 
-            this.label_vol_data114.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data114.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data114.Location = new System.Drawing.Point(979, 571);
-            this.label_vol_data114.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data114.Name = "label_vol_data114";
-            this.label_vol_data114.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data114.TabIndex = 541;
-            this.label_vol_data114.Text = "--";
-            // 
-            // label231
-            // 
-            this.label231.AutoSize = true;
-            this.label231.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label231.ForeColor = System.Drawing.Color.White;
-            this.label231.Location = new System.Drawing.Point(818, 574);
-            this.label231.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label231.Name = "label231";
-            this.label231.Size = new System.Drawing.Size(140, 30);
-            this.label231.TabIndex = 540;
-            this.label231.Text = "单体电压114";
-            // 
-            // label_vol_balance113
-            // 
-            this.label_vol_balance113.AutoSize = true;
-            this.label_vol_balance113.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance113.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance113.Location = new System.Drawing.Point(1154, 537);
-            this.label_vol_balance113.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance113.Name = "label_vol_balance113";
-            this.label_vol_balance113.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance113.TabIndex = 539;
-            this.label_vol_balance113.Text = "◉";
-            // 
-            // label235
-            // 
-            this.label235.AutoSize = true;
-            this.label235.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label235.ForeColor = System.Drawing.Color.White;
-            this.label235.Location = new System.Drawing.Point(1088, 539);
-            this.label235.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label235.Name = "label235";
-            this.label235.Size = new System.Drawing.Size(49, 30);
-            this.label235.TabIndex = 538;
-            this.label235.Text = "mV";
-            // 
-            // label_vol_data113
-            // 
-            this.label_vol_data113.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data113.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data113.Location = new System.Drawing.Point(979, 537);
-            this.label_vol_data113.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data113.Name = "label_vol_data113";
-            this.label_vol_data113.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data113.TabIndex = 537;
-            this.label_vol_data113.Text = "--";
-            // 
-            // label239
-            // 
-            this.label239.AutoSize = true;
-            this.label239.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label239.ForeColor = System.Drawing.Color.White;
-            this.label239.Location = new System.Drawing.Point(818, 539);
-            this.label239.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label239.Name = "label239";
-            this.label239.Size = new System.Drawing.Size(140, 30);
-            this.label239.TabIndex = 536;
-            this.label239.Text = "单体电压113";
-            // 
-            // label_vol_balance112
-            // 
-            this.label_vol_balance112.AutoSize = true;
-            this.label_vol_balance112.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance112.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance112.Location = new System.Drawing.Point(1154, 502);
-            this.label_vol_balance112.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance112.Name = "label_vol_balance112";
-            this.label_vol_balance112.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance112.TabIndex = 535;
-            this.label_vol_balance112.Text = "◉";
-            // 
-            // label243
-            // 
-            this.label243.AutoSize = true;
-            this.label243.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label243.ForeColor = System.Drawing.Color.White;
-            this.label243.Location = new System.Drawing.Point(1088, 505);
-            this.label243.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label243.Name = "label243";
-            this.label243.Size = new System.Drawing.Size(49, 30);
-            this.label243.TabIndex = 534;
-            this.label243.Text = "mV";
-            // 
-            // label_vol_data112
-            // 
-            this.label_vol_data112.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data112.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data112.Location = new System.Drawing.Point(979, 502);
-            this.label_vol_data112.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data112.Name = "label_vol_data112";
-            this.label_vol_data112.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data112.TabIndex = 533;
-            this.label_vol_data112.Text = "--";
-            // 
-            // label247
-            // 
-            this.label247.AutoSize = true;
-            this.label247.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label247.ForeColor = System.Drawing.Color.White;
-            this.label247.Location = new System.Drawing.Point(818, 505);
-            this.label247.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label247.Name = "label247";
-            this.label247.Size = new System.Drawing.Size(140, 30);
-            this.label247.TabIndex = 532;
-            this.label247.Text = "单体电压112";
-            // 
-            // label_vol_balance111
-            // 
-            this.label_vol_balance111.AutoSize = true;
-            this.label_vol_balance111.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance111.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance111.Location = new System.Drawing.Point(1154, 468);
-            this.label_vol_balance111.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance111.Name = "label_vol_balance111";
-            this.label_vol_balance111.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance111.TabIndex = 531;
-            this.label_vol_balance111.Text = "◉";
-            // 
-            // label251
-            // 
-            this.label251.AutoSize = true;
-            this.label251.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label251.ForeColor = System.Drawing.Color.White;
-            this.label251.Location = new System.Drawing.Point(1088, 471);
-            this.label251.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label251.Name = "label251";
-            this.label251.Size = new System.Drawing.Size(49, 30);
-            this.label251.TabIndex = 530;
-            this.label251.Text = "mV";
-            // 
-            // label_vol_data111
-            // 
-            this.label_vol_data111.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data111.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data111.Location = new System.Drawing.Point(979, 468);
-            this.label_vol_data111.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data111.Name = "label_vol_data111";
-            this.label_vol_data111.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data111.TabIndex = 529;
-            this.label_vol_data111.Text = "--";
-            // 
-            // label255
-            // 
-            this.label255.AutoSize = true;
-            this.label255.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label255.ForeColor = System.Drawing.Color.White;
-            this.label255.Location = new System.Drawing.Point(818, 471);
-            this.label255.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label255.Name = "label255";
-            this.label255.Size = new System.Drawing.Size(140, 30);
-            this.label255.TabIndex = 528;
-            this.label255.Text = "单体电压111";
-            // 
-            // label_vol_balance110
-            // 
-            this.label_vol_balance110.AutoSize = true;
-            this.label_vol_balance110.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance110.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance110.Location = new System.Drawing.Point(1154, 434);
-            this.label_vol_balance110.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance110.Name = "label_vol_balance110";
-            this.label_vol_balance110.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance110.TabIndex = 527;
-            this.label_vol_balance110.Text = "◉";
-            // 
-            // label259
-            // 
-            this.label259.AutoSize = true;
-            this.label259.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label259.ForeColor = System.Drawing.Color.White;
-            this.label259.Location = new System.Drawing.Point(1088, 436);
-            this.label259.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label259.Name = "label259";
-            this.label259.Size = new System.Drawing.Size(49, 30);
-            this.label259.TabIndex = 526;
-            this.label259.Text = "mV";
-            // 
-            // label_vol_data110
-            // 
-            this.label_vol_data110.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data110.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data110.Location = new System.Drawing.Point(979, 434);
-            this.label_vol_data110.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data110.Name = "label_vol_data110";
-            this.label_vol_data110.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data110.TabIndex = 525;
-            this.label_vol_data110.Text = "--";
-            // 
-            // label263
-            // 
-            this.label263.AutoSize = true;
-            this.label263.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label263.ForeColor = System.Drawing.Color.White;
-            this.label263.Location = new System.Drawing.Point(818, 436);
-            this.label263.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label263.Name = "label263";
-            this.label263.Size = new System.Drawing.Size(140, 30);
-            this.label263.TabIndex = 524;
-            this.label263.Text = "单体电压110";
-            // 
-            // label_vol_balance109
-            // 
-            this.label_vol_balance109.AutoSize = true;
-            this.label_vol_balance109.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance109.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance109.Location = new System.Drawing.Point(1154, 400);
-            this.label_vol_balance109.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance109.Name = "label_vol_balance109";
-            this.label_vol_balance109.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance109.TabIndex = 523;
-            this.label_vol_balance109.Text = "◉";
-            // 
-            // label267
-            // 
-            this.label267.AutoSize = true;
-            this.label267.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label267.ForeColor = System.Drawing.Color.White;
-            this.label267.Location = new System.Drawing.Point(1088, 402);
-            this.label267.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label267.Name = "label267";
-            this.label267.Size = new System.Drawing.Size(49, 30);
-            this.label267.TabIndex = 522;
-            this.label267.Text = "mV";
-            // 
-            // label_vol_data109
-            // 
-            this.label_vol_data109.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data109.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data109.Location = new System.Drawing.Point(979, 400);
-            this.label_vol_data109.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data109.Name = "label_vol_data109";
-            this.label_vol_data109.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data109.TabIndex = 521;
-            this.label_vol_data109.Text = "--";
-            // 
-            // label271
-            // 
-            this.label271.AutoSize = true;
-            this.label271.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label271.ForeColor = System.Drawing.Color.DeepSkyBlue;
-            this.label271.Location = new System.Drawing.Point(818, 402);
-            this.label271.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label271.Name = "label271";
-            this.label271.Size = new System.Drawing.Size(140, 30);
-            this.label271.TabIndex = 520;
-            this.label271.Text = "单体电压109";
-            // 
-            // label_vol_balance108
-            // 
-            this.label_vol_balance108.AutoSize = true;
-            this.label_vol_balance108.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance108.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance108.Location = new System.Drawing.Point(1154, 365);
-            this.label_vol_balance108.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance108.Name = "label_vol_balance108";
-            this.label_vol_balance108.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance108.TabIndex = 519;
-            this.label_vol_balance108.Text = "◉";
-            // 
-            // label275
-            // 
-            this.label275.AutoSize = true;
-            this.label275.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label275.ForeColor = System.Drawing.Color.White;
-            this.label275.Location = new System.Drawing.Point(1088, 368);
-            this.label275.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label275.Name = "label275";
-            this.label275.Size = new System.Drawing.Size(49, 30);
-            this.label275.TabIndex = 518;
-            this.label275.Text = "mV";
-            // 
-            // label_vol_data108
-            // 
-            this.label_vol_data108.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data108.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data108.Location = new System.Drawing.Point(979, 365);
-            this.label_vol_data108.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data108.Name = "label_vol_data108";
-            this.label_vol_data108.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data108.TabIndex = 517;
-            this.label_vol_data108.Text = "--";
-            // 
-            // label279
-            // 
-            this.label279.AutoSize = true;
-            this.label279.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label279.ForeColor = System.Drawing.Color.White;
-            this.label279.Location = new System.Drawing.Point(818, 368);
-            this.label279.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label279.Name = "label279";
-            this.label279.Size = new System.Drawing.Size(140, 30);
-            this.label279.TabIndex = 516;
-            this.label279.Text = "单体电压108";
-            // 
-            // label_vol_balance107
-            // 
-            this.label_vol_balance107.AutoSize = true;
-            this.label_vol_balance107.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance107.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance107.Location = new System.Drawing.Point(1154, 331);
-            this.label_vol_balance107.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance107.Name = "label_vol_balance107";
-            this.label_vol_balance107.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance107.TabIndex = 515;
-            this.label_vol_balance107.Text = "◉";
-            // 
-            // label283
-            // 
-            this.label283.AutoSize = true;
-            this.label283.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label283.ForeColor = System.Drawing.Color.White;
-            this.label283.Location = new System.Drawing.Point(1088, 334);
-            this.label283.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label283.Name = "label283";
-            this.label283.Size = new System.Drawing.Size(49, 30);
-            this.label283.TabIndex = 514;
-            this.label283.Text = "mV";
-            // 
-            // label_vol_data107
-            // 
-            this.label_vol_data107.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data107.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data107.Location = new System.Drawing.Point(979, 331);
-            this.label_vol_data107.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data107.Name = "label_vol_data107";
-            this.label_vol_data107.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data107.TabIndex = 513;
-            this.label_vol_data107.Text = "--";
-            // 
-            // label287
-            // 
-            this.label287.AutoSize = true;
-            this.label287.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label287.ForeColor = System.Drawing.Color.White;
-            this.label287.Location = new System.Drawing.Point(818, 334);
-            this.label287.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label287.Name = "label287";
-            this.label287.Size = new System.Drawing.Size(140, 30);
-            this.label287.TabIndex = 512;
-            this.label287.Text = "单体电压107";
-            // 
-            // label_vol_balance106
-            // 
-            this.label_vol_balance106.AutoSize = true;
-            this.label_vol_balance106.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance106.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance106.Location = new System.Drawing.Point(1154, 297);
-            this.label_vol_balance106.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance106.Name = "label_vol_balance106";
-            this.label_vol_balance106.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance106.TabIndex = 511;
-            this.label_vol_balance106.Text = "◉";
-            // 
-            // label291
-            // 
-            this.label291.AutoSize = true;
-            this.label291.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label291.ForeColor = System.Drawing.Color.White;
-            this.label291.Location = new System.Drawing.Point(1088, 299);
-            this.label291.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label291.Name = "label291";
-            this.label291.Size = new System.Drawing.Size(49, 30);
-            this.label291.TabIndex = 510;
-            this.label291.Text = "mV";
-            // 
-            // label_vol_data106
-            // 
-            this.label_vol_data106.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data106.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data106.Location = new System.Drawing.Point(979, 297);
-            this.label_vol_data106.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data106.Name = "label_vol_data106";
-            this.label_vol_data106.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data106.TabIndex = 509;
-            this.label_vol_data106.Text = "--";
-            // 
-            // label295
-            // 
-            this.label295.AutoSize = true;
-            this.label295.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label295.ForeColor = System.Drawing.Color.White;
-            this.label295.Location = new System.Drawing.Point(818, 299);
-            this.label295.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label295.Name = "label295";
-            this.label295.Size = new System.Drawing.Size(140, 30);
-            this.label295.TabIndex = 508;
-            this.label295.Text = "单体电压106";
-            // 
-            // label_vol_balance105
-            // 
-            this.label_vol_balance105.AutoSize = true;
-            this.label_vol_balance105.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance105.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance105.Location = new System.Drawing.Point(1154, 262);
-            this.label_vol_balance105.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance105.Name = "label_vol_balance105";
-            this.label_vol_balance105.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance105.TabIndex = 507;
-            this.label_vol_balance105.Text = "◉";
-            // 
-            // label299
-            // 
-            this.label299.AutoSize = true;
-            this.label299.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label299.ForeColor = System.Drawing.Color.White;
-            this.label299.Location = new System.Drawing.Point(1088, 265);
-            this.label299.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label299.Name = "label299";
-            this.label299.Size = new System.Drawing.Size(49, 30);
-            this.label299.TabIndex = 506;
-            this.label299.Text = "mV";
-            // 
-            // label_vol_data105
-            // 
-            this.label_vol_data105.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data105.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data105.Location = new System.Drawing.Point(979, 262);
-            this.label_vol_data105.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data105.Name = "label_vol_data105";
-            this.label_vol_data105.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data105.TabIndex = 505;
-            this.label_vol_data105.Text = "--";
-            // 
-            // label303
-            // 
-            this.label303.AutoSize = true;
-            this.label303.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label303.ForeColor = System.Drawing.Color.White;
-            this.label303.Location = new System.Drawing.Point(818, 265);
-            this.label303.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label303.Name = "label303";
-            this.label303.Size = new System.Drawing.Size(140, 30);
-            this.label303.TabIndex = 504;
-            this.label303.Text = "单体电压105";
-            // 
-            // label_vol_balance104
-            // 
-            this.label_vol_balance104.AutoSize = true;
-            this.label_vol_balance104.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance104.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance104.Location = new System.Drawing.Point(1154, 228);
-            this.label_vol_balance104.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance104.Name = "label_vol_balance104";
-            this.label_vol_balance104.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance104.TabIndex = 503;
-            this.label_vol_balance104.Text = "◉";
-            // 
-            // label307
-            // 
-            this.label307.AutoSize = true;
-            this.label307.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label307.ForeColor = System.Drawing.Color.White;
-            this.label307.Location = new System.Drawing.Point(1088, 231);
-            this.label307.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label307.Name = "label307";
-            this.label307.Size = new System.Drawing.Size(49, 30);
-            this.label307.TabIndex = 502;
-            this.label307.Text = "mV";
-            // 
-            // label_vol_data104
-            // 
-            this.label_vol_data104.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data104.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data104.Location = new System.Drawing.Point(979, 228);
-            this.label_vol_data104.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data104.Name = "label_vol_data104";
-            this.label_vol_data104.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data104.TabIndex = 501;
-            this.label_vol_data104.Text = "--";
-            // 
-            // label311
-            // 
-            this.label311.AutoSize = true;
-            this.label311.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label311.ForeColor = System.Drawing.Color.White;
-            this.label311.Location = new System.Drawing.Point(818, 231);
-            this.label311.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label311.Name = "label311";
-            this.label311.Size = new System.Drawing.Size(140, 30);
-            this.label311.TabIndex = 500;
-            this.label311.Text = "单体电压104";
-            // 
-            // label_vol_balance103
-            // 
-            this.label_vol_balance103.AutoSize = true;
-            this.label_vol_balance103.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance103.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance103.Location = new System.Drawing.Point(1154, 194);
-            this.label_vol_balance103.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance103.Name = "label_vol_balance103";
-            this.label_vol_balance103.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance103.TabIndex = 499;
-            this.label_vol_balance103.Text = "◉";
-            // 
-            // label315
-            // 
-            this.label315.AutoSize = true;
-            this.label315.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label315.ForeColor = System.Drawing.Color.White;
-            this.label315.Location = new System.Drawing.Point(1088, 196);
-            this.label315.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label315.Name = "label315";
-            this.label315.Size = new System.Drawing.Size(49, 30);
-            this.label315.TabIndex = 498;
-            this.label315.Text = "mV";
-            // 
-            // label_vol_data103
-            // 
-            this.label_vol_data103.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data103.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data103.Location = new System.Drawing.Point(979, 194);
-            this.label_vol_data103.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data103.Name = "label_vol_data103";
-            this.label_vol_data103.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data103.TabIndex = 497;
-            this.label_vol_data103.Text = "--";
-            // 
-            // label319
-            // 
-            this.label319.AutoSize = true;
-            this.label319.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label319.ForeColor = System.Drawing.Color.White;
-            this.label319.Location = new System.Drawing.Point(818, 196);
-            this.label319.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label319.Name = "label319";
-            this.label319.Size = new System.Drawing.Size(140, 30);
-            this.label319.TabIndex = 496;
-            this.label319.Text = "单体电压103";
-            // 
-            // label_vol_balance102
-            // 
-            this.label_vol_balance102.AutoSize = true;
-            this.label_vol_balance102.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance102.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance102.Location = new System.Drawing.Point(1154, 159);
-            this.label_vol_balance102.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance102.Name = "label_vol_balance102";
-            this.label_vol_balance102.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance102.TabIndex = 495;
-            this.label_vol_balance102.Text = "◉";
-            // 
-            // label323
-            // 
-            this.label323.AutoSize = true;
-            this.label323.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label323.ForeColor = System.Drawing.Color.White;
-            this.label323.Location = new System.Drawing.Point(1088, 162);
-            this.label323.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label323.Name = "label323";
-            this.label323.Size = new System.Drawing.Size(49, 30);
-            this.label323.TabIndex = 494;
-            this.label323.Text = "mV";
-            // 
-            // label_vol_data102
-            // 
-            this.label_vol_data102.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data102.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data102.Location = new System.Drawing.Point(979, 159);
-            this.label_vol_data102.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data102.Name = "label_vol_data102";
-            this.label_vol_data102.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data102.TabIndex = 493;
-            this.label_vol_data102.Text = "--";
-            // 
-            // label327
-            // 
-            this.label327.AutoSize = true;
-            this.label327.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label327.ForeColor = System.Drawing.Color.White;
-            this.label327.Location = new System.Drawing.Point(818, 162);
-            this.label327.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label327.Name = "label327";
-            this.label327.Size = new System.Drawing.Size(140, 30);
-            this.label327.TabIndex = 492;
-            this.label327.Text = "单体电压102";
-            // 
-            // label_vol_balance101
-            // 
-            this.label_vol_balance101.AutoSize = true;
-            this.label_vol_balance101.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance101.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance101.Location = new System.Drawing.Point(1154, 125);
-            this.label_vol_balance101.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance101.Name = "label_vol_balance101";
-            this.label_vol_balance101.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance101.TabIndex = 491;
-            this.label_vol_balance101.Text = "◉";
-            // 
-            // label331
-            // 
-            this.label331.AutoSize = true;
-            this.label331.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label331.ForeColor = System.Drawing.Color.White;
-            this.label331.Location = new System.Drawing.Point(1088, 128);
-            this.label331.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label331.Name = "label331";
-            this.label331.Size = new System.Drawing.Size(49, 30);
-            this.label331.TabIndex = 490;
-            this.label331.Text = "mV";
-            // 
-            // label_vol_data101
-            // 
-            this.label_vol_data101.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data101.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data101.Location = new System.Drawing.Point(979, 125);
-            this.label_vol_data101.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data101.Name = "label_vol_data101";
-            this.label_vol_data101.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data101.TabIndex = 489;
-            this.label_vol_data101.Text = "--";
-            // 
-            // label335
-            // 
-            this.label335.AutoSize = true;
-            this.label335.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label335.ForeColor = System.Drawing.Color.White;
-            this.label335.Location = new System.Drawing.Point(818, 128);
-            this.label335.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label335.Name = "label335";
-            this.label335.Size = new System.Drawing.Size(140, 30);
-            this.label335.TabIndex = 488;
-            this.label335.Text = "单体电压101";
-            // 
-            // label_vol_balance100
-            // 
-            this.label_vol_balance100.AutoSize = true;
-            this.label_vol_balance100.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance100.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance100.Location = new System.Drawing.Point(1154, 91);
-            this.label_vol_balance100.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance100.Name = "label_vol_balance100";
-            this.label_vol_balance100.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance100.TabIndex = 487;
-            this.label_vol_balance100.Text = "◉";
-            // 
-            // label339
-            // 
-            this.label339.AutoSize = true;
-            this.label339.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label339.ForeColor = System.Drawing.Color.White;
-            this.label339.Location = new System.Drawing.Point(1088, 91);
-            this.label339.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label339.Name = "label339";
-            this.label339.Size = new System.Drawing.Size(49, 30);
-            this.label339.TabIndex = 486;
-            this.label339.Text = "mV";
-            // 
-            // label_vol_data100
-            // 
-            this.label_vol_data100.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data100.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data100.Location = new System.Drawing.Point(979, 91);
-            this.label_vol_data100.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data100.Name = "label_vol_data100";
-            this.label_vol_data100.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data100.TabIndex = 485;
-            this.label_vol_data100.Text = "--";
-            // 
-            // label343
-            // 
-            this.label343.AutoSize = true;
-            this.label343.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label343.ForeColor = System.Drawing.Color.White;
-            this.label343.Location = new System.Drawing.Point(818, 91);
-            this.label343.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label343.Name = "label343";
-            this.label343.Size = new System.Drawing.Size(140, 30);
-            this.label343.TabIndex = 484;
-            this.label343.Text = "单体电压100";
-            // 
-            // label_vol_balance99
-            // 
-            this.label_vol_balance99.AutoSize = true;
-            this.label_vol_balance99.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance99.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance99.Location = new System.Drawing.Point(762, 743);
-            this.label_vol_balance99.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance99.Name = "label_vol_balance99";
-            this.label_vol_balance99.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance99.TabIndex = 419;
-            this.label_vol_balance99.Text = "◉";
-            // 
-            // label347
-            // 
-            this.label347.AutoSize = true;
-            this.label347.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label347.ForeColor = System.Drawing.Color.White;
-            this.label347.Location = new System.Drawing.Point(698, 743);
-            this.label347.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label347.Name = "label347";
-            this.label347.Size = new System.Drawing.Size(49, 30);
-            this.label347.TabIndex = 418;
-            this.label347.Text = "mV";
-            // 
-            // label_vol_data99
-            // 
-            this.label_vol_data99.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data99.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data99.Location = new System.Drawing.Point(598, 743);
-            this.label_vol_data99.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data99.Name = "label_vol_data99";
-            this.label_vol_data99.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data99.TabIndex = 417;
-            this.label_vol_data99.Text = "--";
-            // 
-            // label351
-            // 
-            this.label351.AutoSize = true;
-            this.label351.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label351.ForeColor = System.Drawing.Color.White;
-            this.label351.Location = new System.Drawing.Point(432, 744);
-            this.label351.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label351.Name = "label351";
-            this.label351.Size = new System.Drawing.Size(127, 30);
-            this.label351.TabIndex = 416;
-            this.label351.Text = "单体电压99";
-            // 
-            // label_vol_balance98
-            // 
-            this.label_vol_balance98.AutoSize = true;
-            this.label_vol_balance98.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance98.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance98.Location = new System.Drawing.Point(762, 700);
-            this.label_vol_balance98.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance98.Name = "label_vol_balance98";
-            this.label_vol_balance98.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance98.TabIndex = 415;
-            this.label_vol_balance98.Text = "◉";
-            // 
-            // label355
-            // 
-            this.label355.AutoSize = true;
-            this.label355.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label355.ForeColor = System.Drawing.Color.White;
-            this.label355.Location = new System.Drawing.Point(698, 700);
-            this.label355.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label355.Name = "label355";
-            this.label355.Size = new System.Drawing.Size(49, 30);
-            this.label355.TabIndex = 414;
-            this.label355.Text = "mV";
-            // 
-            // label_vol_data98
-            // 
-            this.label_vol_data98.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data98.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data98.Location = new System.Drawing.Point(598, 700);
-            this.label_vol_data98.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data98.Name = "label_vol_data98";
-            this.label_vol_data98.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data98.TabIndex = 413;
-            this.label_vol_data98.Text = "--";
-            // 
-            // label359
-            // 
-            this.label359.AutoSize = true;
-            this.label359.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label359.ForeColor = System.Drawing.Color.White;
-            this.label359.Location = new System.Drawing.Point(430, 708);
-            this.label359.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label359.Name = "label359";
-            this.label359.Size = new System.Drawing.Size(127, 30);
-            this.label359.TabIndex = 412;
-            this.label359.Text = "单体电压98";
-            // 
-            // label_vol_balance97
-            // 
-            this.label_vol_balance97.AutoSize = true;
-            this.label_vol_balance97.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance97.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance97.Location = new System.Drawing.Point(762, 666);
-            this.label_vol_balance97.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance97.Name = "label_vol_balance97";
-            this.label_vol_balance97.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance97.TabIndex = 411;
-            this.label_vol_balance97.Text = "◉";
-            // 
-            // label363
-            // 
-            this.label363.AutoSize = true;
-            this.label363.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label363.ForeColor = System.Drawing.Color.White;
-            this.label363.Location = new System.Drawing.Point(698, 666);
-            this.label363.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label363.Name = "label363";
-            this.label363.Size = new System.Drawing.Size(49, 30);
-            this.label363.TabIndex = 410;
-            this.label363.Text = "mV";
-            // 
-            // label_vol_data97
-            // 
-            this.label_vol_data97.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data97.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data97.Location = new System.Drawing.Point(598, 666);
-            this.label_vol_data97.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data97.Name = "label_vol_data97";
-            this.label_vol_data97.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data97.TabIndex = 409;
-            this.label_vol_data97.Text = "--";
-            // 
-            // label367
-            // 
-            this.label367.AutoSize = true;
-            this.label367.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label367.ForeColor = System.Drawing.Color.White;
-            this.label367.Location = new System.Drawing.Point(430, 674);
-            this.label367.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label367.Name = "label367";
-            this.label367.Size = new System.Drawing.Size(127, 30);
-            this.label367.TabIndex = 408;
-            this.label367.Text = "单体电压97";
-            // 
-            // label_vol_balance96
-            // 
-            this.label_vol_balance96.AutoSize = true;
-            this.label_vol_balance96.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance96.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance96.Location = new System.Drawing.Point(762, 632);
-            this.label_vol_balance96.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance96.Name = "label_vol_balance96";
-            this.label_vol_balance96.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance96.TabIndex = 407;
-            this.label_vol_balance96.Text = "◉";
-            // 
-            // label379
-            // 
-            this.label379.AutoSize = true;
-            this.label379.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label379.ForeColor = System.Drawing.Color.White;
-            this.label379.Location = new System.Drawing.Point(698, 632);
-            this.label379.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label379.Name = "label379";
-            this.label379.Size = new System.Drawing.Size(49, 30);
-            this.label379.TabIndex = 406;
-            this.label379.Text = "mV";
-            // 
-            // label_vol_data96
-            // 
-            this.label_vol_data96.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data96.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data96.Location = new System.Drawing.Point(598, 632);
-            this.label_vol_data96.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data96.Name = "label_vol_data96";
-            this.label_vol_data96.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data96.TabIndex = 405;
-            this.label_vol_data96.Text = "--";
-            // 
-            // label383
-            // 
-            this.label383.AutoSize = true;
-            this.label383.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label383.ForeColor = System.Drawing.Color.White;
-            this.label383.Location = new System.Drawing.Point(430, 640);
-            this.label383.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label383.Name = "label383";
-            this.label383.Size = new System.Drawing.Size(127, 30);
-            this.label383.TabIndex = 404;
-            this.label383.Text = "单体电压96";
-            // 
-            // label_vol_balance95
-            // 
-            this.label_vol_balance95.AutoSize = true;
-            this.label_vol_balance95.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance95.Location = new System.Drawing.Point(762, 598);
-            this.label_vol_balance95.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance95.Name = "label_vol_balance95";
-            this.label_vol_balance95.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance95.TabIndex = 383;
-            this.label_vol_balance95.Text = "◉";
-            // 
-            // label194
-            // 
-            this.label194.AutoSize = true;
-            this.label194.Location = new System.Drawing.Point(698, 598);
-            this.label194.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label194.Name = "label194";
-            this.label194.Size = new System.Drawing.Size(49, 30);
-            this.label194.TabIndex = 382;
-            this.label194.Text = "mV";
-            // 
-            // label_vol_data95
-            // 
-            this.label_vol_data95.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data95.Location = new System.Drawing.Point(598, 598);
-            this.label_vol_data95.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data95.Name = "label_vol_data95";
-            this.label_vol_data95.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data95.TabIndex = 381;
-            this.label_vol_data95.Text = "--";
-            // 
-            // label196
-            // 
-            this.label196.AutoSize = true;
-            this.label196.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label196.Location = new System.Drawing.Point(430, 605);
-            this.label196.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label196.Name = "label196";
-            this.label196.Size = new System.Drawing.Size(127, 30);
-            this.label196.TabIndex = 380;
-            this.label196.Text = "单体电压95";
-            // 
-            // label_vol_balance94
-            // 
-            this.label_vol_balance94.AutoSize = true;
-            this.label_vol_balance94.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance94.Location = new System.Drawing.Point(762, 563);
-            this.label_vol_balance94.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance94.Name = "label_vol_balance94";
-            this.label_vol_balance94.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance94.TabIndex = 379;
-            this.label_vol_balance94.Text = "◉";
-            // 
-            // label198
-            // 
-            this.label198.AutoSize = true;
-            this.label198.Location = new System.Drawing.Point(698, 563);
-            this.label198.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label198.Name = "label198";
-            this.label198.Size = new System.Drawing.Size(49, 30);
-            this.label198.TabIndex = 378;
-            this.label198.Text = "mV";
-            // 
-            // label_vol_data94
-            // 
-            this.label_vol_data94.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data94.Location = new System.Drawing.Point(598, 563);
-            this.label_vol_data94.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data94.Name = "label_vol_data94";
-            this.label_vol_data94.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data94.TabIndex = 377;
-            this.label_vol_data94.Text = "--";
-            // 
-            // label200
-            // 
-            this.label200.AutoSize = true;
-            this.label200.Location = new System.Drawing.Point(430, 571);
-            this.label200.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label200.Name = "label200";
-            this.label200.Size = new System.Drawing.Size(127, 30);
-            this.label200.TabIndex = 376;
-            this.label200.Text = "单体电压94";
-            // 
-            // label_vol_balance93
-            // 
-            this.label_vol_balance93.AutoSize = true;
-            this.label_vol_balance93.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance93.Location = new System.Drawing.Point(762, 529);
-            this.label_vol_balance93.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance93.Name = "label_vol_balance93";
-            this.label_vol_balance93.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance93.TabIndex = 375;
-            this.label_vol_balance93.Text = "◉";
-            // 
-            // label202
-            // 
-            this.label202.AutoSize = true;
-            this.label202.Location = new System.Drawing.Point(698, 529);
-            this.label202.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label202.Name = "label202";
-            this.label202.Size = new System.Drawing.Size(49, 30);
-            this.label202.TabIndex = 374;
-            this.label202.Text = "mV";
-            // 
-            // label_vol_data93
-            // 
-            this.label_vol_data93.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data93.Location = new System.Drawing.Point(598, 529);
-            this.label_vol_data93.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data93.Name = "label_vol_data93";
-            this.label_vol_data93.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data93.TabIndex = 373;
-            this.label_vol_data93.Text = "--";
-            // 
-            // label204
-            // 
-            this.label204.AutoSize = true;
-            this.label204.Location = new System.Drawing.Point(430, 537);
-            this.label204.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label204.Name = "label204";
-            this.label204.Size = new System.Drawing.Size(127, 30);
-            this.label204.TabIndex = 372;
-            this.label204.Text = "单体电压93";
-            // 
-            // label_vol_balance92
-            // 
-            this.label_vol_balance92.AutoSize = true;
-            this.label_vol_balance92.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance92.Location = new System.Drawing.Point(762, 495);
-            this.label_vol_balance92.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance92.Name = "label_vol_balance92";
-            this.label_vol_balance92.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance92.TabIndex = 371;
-            this.label_vol_balance92.Text = "◉";
-            // 
-            // label206
-            // 
-            this.label206.AutoSize = true;
-            this.label206.Location = new System.Drawing.Point(698, 495);
-            this.label206.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label206.Name = "label206";
-            this.label206.Size = new System.Drawing.Size(49, 30);
-            this.label206.TabIndex = 370;
-            this.label206.Text = "mV";
-            // 
-            // label_vol_data92
-            // 
-            this.label_vol_data92.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data92.Location = new System.Drawing.Point(598, 495);
-            this.label_vol_data92.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data92.Name = "label_vol_data92";
-            this.label_vol_data92.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data92.TabIndex = 369;
-            this.label_vol_data92.Text = "--";
-            // 
-            // label208
-            // 
-            this.label208.AutoSize = true;
-            this.label208.Location = new System.Drawing.Point(430, 502);
-            this.label208.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label208.Name = "label208";
-            this.label208.Size = new System.Drawing.Size(127, 30);
-            this.label208.TabIndex = 368;
-            this.label208.Text = "单体电压92";
-            // 
-            // label_vol_balance91
-            // 
-            this.label_vol_balance91.AutoSize = true;
-            this.label_vol_balance91.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance91.Location = new System.Drawing.Point(762, 460);
-            this.label_vol_balance91.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance91.Name = "label_vol_balance91";
-            this.label_vol_balance91.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance91.TabIndex = 367;
-            this.label_vol_balance91.Text = "◉";
-            // 
-            // label210
-            // 
-            this.label210.AutoSize = true;
-            this.label210.Location = new System.Drawing.Point(698, 460);
-            this.label210.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label210.Name = "label210";
-            this.label210.Size = new System.Drawing.Size(49, 30);
-            this.label210.TabIndex = 366;
-            this.label210.Text = "mV";
-            // 
-            // label_vol_data91
-            // 
-            this.label_vol_data91.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data91.Location = new System.Drawing.Point(598, 460);
-            this.label_vol_data91.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data91.Name = "label_vol_data91";
-            this.label_vol_data91.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data91.TabIndex = 365;
-            this.label_vol_data91.Text = "--";
-            // 
-            // label212
-            // 
-            this.label212.AutoSize = true;
-            this.label212.Location = new System.Drawing.Point(430, 468);
-            this.label212.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label212.Name = "label212";
-            this.label212.Size = new System.Drawing.Size(127, 30);
-            this.label212.TabIndex = 364;
-            this.label212.Text = "单体电压91";
-            // 
-            // label_vol_balance90
-            // 
-            this.label_vol_balance90.AutoSize = true;
-            this.label_vol_balance90.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance90.Location = new System.Drawing.Point(762, 426);
-            this.label_vol_balance90.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance90.Name = "label_vol_balance90";
-            this.label_vol_balance90.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance90.TabIndex = 363;
-            this.label_vol_balance90.Text = "◉";
-            // 
-            // label214
-            // 
-            this.label214.AutoSize = true;
-            this.label214.Location = new System.Drawing.Point(698, 426);
-            this.label214.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label214.Name = "label214";
-            this.label214.Size = new System.Drawing.Size(49, 30);
-            this.label214.TabIndex = 362;
-            this.label214.Text = "mV";
-            // 
-            // label_vol_data90
-            // 
-            this.label_vol_data90.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data90.Location = new System.Drawing.Point(598, 426);
-            this.label_vol_data90.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data90.Name = "label_vol_data90";
-            this.label_vol_data90.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data90.TabIndex = 361;
-            this.label_vol_data90.Text = "--";
-            // 
-            // label216
-            // 
-            this.label216.AutoSize = true;
-            this.label216.Location = new System.Drawing.Point(430, 434);
-            this.label216.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label216.Name = "label216";
-            this.label216.Size = new System.Drawing.Size(127, 30);
-            this.label216.TabIndex = 360;
-            this.label216.Text = "单体电压90";
-            // 
-            // label_vol_balance89
-            // 
-            this.label_vol_balance89.AutoSize = true;
-            this.label_vol_balance89.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance89.Location = new System.Drawing.Point(762, 392);
-            this.label_vol_balance89.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance89.Name = "label_vol_balance89";
-            this.label_vol_balance89.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance89.TabIndex = 359;
-            this.label_vol_balance89.Text = "◉";
-            // 
-            // label218
-            // 
-            this.label218.AutoSize = true;
-            this.label218.Location = new System.Drawing.Point(698, 392);
-            this.label218.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label218.Name = "label218";
-            this.label218.Size = new System.Drawing.Size(49, 30);
-            this.label218.TabIndex = 358;
-            this.label218.Text = "mV";
-            // 
-            // label_vol_data89
-            // 
-            this.label_vol_data89.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data89.Location = new System.Drawing.Point(598, 392);
-            this.label_vol_data89.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data89.Name = "label_vol_data89";
-            this.label_vol_data89.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data89.TabIndex = 357;
-            this.label_vol_data89.Text = "--";
-            // 
-            // label220
-            // 
-            this.label220.AutoSize = true;
-            this.label220.ForeColor = System.Drawing.Color.DeepSkyBlue;
-            this.label220.Location = new System.Drawing.Point(430, 400);
-            this.label220.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label220.Name = "label220";
-            this.label220.Size = new System.Drawing.Size(127, 30);
-            this.label220.TabIndex = 356;
-            this.label220.Text = "单体电压89";
-            // 
-            // label_vol_balance88
-            // 
-            this.label_vol_balance88.AutoSize = true;
-            this.label_vol_balance88.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance88.Location = new System.Drawing.Point(762, 357);
-            this.label_vol_balance88.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance88.Name = "label_vol_balance88";
-            this.label_vol_balance88.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance88.TabIndex = 355;
-            this.label_vol_balance88.Text = "◉";
-            // 
-            // label222
-            // 
-            this.label222.AutoSize = true;
-            this.label222.Location = new System.Drawing.Point(698, 357);
-            this.label222.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label222.Name = "label222";
-            this.label222.Size = new System.Drawing.Size(49, 30);
-            this.label222.TabIndex = 354;
-            this.label222.Text = "mV";
-            // 
-            // label_vol_data88
-            // 
-            this.label_vol_data88.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data88.Location = new System.Drawing.Point(598, 357);
-            this.label_vol_data88.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data88.Name = "label_vol_data88";
-            this.label_vol_data88.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data88.TabIndex = 353;
-            this.label_vol_data88.Text = "--";
-            // 
-            // label224
-            // 
-            this.label224.AutoSize = true;
-            this.label224.Location = new System.Drawing.Point(430, 365);
-            this.label224.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label224.Name = "label224";
-            this.label224.Size = new System.Drawing.Size(127, 30);
-            this.label224.TabIndex = 352;
-            this.label224.Text = "单体电压88";
-            // 
-            // label_vol_balance87
-            // 
-            this.label_vol_balance87.AutoSize = true;
-            this.label_vol_balance87.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance87.Location = new System.Drawing.Point(762, 323);
-            this.label_vol_balance87.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance87.Name = "label_vol_balance87";
-            this.label_vol_balance87.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance87.TabIndex = 351;
-            this.label_vol_balance87.Text = "◉";
-            // 
-            // label226
-            // 
-            this.label226.AutoSize = true;
-            this.label226.Location = new System.Drawing.Point(698, 323);
-            this.label226.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label226.Name = "label226";
-            this.label226.Size = new System.Drawing.Size(49, 30);
-            this.label226.TabIndex = 350;
-            this.label226.Text = "mV";
-            // 
-            // label_vol_data87
-            // 
-            this.label_vol_data87.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data87.Location = new System.Drawing.Point(598, 323);
-            this.label_vol_data87.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data87.Name = "label_vol_data87";
-            this.label_vol_data87.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data87.TabIndex = 349;
-            this.label_vol_data87.Text = "--";
-            // 
-            // label228
-            // 
-            this.label228.AutoSize = true;
-            this.label228.Location = new System.Drawing.Point(430, 331);
-            this.label228.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label228.Name = "label228";
-            this.label228.Size = new System.Drawing.Size(127, 30);
-            this.label228.TabIndex = 348;
-            this.label228.Text = "单体电压87";
-            // 
-            // label_vol_balance86
-            // 
-            this.label_vol_balance86.AutoSize = true;
-            this.label_vol_balance86.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance86.Location = new System.Drawing.Point(762, 289);
-            this.label_vol_balance86.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance86.Name = "label_vol_balance86";
-            this.label_vol_balance86.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance86.TabIndex = 347;
-            this.label_vol_balance86.Text = "◉";
-            // 
-            // label230
-            // 
-            this.label230.AutoSize = true;
-            this.label230.Location = new System.Drawing.Point(698, 289);
-            this.label230.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label230.Name = "label230";
-            this.label230.Size = new System.Drawing.Size(49, 30);
-            this.label230.TabIndex = 346;
-            this.label230.Text = "mV";
-            // 
-            // label_vol_data86
-            // 
-            this.label_vol_data86.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data86.Location = new System.Drawing.Point(598, 289);
-            this.label_vol_data86.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data86.Name = "label_vol_data86";
-            this.label_vol_data86.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data86.TabIndex = 345;
-            this.label_vol_data86.Text = "--";
-            // 
-            // label232
-            // 
-            this.label232.AutoSize = true;
-            this.label232.Location = new System.Drawing.Point(430, 297);
-            this.label232.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label232.Name = "label232";
-            this.label232.Size = new System.Drawing.Size(127, 30);
-            this.label232.TabIndex = 344;
-            this.label232.Text = "单体电压86";
-            // 
-            // label_vol_balance85
-            // 
-            this.label_vol_balance85.AutoSize = true;
-            this.label_vol_balance85.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance85.Location = new System.Drawing.Point(762, 254);
-            this.label_vol_balance85.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance85.Name = "label_vol_balance85";
-            this.label_vol_balance85.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance85.TabIndex = 343;
-            this.label_vol_balance85.Text = "◉";
-            // 
-            // label234
-            // 
-            this.label234.AutoSize = true;
-            this.label234.Location = new System.Drawing.Point(698, 254);
-            this.label234.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label234.Name = "label234";
-            this.label234.Size = new System.Drawing.Size(49, 30);
-            this.label234.TabIndex = 342;
-            this.label234.Text = "mV";
-            // 
-            // label_vol_data85
-            // 
-            this.label_vol_data85.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data85.Location = new System.Drawing.Point(598, 254);
-            this.label_vol_data85.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data85.Name = "label_vol_data85";
-            this.label_vol_data85.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data85.TabIndex = 341;
-            this.label_vol_data85.Text = "--";
-            // 
-            // label236
-            // 
-            this.label236.AutoSize = true;
-            this.label236.Location = new System.Drawing.Point(430, 262);
-            this.label236.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label236.Name = "label236";
-            this.label236.Size = new System.Drawing.Size(127, 30);
-            this.label236.TabIndex = 340;
-            this.label236.Text = "单体电压85";
-            // 
-            // label_vol_balance84
-            // 
-            this.label_vol_balance84.AutoSize = true;
-            this.label_vol_balance84.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance84.Location = new System.Drawing.Point(762, 220);
-            this.label_vol_balance84.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance84.Name = "label_vol_balance84";
-            this.label_vol_balance84.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance84.TabIndex = 339;
-            this.label_vol_balance84.Text = "◉";
-            // 
-            // label238
-            // 
-            this.label238.AutoSize = true;
-            this.label238.Location = new System.Drawing.Point(698, 220);
-            this.label238.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label238.Name = "label238";
-            this.label238.Size = new System.Drawing.Size(49, 30);
-            this.label238.TabIndex = 338;
-            this.label238.Text = "mV";
-            // 
-            // label_vol_data84
-            // 
-            this.label_vol_data84.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data84.Location = new System.Drawing.Point(598, 220);
-            this.label_vol_data84.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data84.Name = "label_vol_data84";
-            this.label_vol_data84.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data84.TabIndex = 337;
-            this.label_vol_data84.Text = "--";
-            // 
-            // label240
-            // 
-            this.label240.AutoSize = true;
-            this.label240.Location = new System.Drawing.Point(430, 228);
-            this.label240.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label240.Name = "label240";
-            this.label240.Size = new System.Drawing.Size(127, 30);
-            this.label240.TabIndex = 336;
-            this.label240.Text = "单体电压84";
-            // 
-            // label_vol_balance83
-            // 
-            this.label_vol_balance83.AutoSize = true;
-            this.label_vol_balance83.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance83.Location = new System.Drawing.Point(762, 186);
-            this.label_vol_balance83.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance83.Name = "label_vol_balance83";
-            this.label_vol_balance83.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance83.TabIndex = 335;
-            this.label_vol_balance83.Text = "◉";
-            // 
-            // label242
-            // 
-            this.label242.AutoSize = true;
-            this.label242.Location = new System.Drawing.Point(698, 186);
-            this.label242.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label242.Name = "label242";
-            this.label242.Size = new System.Drawing.Size(49, 30);
-            this.label242.TabIndex = 334;
-            this.label242.Text = "mV";
-            // 
-            // label_vol_data83
-            // 
-            this.label_vol_data83.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data83.Location = new System.Drawing.Point(598, 186);
-            this.label_vol_data83.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data83.Name = "label_vol_data83";
-            this.label_vol_data83.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data83.TabIndex = 333;
-            this.label_vol_data83.Text = "--";
-            // 
-            // label244
-            // 
-            this.label244.AutoSize = true;
-            this.label244.Location = new System.Drawing.Point(430, 194);
-            this.label244.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label244.Name = "label244";
-            this.label244.Size = new System.Drawing.Size(127, 30);
-            this.label244.TabIndex = 332;
-            this.label244.Text = "单体电压83";
-            // 
-            // label_vol_balance82
-            // 
-            this.label_vol_balance82.AutoSize = true;
-            this.label_vol_balance82.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance82.Location = new System.Drawing.Point(762, 151);
-            this.label_vol_balance82.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance82.Name = "label_vol_balance82";
-            this.label_vol_balance82.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance82.TabIndex = 331;
-            this.label_vol_balance82.Text = "◉";
-            // 
-            // label246
-            // 
-            this.label246.AutoSize = true;
-            this.label246.Location = new System.Drawing.Point(698, 151);
-            this.label246.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label246.Name = "label246";
-            this.label246.Size = new System.Drawing.Size(49, 30);
-            this.label246.TabIndex = 330;
-            this.label246.Text = "mV";
-            // 
-            // label_vol_data82
-            // 
-            this.label_vol_data82.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data82.Location = new System.Drawing.Point(598, 151);
-            this.label_vol_data82.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data82.Name = "label_vol_data82";
-            this.label_vol_data82.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data82.TabIndex = 329;
-            this.label_vol_data82.Text = "--";
-            // 
-            // label248
-            // 
-            this.label248.AutoSize = true;
-            this.label248.Location = new System.Drawing.Point(430, 159);
-            this.label248.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label248.Name = "label248";
-            this.label248.Size = new System.Drawing.Size(127, 30);
-            this.label248.TabIndex = 328;
-            this.label248.Text = "单体电压82";
-            // 
-            // label_vol_balance81
-            // 
-            this.label_vol_balance81.AutoSize = true;
-            this.label_vol_balance81.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance81.Location = new System.Drawing.Point(762, 117);
-            this.label_vol_balance81.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance81.Name = "label_vol_balance81";
-            this.label_vol_balance81.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance81.TabIndex = 327;
-            this.label_vol_balance81.Text = "◉";
-            // 
-            // label250
-            // 
-            this.label250.AutoSize = true;
-            this.label250.Location = new System.Drawing.Point(698, 117);
-            this.label250.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label250.Name = "label250";
-            this.label250.Size = new System.Drawing.Size(49, 30);
-            this.label250.TabIndex = 326;
-            this.label250.Text = "mV";
-            // 
-            // label_vol_data81
-            // 
-            this.label_vol_data81.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data81.Location = new System.Drawing.Point(598, 117);
-            this.label_vol_data81.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data81.Name = "label_vol_data81";
-            this.label_vol_data81.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data81.TabIndex = 325;
-            this.label_vol_data81.Text = "--";
-            // 
-            // label252
-            // 
-            this.label252.AutoSize = true;
-            this.label252.Location = new System.Drawing.Point(430, 125);
-            this.label252.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label252.Name = "label252";
-            this.label252.Size = new System.Drawing.Size(127, 30);
-            this.label252.TabIndex = 324;
-            this.label252.Text = "单体电压81";
-            // 
-            // label_vol_balance80
-            // 
-            this.label_vol_balance80.AutoSize = true;
-            this.label_vol_balance80.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance80.Location = new System.Drawing.Point(762, 91);
-            this.label_vol_balance80.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance80.Name = "label_vol_balance80";
-            this.label_vol_balance80.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance80.TabIndex = 323;
-            this.label_vol_balance80.Text = "◉";
-            // 
-            // label254
-            // 
-            this.label254.AutoSize = true;
-            this.label254.Location = new System.Drawing.Point(698, 91);
-            this.label254.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label254.Name = "label254";
-            this.label254.Size = new System.Drawing.Size(49, 30);
-            this.label254.TabIndex = 322;
-            this.label254.Text = "mV";
-            // 
-            // label_vol_data80
-            // 
-            this.label_vol_data80.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data80.Location = new System.Drawing.Point(598, 91);
-            this.label_vol_data80.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data80.Name = "label_vol_data80";
-            this.label_vol_data80.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data80.TabIndex = 321;
-            this.label_vol_data80.Text = "--";
-            // 
-            // label256
-            // 
-            this.label256.AutoSize = true;
-            this.label256.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label256.ForeColor = System.Drawing.Color.White;
-            this.label256.Location = new System.Drawing.Point(430, 91);
-            this.label256.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label256.Name = "label256";
-            this.label256.Size = new System.Drawing.Size(127, 30);
-            this.label256.TabIndex = 320;
-            this.label256.Text = "单体电压80";
-            // 
-            // label_vol_balance79
-            // 
-            this.label_vol_balance79.AutoSize = true;
-            this.label_vol_balance79.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance79.Location = new System.Drawing.Point(376, 743);
-            this.label_vol_balance79.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance79.Name = "label_vol_balance79";
-            this.label_vol_balance79.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance79.TabIndex = 319;
-            this.label_vol_balance79.Text = "◉";
-            // 
-            // label258
-            // 
-            this.label258.AutoSize = true;
-            this.label258.Location = new System.Drawing.Point(305, 743);
-            this.label258.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label258.Name = "label258";
-            this.label258.Size = new System.Drawing.Size(49, 30);
-            this.label258.TabIndex = 318;
-            this.label258.Text = "mV";
-            // 
-            // label_vol_data79
-            // 
-            this.label_vol_data79.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data79.Location = new System.Drawing.Point(203, 743);
-            this.label_vol_data79.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data79.Name = "label_vol_data79";
-            this.label_vol_data79.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data79.TabIndex = 317;
-            this.label_vol_data79.Text = "--";
-            // 
-            // label260
-            // 
-            this.label260.AutoSize = true;
-            this.label260.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label260.ForeColor = System.Drawing.Color.White;
-            this.label260.Location = new System.Drawing.Point(28, 744);
-            this.label260.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label260.Name = "label260";
-            this.label260.Size = new System.Drawing.Size(127, 30);
-            this.label260.TabIndex = 316;
-            this.label260.Text = "单体电压79";
-            // 
-            // label_vol_balance78
-            // 
-            this.label_vol_balance78.AutoSize = true;
-            this.label_vol_balance78.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance78.Location = new System.Drawing.Point(376, 713);
-            this.label_vol_balance78.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance78.Name = "label_vol_balance78";
-            this.label_vol_balance78.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance78.TabIndex = 315;
-            this.label_vol_balance78.Text = "◉";
-            // 
-            // label262
-            // 
-            this.label262.AutoSize = true;
-            this.label262.Location = new System.Drawing.Point(305, 709);
-            this.label262.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label262.Name = "label262";
-            this.label262.Size = new System.Drawing.Size(49, 30);
-            this.label262.TabIndex = 314;
-            this.label262.Text = "mV";
-            // 
-            // label_vol_data78
-            // 
-            this.label_vol_data78.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data78.Location = new System.Drawing.Point(203, 708);
-            this.label_vol_data78.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data78.Name = "label_vol_data78";
-            this.label_vol_data78.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data78.TabIndex = 313;
-            this.label_vol_data78.Text = "--";
-            // 
-            // label264
-            // 
-            this.label264.AutoSize = true;
-            this.label264.Location = new System.Drawing.Point(28, 711);
-            this.label264.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label264.Name = "label264";
-            this.label264.Size = new System.Drawing.Size(127, 30);
-            this.label264.TabIndex = 312;
-            this.label264.Text = "单体电压78";
-            // 
-            // label_vol_balance77
-            // 
-            this.label_vol_balance77.AutoSize = true;
-            this.label_vol_balance77.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance77.Location = new System.Drawing.Point(376, 678);
-            this.label_vol_balance77.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance77.Name = "label_vol_balance77";
-            this.label_vol_balance77.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance77.TabIndex = 311;
-            this.label_vol_balance77.Text = "◉";
-            // 
-            // label266
-            // 
-            this.label266.AutoSize = true;
-            this.label266.Location = new System.Drawing.Point(305, 674);
-            this.label266.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label266.Name = "label266";
-            this.label266.Size = new System.Drawing.Size(49, 30);
-            this.label266.TabIndex = 310;
-            this.label266.Text = "mV";
-            // 
-            // label_vol_data77
-            // 
-            this.label_vol_data77.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data77.Location = new System.Drawing.Point(203, 674);
-            this.label_vol_data77.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data77.Name = "label_vol_data77";
-            this.label_vol_data77.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data77.TabIndex = 309;
-            this.label_vol_data77.Text = "--";
-            // 
-            // label268
-            // 
-            this.label268.AutoSize = true;
-            this.label268.Location = new System.Drawing.Point(28, 677);
-            this.label268.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label268.Name = "label268";
-            this.label268.Size = new System.Drawing.Size(127, 30);
-            this.label268.TabIndex = 308;
-            this.label268.Text = "单体电压77";
-            // 
-            // label_vol_balance76
-            // 
-            this.label_vol_balance76.AutoSize = true;
-            this.label_vol_balance76.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance76.Location = new System.Drawing.Point(376, 644);
-            this.label_vol_balance76.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance76.Name = "label_vol_balance76";
-            this.label_vol_balance76.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance76.TabIndex = 307;
-            this.label_vol_balance76.Text = "◉";
-            // 
-            // label270
-            // 
-            this.label270.AutoSize = true;
-            this.label270.Location = new System.Drawing.Point(305, 640);
-            this.label270.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label270.Name = "label270";
-            this.label270.Size = new System.Drawing.Size(49, 30);
-            this.label270.TabIndex = 306;
-            this.label270.Text = "mV";
-            // 
-            // label_vol_data76
-            // 
-            this.label_vol_data76.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data76.Location = new System.Drawing.Point(203, 640);
-            this.label_vol_data76.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data76.Name = "label_vol_data76";
-            this.label_vol_data76.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data76.TabIndex = 305;
-            this.label_vol_data76.Text = "--";
-            // 
-            // label272
-            // 
-            this.label272.AutoSize = true;
-            this.label272.Location = new System.Drawing.Point(28, 642);
-            this.label272.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label272.Name = "label272";
-            this.label272.Size = new System.Drawing.Size(127, 30);
-            this.label272.TabIndex = 304;
-            this.label272.Text = "单体电压76";
-            // 
-            // label_vol_balance75
-            // 
-            this.label_vol_balance75.AutoSize = true;
-            this.label_vol_balance75.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance75.Location = new System.Drawing.Point(376, 610);
-            this.label_vol_balance75.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance75.Name = "label_vol_balance75";
-            this.label_vol_balance75.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance75.TabIndex = 303;
-            this.label_vol_balance75.Text = "◉";
-            // 
-            // label274
-            // 
-            this.label274.AutoSize = true;
-            this.label274.Location = new System.Drawing.Point(305, 602);
-            this.label274.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label274.Name = "label274";
-            this.label274.Size = new System.Drawing.Size(49, 30);
-            this.label274.TabIndex = 302;
-            this.label274.Text = "mV";
-            // 
-            // label_vol_data75
-            // 
-            this.label_vol_data75.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data75.Location = new System.Drawing.Point(203, 605);
-            this.label_vol_data75.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data75.Name = "label_vol_data75";
-            this.label_vol_data75.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data75.TabIndex = 301;
-            this.label_vol_data75.Text = "--";
-            // 
-            // label276
-            // 
-            this.label276.AutoSize = true;
-            this.label276.Location = new System.Drawing.Point(28, 608);
-            this.label276.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label276.Name = "label276";
-            this.label276.Size = new System.Drawing.Size(127, 30);
-            this.label276.TabIndex = 300;
-            this.label276.Text = "单体电压75";
-            // 
-            // label_vol_balance74
-            // 
-            this.label_vol_balance74.AutoSize = true;
-            this.label_vol_balance74.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance74.Location = new System.Drawing.Point(376, 576);
-            this.label_vol_balance74.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance74.Name = "label_vol_balance74";
-            this.label_vol_balance74.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance74.TabIndex = 299;
-            this.label_vol_balance74.Text = "◉";
-            // 
-            // label278
-            // 
-            this.label278.AutoSize = true;
-            this.label278.Location = new System.Drawing.Point(305, 563);
-            this.label278.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label278.Name = "label278";
-            this.label278.Size = new System.Drawing.Size(49, 30);
-            this.label278.TabIndex = 298;
-            this.label278.Text = "mV";
-            // 
-            // label_vol_data74
-            // 
-            this.label_vol_data74.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data74.Location = new System.Drawing.Point(203, 571);
-            this.label_vol_data74.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data74.Name = "label_vol_data74";
-            this.label_vol_data74.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data74.TabIndex = 297;
-            this.label_vol_data74.Text = "--";
-            // 
-            // label280
-            // 
-            this.label280.AutoSize = true;
-            this.label280.Location = new System.Drawing.Point(28, 574);
-            this.label280.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label280.Name = "label280";
-            this.label280.Size = new System.Drawing.Size(127, 30);
-            this.label280.TabIndex = 296;
-            this.label280.Text = "单体电压74";
-            // 
-            // label_vol_balance73
-            // 
-            this.label_vol_balance73.AutoSize = true;
-            this.label_vol_balance73.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance73.Location = new System.Drawing.Point(376, 541);
-            this.label_vol_balance73.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance73.Name = "label_vol_balance73";
-            this.label_vol_balance73.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance73.TabIndex = 295;
-            this.label_vol_balance73.Text = "◉";
-            // 
-            // label282
-            // 
-            this.label282.AutoSize = true;
-            this.label282.Location = new System.Drawing.Point(305, 530);
-            this.label282.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label282.Name = "label282";
-            this.label282.Size = new System.Drawing.Size(49, 30);
-            this.label282.TabIndex = 294;
-            this.label282.Text = "mV";
-            // 
-            // label_vol_data73
-            // 
-            this.label_vol_data73.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data73.Location = new System.Drawing.Point(203, 537);
-            this.label_vol_data73.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data73.Name = "label_vol_data73";
-            this.label_vol_data73.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data73.TabIndex = 293;
-            this.label_vol_data73.Text = "--";
-            // 
-            // label284
-            // 
-            this.label284.AutoSize = true;
-            this.label284.Location = new System.Drawing.Point(28, 539);
-            this.label284.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label284.Name = "label284";
-            this.label284.Size = new System.Drawing.Size(127, 30);
-            this.label284.TabIndex = 292;
-            this.label284.Text = "单体电压73";
-            // 
-            // label_vol_balance71
-            // 
-            this.label_vol_balance71.AutoSize = true;
-            this.label_vol_balance71.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance71.Location = new System.Drawing.Point(376, 473);
-            this.label_vol_balance71.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance71.Name = "label_vol_balance71";
-            this.label_vol_balance71.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance71.TabIndex = 291;
-            this.label_vol_balance71.Text = "◉";
-            // 
-            // label286
-            // 
-            this.label286.AutoSize = true;
-            this.label286.Location = new System.Drawing.Point(305, 463);
-            this.label286.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label286.Name = "label286";
-            this.label286.Size = new System.Drawing.Size(49, 30);
-            this.label286.TabIndex = 290;
-            this.label286.Text = "mV";
-            // 
-            // label_vol_data71
-            // 
-            this.label_vol_data71.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data71.Location = new System.Drawing.Point(203, 468);
-            this.label_vol_data71.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data71.Name = "label_vol_data71";
-            this.label_vol_data71.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data71.TabIndex = 289;
-            this.label_vol_data71.Text = "--";
-            // 
-            // label288
-            // 
-            this.label288.AutoSize = true;
-            this.label288.ForeColor = System.Drawing.Color.White;
-            this.label288.Location = new System.Drawing.Point(28, 471);
-            this.label288.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label288.Name = "label288";
-            this.label288.Size = new System.Drawing.Size(127, 30);
-            this.label288.TabIndex = 288;
-            this.label288.Text = "单体电压71";
-            // 
-            // label_vol_balance70
-            // 
-            this.label_vol_balance70.AutoSize = true;
-            this.label_vol_balance70.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance70.Location = new System.Drawing.Point(376, 438);
-            this.label_vol_balance70.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance70.Name = "label_vol_balance70";
-            this.label_vol_balance70.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance70.TabIndex = 287;
-            this.label_vol_balance70.Text = "◉";
-            // 
-            // label290
-            // 
-            this.label290.AutoSize = true;
-            this.label290.Location = new System.Drawing.Point(305, 429);
-            this.label290.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label290.Name = "label290";
-            this.label290.Size = new System.Drawing.Size(49, 30);
-            this.label290.TabIndex = 286;
-            this.label290.Text = "mV";
-            // 
-            // label_vol_data70
-            // 
-            this.label_vol_data70.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data70.Location = new System.Drawing.Point(203, 434);
-            this.label_vol_data70.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data70.Name = "label_vol_data70";
-            this.label_vol_data70.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data70.TabIndex = 285;
-            this.label_vol_data70.Text = "--";
-            // 
-            // label292
-            // 
-            this.label292.AutoSize = true;
-            this.label292.Location = new System.Drawing.Point(28, 436);
-            this.label292.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label292.Name = "label292";
-            this.label292.Size = new System.Drawing.Size(127, 30);
-            this.label292.TabIndex = 284;
-            this.label292.Text = "单体电压70";
-            // 
-            // label_vol_balance69
-            // 
-            this.label_vol_balance69.AutoSize = true;
-            this.label_vol_balance69.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance69.Location = new System.Drawing.Point(376, 404);
-            this.label_vol_balance69.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance69.Name = "label_vol_balance69";
-            this.label_vol_balance69.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance69.TabIndex = 283;
-            this.label_vol_balance69.Text = "◉";
-            // 
-            // label294
-            // 
-            this.label294.AutoSize = true;
-            this.label294.Location = new System.Drawing.Point(305, 396);
-            this.label294.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label294.Name = "label294";
-            this.label294.Size = new System.Drawing.Size(49, 30);
-            this.label294.TabIndex = 282;
-            this.label294.Text = "mV";
-            // 
-            // label_vol_data69
-            // 
-            this.label_vol_data69.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data69.Location = new System.Drawing.Point(203, 400);
-            this.label_vol_data69.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data69.Name = "label_vol_data69";
-            this.label_vol_data69.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data69.TabIndex = 281;
-            this.label_vol_data69.Text = "--";
-            // 
-            // label296
-            // 
-            this.label296.AutoSize = true;
-            this.label296.ForeColor = System.Drawing.Color.DeepSkyBlue;
-            this.label296.Location = new System.Drawing.Point(28, 402);
-            this.label296.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label296.Name = "label296";
-            this.label296.Size = new System.Drawing.Size(127, 30);
-            this.label296.TabIndex = 280;
-            this.label296.Text = "单体电压69";
-            // 
-            // label_vol_balance68
-            // 
-            this.label_vol_balance68.AutoSize = true;
-            this.label_vol_balance68.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance68.Location = new System.Drawing.Point(376, 370);
-            this.label_vol_balance68.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance68.Name = "label_vol_balance68";
-            this.label_vol_balance68.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance68.TabIndex = 279;
-            this.label_vol_balance68.Text = "◉";
-            // 
-            // label298
-            // 
-            this.label298.AutoSize = true;
-            this.label298.Location = new System.Drawing.Point(305, 363);
-            this.label298.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label298.Name = "label298";
-            this.label298.Size = new System.Drawing.Size(49, 30);
-            this.label298.TabIndex = 278;
-            this.label298.Text = "mV";
-            // 
-            // label_vol_data68
-            // 
-            this.label_vol_data68.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data68.Location = new System.Drawing.Point(203, 365);
-            this.label_vol_data68.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data68.Name = "label_vol_data68";
-            this.label_vol_data68.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data68.TabIndex = 277;
-            this.label_vol_data68.Text = "--";
-            // 
-            // label300
-            // 
-            this.label300.AutoSize = true;
-            this.label300.Location = new System.Drawing.Point(28, 368);
-            this.label300.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label300.Name = "label300";
-            this.label300.Size = new System.Drawing.Size(127, 30);
-            this.label300.TabIndex = 276;
-            this.label300.Text = "单体电压68";
-            // 
-            // label_vol_balance67
-            // 
-            this.label_vol_balance67.AutoSize = true;
-            this.label_vol_balance67.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance67.Location = new System.Drawing.Point(376, 335);
-            this.label_vol_balance67.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance67.Name = "label_vol_balance67";
-            this.label_vol_balance67.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance67.TabIndex = 275;
-            this.label_vol_balance67.Text = "◉";
-            // 
-            // label302
-            // 
-            this.label302.AutoSize = true;
-            this.label302.Location = new System.Drawing.Point(305, 329);
-            this.label302.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label302.Name = "label302";
-            this.label302.Size = new System.Drawing.Size(49, 30);
-            this.label302.TabIndex = 274;
-            this.label302.Text = "mV";
-            // 
-            // label_vol_data67
-            // 
-            this.label_vol_data67.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data67.Location = new System.Drawing.Point(203, 331);
-            this.label_vol_data67.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data67.Name = "label_vol_data67";
-            this.label_vol_data67.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data67.TabIndex = 273;
-            this.label_vol_data67.Text = "--";
-            // 
-            // label304
-            // 
-            this.label304.AutoSize = true;
-            this.label304.Location = new System.Drawing.Point(28, 334);
-            this.label304.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label304.Name = "label304";
-            this.label304.Size = new System.Drawing.Size(127, 30);
-            this.label304.TabIndex = 272;
-            this.label304.Text = "单体电压67";
-            // 
-            // label_vol_balance66
-            // 
-            this.label_vol_balance66.AutoSize = true;
-            this.label_vol_balance66.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance66.Location = new System.Drawing.Point(376, 301);
-            this.label_vol_balance66.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance66.Name = "label_vol_balance66";
-            this.label_vol_balance66.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance66.TabIndex = 271;
-            this.label_vol_balance66.Text = "◉";
-            // 
-            // label306
-            // 
-            this.label306.AutoSize = true;
-            this.label306.Location = new System.Drawing.Point(305, 296);
-            this.label306.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label306.Name = "label306";
-            this.label306.Size = new System.Drawing.Size(49, 30);
-            this.label306.TabIndex = 270;
-            this.label306.Text = "mV";
-            // 
-            // label_vol_data66
-            // 
-            this.label_vol_data66.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data66.Location = new System.Drawing.Point(203, 297);
-            this.label_vol_data66.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data66.Name = "label_vol_data66";
-            this.label_vol_data66.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data66.TabIndex = 269;
-            this.label_vol_data66.Text = "--";
-            // 
-            // label308
-            // 
-            this.label308.AutoSize = true;
-            this.label308.Location = new System.Drawing.Point(28, 299);
-            this.label308.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label308.Name = "label308";
-            this.label308.Size = new System.Drawing.Size(127, 30);
-            this.label308.TabIndex = 268;
-            this.label308.Text = "单体电压66";
-            // 
-            // label_vol_balance65
-            // 
-            this.label_vol_balance65.AutoSize = true;
-            this.label_vol_balance65.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance65.Location = new System.Drawing.Point(376, 267);
-            this.label_vol_balance65.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance65.Name = "label_vol_balance65";
-            this.label_vol_balance65.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance65.TabIndex = 267;
-            this.label_vol_balance65.Text = "◉";
-            // 
-            // label310
-            // 
-            this.label310.AutoSize = true;
-            this.label310.Location = new System.Drawing.Point(305, 262);
-            this.label310.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label310.Name = "label310";
-            this.label310.Size = new System.Drawing.Size(49, 30);
-            this.label310.TabIndex = 266;
-            this.label310.Text = "mV";
-            // 
-            // label_vol_data65
-            // 
-            this.label_vol_data65.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data65.Location = new System.Drawing.Point(203, 262);
-            this.label_vol_data65.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data65.Name = "label_vol_data65";
-            this.label_vol_data65.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data65.TabIndex = 265;
-            this.label_vol_data65.Text = "--";
-            // 
-            // label312
-            // 
-            this.label312.AutoSize = true;
-            this.label312.Location = new System.Drawing.Point(28, 265);
-            this.label312.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label312.Name = "label312";
-            this.label312.Size = new System.Drawing.Size(127, 30);
-            this.label312.TabIndex = 264;
-            this.label312.Text = "单体电压65";
-            // 
-            // label_vol_balance64
-            // 
-            this.label_vol_balance64.AutoSize = true;
-            this.label_vol_balance64.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance64.Location = new System.Drawing.Point(376, 232);
-            this.label_vol_balance64.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance64.Name = "label_vol_balance64";
-            this.label_vol_balance64.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance64.TabIndex = 263;
-            this.label_vol_balance64.Text = "◉";
-            // 
-            // label314
-            // 
-            this.label314.AutoSize = true;
-            this.label314.Location = new System.Drawing.Point(305, 229);
-            this.label314.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label314.Name = "label314";
-            this.label314.Size = new System.Drawing.Size(49, 30);
-            this.label314.TabIndex = 262;
-            this.label314.Text = "mV";
-            // 
-            // label_vol_data64
-            // 
-            this.label_vol_data64.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data64.Location = new System.Drawing.Point(203, 228);
-            this.label_vol_data64.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data64.Name = "label_vol_data64";
-            this.label_vol_data64.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data64.TabIndex = 261;
-            this.label_vol_data64.Text = "--";
-            // 
-            // label316
-            // 
-            this.label316.AutoSize = true;
-            this.label316.Location = new System.Drawing.Point(28, 231);
-            this.label316.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label316.Name = "label316";
-            this.label316.Size = new System.Drawing.Size(127, 30);
-            this.label316.TabIndex = 260;
-            this.label316.Text = "单体电压64";
-            // 
-            // label_vol_balance63
-            // 
-            this.label_vol_balance63.AutoSize = true;
-            this.label_vol_balance63.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance63.Location = new System.Drawing.Point(376, 198);
-            this.label_vol_balance63.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance63.Name = "label_vol_balance63";
-            this.label_vol_balance63.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance63.TabIndex = 259;
-            this.label_vol_balance63.Text = "◉";
-            // 
-            // label318
-            // 
-            this.label318.AutoSize = true;
-            this.label318.Location = new System.Drawing.Point(305, 195);
-            this.label318.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label318.Name = "label318";
-            this.label318.Size = new System.Drawing.Size(49, 30);
-            this.label318.TabIndex = 258;
-            this.label318.Text = "mV";
-            // 
-            // label_vol_data63
-            // 
-            this.label_vol_data63.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data63.Location = new System.Drawing.Point(203, 194);
-            this.label_vol_data63.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data63.Name = "label_vol_data63";
-            this.label_vol_data63.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data63.TabIndex = 257;
-            this.label_vol_data63.Text = "--";
-            // 
-            // label320
-            // 
-            this.label320.AutoSize = true;
-            this.label320.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label320.ForeColor = System.Drawing.Color.White;
-            this.label320.Location = new System.Drawing.Point(28, 196);
-            this.label320.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label320.Name = "label320";
-            this.label320.Size = new System.Drawing.Size(127, 30);
-            this.label320.TabIndex = 256;
-            this.label320.Text = "单体电压63";
-            // 
-            // label_vol_balance62
-            // 
-            this.label_vol_balance62.AutoSize = true;
-            this.label_vol_balance62.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance62.Location = new System.Drawing.Point(376, 164);
-            this.label_vol_balance62.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance62.Name = "label_vol_balance62";
-            this.label_vol_balance62.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance62.TabIndex = 255;
-            this.label_vol_balance62.Text = "◉";
-            // 
-            // label322
-            // 
-            this.label322.AutoSize = true;
-            this.label322.Location = new System.Drawing.Point(305, 162);
-            this.label322.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label322.Name = "label322";
-            this.label322.Size = new System.Drawing.Size(49, 30);
-            this.label322.TabIndex = 254;
-            this.label322.Text = "mV";
-            // 
-            // label_vol_data62
-            // 
-            this.label_vol_data62.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data62.Location = new System.Drawing.Point(203, 159);
-            this.label_vol_data62.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data62.Name = "label_vol_data62";
-            this.label_vol_data62.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data62.TabIndex = 253;
-            this.label_vol_data62.Text = "--";
-            // 
-            // label324
-            // 
-            this.label324.AutoSize = true;
-            this.label324.Location = new System.Drawing.Point(28, 162);
-            this.label324.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label324.Name = "label324";
-            this.label324.Size = new System.Drawing.Size(127, 30);
-            this.label324.TabIndex = 252;
-            this.label324.Text = "单体电压62";
-            // 
-            // label_vol_balance61
-            // 
-            this.label_vol_balance61.AutoSize = true;
-            this.label_vol_balance61.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance61.Location = new System.Drawing.Point(376, 129);
-            this.label_vol_balance61.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance61.Name = "label_vol_balance61";
-            this.label_vol_balance61.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance61.TabIndex = 251;
-            this.label_vol_balance61.Text = "◉";
-            // 
-            // label326
-            // 
-            this.label326.AutoSize = true;
-            this.label326.Location = new System.Drawing.Point(305, 128);
-            this.label326.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label326.Name = "label326";
-            this.label326.Size = new System.Drawing.Size(49, 30);
-            this.label326.TabIndex = 250;
-            this.label326.Text = "mV";
-            // 
-            // label_vol_data61
-            // 
-            this.label_vol_data61.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data61.Location = new System.Drawing.Point(203, 125);
-            this.label_vol_data61.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data61.Name = "label_vol_data61";
-            this.label_vol_data61.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data61.TabIndex = 249;
-            this.label_vol_data61.Text = "--";
-            // 
-            // label328
-            // 
-            this.label328.AutoSize = true;
-            this.label328.Location = new System.Drawing.Point(28, 128);
-            this.label328.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label328.Name = "label328";
-            this.label328.Size = new System.Drawing.Size(127, 30);
-            this.label328.TabIndex = 248;
-            this.label328.Text = "单体电压61";
-            // 
-            // label_vol_balance60
-            // 
-            this.label_vol_balance60.AutoSize = true;
-            this.label_vol_balance60.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance60.Location = new System.Drawing.Point(376, 91);
-            this.label_vol_balance60.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance60.Name = "label_vol_balance60";
-            this.label_vol_balance60.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance60.TabIndex = 247;
-            this.label_vol_balance60.Text = "◉";
-            // 
-            // label330
-            // 
-            this.label330.AutoSize = true;
-            this.label330.Location = new System.Drawing.Point(305, 91);
-            this.label330.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label330.Name = "label330";
-            this.label330.Size = new System.Drawing.Size(49, 30);
-            this.label330.TabIndex = 246;
-            this.label330.Text = "mV";
-            // 
-            // label_vol_data60
-            // 
-            this.label_vol_data60.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data60.Location = new System.Drawing.Point(203, 91);
-            this.label_vol_data60.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data60.Name = "label_vol_data60";
-            this.label_vol_data60.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data60.TabIndex = 245;
-            this.label_vol_data60.Text = "--";
+            // label380
+            // 
+            this.label380.AutoSize = true;
+            this.label380.ForeColor = System.Drawing.Color.White;
+            this.label380.Location = new System.Drawing.Point(28, 505);
+            this.label380.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label380.Name = "label380";
+            this.label380.Size = new System.Drawing.Size(127, 30);
+            this.label380.TabIndex = 196;
+            this.label380.Text = "单体电压72";
+            // 
+            // label_vol_data72
+            // 
+            this.label_vol_data72.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data72.Location = new System.Drawing.Point(203, 502);
+            this.label_vol_data72.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data72.Name = "label_vol_data72";
+            this.label_vol_data72.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data72.TabIndex = 197;
+            this.label_vol_data72.Text = "--";
+            // 
+            // label378
+            // 
+            this.label378.AutoSize = true;
+            this.label378.Location = new System.Drawing.Point(305, 496);
+            this.label378.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label378.Name = "label378";
+            this.label378.Size = new System.Drawing.Size(49, 30);
+            this.label378.TabIndex = 198;
+            this.label378.Text = "mV";
+            // 
+            // label_vol_balance72
+            // 
+            this.label_vol_balance72.AutoSize = true;
+            this.label_vol_balance72.Location = new System.Drawing.Point(376, 507);
+            this.label_vol_balance72.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance72.Name = "label_vol_balance72";
+            this.label_vol_balance72.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance72.TabIndex = 199;
+            this.label_vol_balance72.Text = "◉";
             // 
             // label332
             // 
@@ -3499,60 +2200,2604 @@ namespace BMS_E_UpperComputer
             this.label332.TabIndex = 244;
             this.label332.Text = "单体电压60";
             // 
-            // label_vol_balance72
+            // label_vol_data60
             // 
-            this.label_vol_balance72.AutoSize = true;
-            this.label_vol_balance72.Location = new System.Drawing.Point(376, 507);
-            this.label_vol_balance72.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance72.Name = "label_vol_balance72";
-            this.label_vol_balance72.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance72.TabIndex = 199;
-            this.label_vol_balance72.Text = "◉";
+            this.label_vol_data60.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data60.Location = new System.Drawing.Point(203, 91);
+            this.label_vol_data60.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data60.Name = "label_vol_data60";
+            this.label_vol_data60.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data60.TabIndex = 245;
+            this.label_vol_data60.Text = "--";
             // 
-            // label378
+            // label330
             // 
-            this.label378.AutoSize = true;
-            this.label378.Location = new System.Drawing.Point(305, 496);
-            this.label378.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label378.Name = "label378";
-            this.label378.Size = new System.Drawing.Size(49, 30);
-            this.label378.TabIndex = 198;
-            this.label378.Text = "mV";
+            this.label330.AutoSize = true;
+            this.label330.Location = new System.Drawing.Point(305, 91);
+            this.label330.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label330.Name = "label330";
+            this.label330.Size = new System.Drawing.Size(49, 30);
+            this.label330.TabIndex = 246;
+            this.label330.Text = "mV";
             // 
-            // label_vol_data72
+            // label_vol_balance60
             // 
-            this.label_vol_data72.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data72.Location = new System.Drawing.Point(203, 502);
-            this.label_vol_data72.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data72.Name = "label_vol_data72";
-            this.label_vol_data72.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data72.TabIndex = 197;
-            this.label_vol_data72.Text = "--";
+            this.label_vol_balance60.AutoSize = true;
+            this.label_vol_balance60.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance60.Location = new System.Drawing.Point(376, 91);
+            this.label_vol_balance60.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance60.Name = "label_vol_balance60";
+            this.label_vol_balance60.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance60.TabIndex = 247;
+            this.label_vol_balance60.Text = "◉";
             // 
-            // label380
+            // label328
             // 
-            this.label380.AutoSize = true;
-            this.label380.ForeColor = System.Drawing.Color.White;
-            this.label380.Location = new System.Drawing.Point(28, 505);
-            this.label380.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label380.Name = "label380";
-            this.label380.Size = new System.Drawing.Size(127, 30);
-            this.label380.TabIndex = 196;
-            this.label380.Text = "单体电压72";
+            this.label328.AutoSize = true;
+            this.label328.Location = new System.Drawing.Point(28, 128);
+            this.label328.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label328.Name = "label328";
+            this.label328.Size = new System.Drawing.Size(127, 30);
+            this.label328.TabIndex = 248;
+            this.label328.Text = "单体电压61";
             // 
-            // tabControl1
+            // label_vol_data61
             // 
-            this.tabControl1.Controls.Add(this.cell_vol0_47);
-            this.tabControl1.Controls.Add(this.cell_vol48_95);
-            this.tabControl1.Controls.Add(this.cell_vol96_143);
-            this.tabControl1.Controls.Add(this.tabPage1);
-            this.tabControl1.ItemSize = new System.Drawing.Size(150, 40);
-            this.tabControl1.Location = new System.Drawing.Point(4, 4);
-            this.tabControl1.Margin = new System.Windows.Forms.Padding(4);
-            this.tabControl1.Name = "tabControl1";
-            this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(1221, 837);
-            this.tabControl1.TabIndex = 0;
+            this.label_vol_data61.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data61.Location = new System.Drawing.Point(203, 125);
+            this.label_vol_data61.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data61.Name = "label_vol_data61";
+            this.label_vol_data61.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data61.TabIndex = 249;
+            this.label_vol_data61.Text = "--";
+            // 
+            // label326
+            // 
+            this.label326.AutoSize = true;
+            this.label326.Location = new System.Drawing.Point(305, 128);
+            this.label326.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label326.Name = "label326";
+            this.label326.Size = new System.Drawing.Size(49, 30);
+            this.label326.TabIndex = 250;
+            this.label326.Text = "mV";
+            // 
+            // label_vol_balance61
+            // 
+            this.label_vol_balance61.AutoSize = true;
+            this.label_vol_balance61.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance61.Location = new System.Drawing.Point(376, 129);
+            this.label_vol_balance61.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance61.Name = "label_vol_balance61";
+            this.label_vol_balance61.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance61.TabIndex = 251;
+            this.label_vol_balance61.Text = "◉";
+            // 
+            // label324
+            // 
+            this.label324.AutoSize = true;
+            this.label324.Location = new System.Drawing.Point(28, 162);
+            this.label324.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label324.Name = "label324";
+            this.label324.Size = new System.Drawing.Size(127, 30);
+            this.label324.TabIndex = 252;
+            this.label324.Text = "单体电压62";
+            // 
+            // label_vol_data62
+            // 
+            this.label_vol_data62.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data62.Location = new System.Drawing.Point(203, 159);
+            this.label_vol_data62.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data62.Name = "label_vol_data62";
+            this.label_vol_data62.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data62.TabIndex = 253;
+            this.label_vol_data62.Text = "--";
+            // 
+            // label322
+            // 
+            this.label322.AutoSize = true;
+            this.label322.Location = new System.Drawing.Point(305, 162);
+            this.label322.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label322.Name = "label322";
+            this.label322.Size = new System.Drawing.Size(49, 30);
+            this.label322.TabIndex = 254;
+            this.label322.Text = "mV";
+            // 
+            // label_vol_balance62
+            // 
+            this.label_vol_balance62.AutoSize = true;
+            this.label_vol_balance62.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance62.Location = new System.Drawing.Point(376, 164);
+            this.label_vol_balance62.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance62.Name = "label_vol_balance62";
+            this.label_vol_balance62.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance62.TabIndex = 255;
+            this.label_vol_balance62.Text = "◉";
+            // 
+            // label320
+            // 
+            this.label320.AutoSize = true;
+            this.label320.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label320.ForeColor = System.Drawing.Color.White;
+            this.label320.Location = new System.Drawing.Point(28, 196);
+            this.label320.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label320.Name = "label320";
+            this.label320.Size = new System.Drawing.Size(127, 30);
+            this.label320.TabIndex = 256;
+            this.label320.Text = "单体电压63";
+            // 
+            // label_vol_data63
+            // 
+            this.label_vol_data63.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data63.Location = new System.Drawing.Point(203, 194);
+            this.label_vol_data63.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data63.Name = "label_vol_data63";
+            this.label_vol_data63.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data63.TabIndex = 257;
+            this.label_vol_data63.Text = "--";
+            // 
+            // label318
+            // 
+            this.label318.AutoSize = true;
+            this.label318.Location = new System.Drawing.Point(305, 195);
+            this.label318.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label318.Name = "label318";
+            this.label318.Size = new System.Drawing.Size(49, 30);
+            this.label318.TabIndex = 258;
+            this.label318.Text = "mV";
+            // 
+            // label_vol_balance63
+            // 
+            this.label_vol_balance63.AutoSize = true;
+            this.label_vol_balance63.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance63.Location = new System.Drawing.Point(376, 198);
+            this.label_vol_balance63.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance63.Name = "label_vol_balance63";
+            this.label_vol_balance63.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance63.TabIndex = 259;
+            this.label_vol_balance63.Text = "◉";
+            // 
+            // label316
+            // 
+            this.label316.AutoSize = true;
+            this.label316.Location = new System.Drawing.Point(28, 231);
+            this.label316.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label316.Name = "label316";
+            this.label316.Size = new System.Drawing.Size(127, 30);
+            this.label316.TabIndex = 260;
+            this.label316.Text = "单体电压64";
+            // 
+            // label_vol_data64
+            // 
+            this.label_vol_data64.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data64.Location = new System.Drawing.Point(203, 228);
+            this.label_vol_data64.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data64.Name = "label_vol_data64";
+            this.label_vol_data64.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data64.TabIndex = 261;
+            this.label_vol_data64.Text = "--";
+            // 
+            // label314
+            // 
+            this.label314.AutoSize = true;
+            this.label314.Location = new System.Drawing.Point(305, 229);
+            this.label314.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label314.Name = "label314";
+            this.label314.Size = new System.Drawing.Size(49, 30);
+            this.label314.TabIndex = 262;
+            this.label314.Text = "mV";
+            // 
+            // label_vol_balance64
+            // 
+            this.label_vol_balance64.AutoSize = true;
+            this.label_vol_balance64.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance64.Location = new System.Drawing.Point(376, 232);
+            this.label_vol_balance64.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance64.Name = "label_vol_balance64";
+            this.label_vol_balance64.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance64.TabIndex = 263;
+            this.label_vol_balance64.Text = "◉";
+            // 
+            // label312
+            // 
+            this.label312.AutoSize = true;
+            this.label312.Location = new System.Drawing.Point(28, 265);
+            this.label312.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label312.Name = "label312";
+            this.label312.Size = new System.Drawing.Size(127, 30);
+            this.label312.TabIndex = 264;
+            this.label312.Text = "单体电压65";
+            // 
+            // label_vol_data65
+            // 
+            this.label_vol_data65.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data65.Location = new System.Drawing.Point(203, 262);
+            this.label_vol_data65.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data65.Name = "label_vol_data65";
+            this.label_vol_data65.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data65.TabIndex = 265;
+            this.label_vol_data65.Text = "--";
+            // 
+            // label310
+            // 
+            this.label310.AutoSize = true;
+            this.label310.Location = new System.Drawing.Point(305, 262);
+            this.label310.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label310.Name = "label310";
+            this.label310.Size = new System.Drawing.Size(49, 30);
+            this.label310.TabIndex = 266;
+            this.label310.Text = "mV";
+            // 
+            // label_vol_balance65
+            // 
+            this.label_vol_balance65.AutoSize = true;
+            this.label_vol_balance65.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance65.Location = new System.Drawing.Point(376, 267);
+            this.label_vol_balance65.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance65.Name = "label_vol_balance65";
+            this.label_vol_balance65.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance65.TabIndex = 267;
+            this.label_vol_balance65.Text = "◉";
+            // 
+            // label308
+            // 
+            this.label308.AutoSize = true;
+            this.label308.Location = new System.Drawing.Point(28, 299);
+            this.label308.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label308.Name = "label308";
+            this.label308.Size = new System.Drawing.Size(127, 30);
+            this.label308.TabIndex = 268;
+            this.label308.Text = "单体电压66";
+            // 
+            // label_vol_data66
+            // 
+            this.label_vol_data66.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data66.Location = new System.Drawing.Point(203, 297);
+            this.label_vol_data66.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data66.Name = "label_vol_data66";
+            this.label_vol_data66.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data66.TabIndex = 269;
+            this.label_vol_data66.Text = "--";
+            // 
+            // label306
+            // 
+            this.label306.AutoSize = true;
+            this.label306.Location = new System.Drawing.Point(305, 296);
+            this.label306.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label306.Name = "label306";
+            this.label306.Size = new System.Drawing.Size(49, 30);
+            this.label306.TabIndex = 270;
+            this.label306.Text = "mV";
+            // 
+            // label_vol_balance66
+            // 
+            this.label_vol_balance66.AutoSize = true;
+            this.label_vol_balance66.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance66.Location = new System.Drawing.Point(376, 301);
+            this.label_vol_balance66.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance66.Name = "label_vol_balance66";
+            this.label_vol_balance66.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance66.TabIndex = 271;
+            this.label_vol_balance66.Text = "◉";
+            // 
+            // label304
+            // 
+            this.label304.AutoSize = true;
+            this.label304.Location = new System.Drawing.Point(28, 334);
+            this.label304.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label304.Name = "label304";
+            this.label304.Size = new System.Drawing.Size(127, 30);
+            this.label304.TabIndex = 272;
+            this.label304.Text = "单体电压67";
+            // 
+            // label_vol_data67
+            // 
+            this.label_vol_data67.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data67.Location = new System.Drawing.Point(203, 331);
+            this.label_vol_data67.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data67.Name = "label_vol_data67";
+            this.label_vol_data67.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data67.TabIndex = 273;
+            this.label_vol_data67.Text = "--";
+            // 
+            // label302
+            // 
+            this.label302.AutoSize = true;
+            this.label302.Location = new System.Drawing.Point(305, 329);
+            this.label302.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label302.Name = "label302";
+            this.label302.Size = new System.Drawing.Size(49, 30);
+            this.label302.TabIndex = 274;
+            this.label302.Text = "mV";
+            // 
+            // label_vol_balance67
+            // 
+            this.label_vol_balance67.AutoSize = true;
+            this.label_vol_balance67.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance67.Location = new System.Drawing.Point(376, 335);
+            this.label_vol_balance67.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance67.Name = "label_vol_balance67";
+            this.label_vol_balance67.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance67.TabIndex = 275;
+            this.label_vol_balance67.Text = "◉";
+            // 
+            // label300
+            // 
+            this.label300.AutoSize = true;
+            this.label300.Location = new System.Drawing.Point(28, 368);
+            this.label300.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label300.Name = "label300";
+            this.label300.Size = new System.Drawing.Size(127, 30);
+            this.label300.TabIndex = 276;
+            this.label300.Text = "单体电压68";
+            // 
+            // label_vol_data68
+            // 
+            this.label_vol_data68.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data68.Location = new System.Drawing.Point(203, 365);
+            this.label_vol_data68.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data68.Name = "label_vol_data68";
+            this.label_vol_data68.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data68.TabIndex = 277;
+            this.label_vol_data68.Text = "--";
+            // 
+            // label298
+            // 
+            this.label298.AutoSize = true;
+            this.label298.Location = new System.Drawing.Point(305, 363);
+            this.label298.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label298.Name = "label298";
+            this.label298.Size = new System.Drawing.Size(49, 30);
+            this.label298.TabIndex = 278;
+            this.label298.Text = "mV";
+            // 
+            // label_vol_balance68
+            // 
+            this.label_vol_balance68.AutoSize = true;
+            this.label_vol_balance68.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance68.Location = new System.Drawing.Point(376, 370);
+            this.label_vol_balance68.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance68.Name = "label_vol_balance68";
+            this.label_vol_balance68.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance68.TabIndex = 279;
+            this.label_vol_balance68.Text = "◉";
+            // 
+            // label296
+            // 
+            this.label296.AutoSize = true;
+            this.label296.ForeColor = System.Drawing.Color.DeepSkyBlue;
+            this.label296.Location = new System.Drawing.Point(28, 402);
+            this.label296.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label296.Name = "label296";
+            this.label296.Size = new System.Drawing.Size(127, 30);
+            this.label296.TabIndex = 280;
+            this.label296.Text = "单体电压69";
+            // 
+            // label_vol_data69
+            // 
+            this.label_vol_data69.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data69.Location = new System.Drawing.Point(203, 400);
+            this.label_vol_data69.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data69.Name = "label_vol_data69";
+            this.label_vol_data69.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data69.TabIndex = 281;
+            this.label_vol_data69.Text = "--";
+            // 
+            // label294
+            // 
+            this.label294.AutoSize = true;
+            this.label294.Location = new System.Drawing.Point(305, 396);
+            this.label294.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label294.Name = "label294";
+            this.label294.Size = new System.Drawing.Size(49, 30);
+            this.label294.TabIndex = 282;
+            this.label294.Text = "mV";
+            // 
+            // label_vol_balance69
+            // 
+            this.label_vol_balance69.AutoSize = true;
+            this.label_vol_balance69.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance69.Location = new System.Drawing.Point(376, 404);
+            this.label_vol_balance69.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance69.Name = "label_vol_balance69";
+            this.label_vol_balance69.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance69.TabIndex = 283;
+            this.label_vol_balance69.Text = "◉";
+            // 
+            // label292
+            // 
+            this.label292.AutoSize = true;
+            this.label292.Location = new System.Drawing.Point(28, 436);
+            this.label292.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label292.Name = "label292";
+            this.label292.Size = new System.Drawing.Size(127, 30);
+            this.label292.TabIndex = 284;
+            this.label292.Text = "单体电压70";
+            // 
+            // label_vol_data70
+            // 
+            this.label_vol_data70.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data70.Location = new System.Drawing.Point(203, 434);
+            this.label_vol_data70.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data70.Name = "label_vol_data70";
+            this.label_vol_data70.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data70.TabIndex = 285;
+            this.label_vol_data70.Text = "--";
+            // 
+            // label290
+            // 
+            this.label290.AutoSize = true;
+            this.label290.Location = new System.Drawing.Point(305, 429);
+            this.label290.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label290.Name = "label290";
+            this.label290.Size = new System.Drawing.Size(49, 30);
+            this.label290.TabIndex = 286;
+            this.label290.Text = "mV";
+            // 
+            // label_vol_balance70
+            // 
+            this.label_vol_balance70.AutoSize = true;
+            this.label_vol_balance70.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance70.Location = new System.Drawing.Point(376, 438);
+            this.label_vol_balance70.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance70.Name = "label_vol_balance70";
+            this.label_vol_balance70.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance70.TabIndex = 287;
+            this.label_vol_balance70.Text = "◉";
+            // 
+            // label288
+            // 
+            this.label288.AutoSize = true;
+            this.label288.ForeColor = System.Drawing.Color.White;
+            this.label288.Location = new System.Drawing.Point(28, 471);
+            this.label288.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label288.Name = "label288";
+            this.label288.Size = new System.Drawing.Size(127, 30);
+            this.label288.TabIndex = 288;
+            this.label288.Text = "单体电压71";
+            // 
+            // label_vol_data71
+            // 
+            this.label_vol_data71.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data71.Location = new System.Drawing.Point(203, 468);
+            this.label_vol_data71.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data71.Name = "label_vol_data71";
+            this.label_vol_data71.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data71.TabIndex = 289;
+            this.label_vol_data71.Text = "--";
+            // 
+            // label286
+            // 
+            this.label286.AutoSize = true;
+            this.label286.Location = new System.Drawing.Point(305, 463);
+            this.label286.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label286.Name = "label286";
+            this.label286.Size = new System.Drawing.Size(49, 30);
+            this.label286.TabIndex = 290;
+            this.label286.Text = "mV";
+            // 
+            // label_vol_balance71
+            // 
+            this.label_vol_balance71.AutoSize = true;
+            this.label_vol_balance71.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance71.Location = new System.Drawing.Point(376, 473);
+            this.label_vol_balance71.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance71.Name = "label_vol_balance71";
+            this.label_vol_balance71.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance71.TabIndex = 291;
+            this.label_vol_balance71.Text = "◉";
+            // 
+            // label284
+            // 
+            this.label284.AutoSize = true;
+            this.label284.Location = new System.Drawing.Point(28, 539);
+            this.label284.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label284.Name = "label284";
+            this.label284.Size = new System.Drawing.Size(127, 30);
+            this.label284.TabIndex = 292;
+            this.label284.Text = "单体电压73";
+            // 
+            // label_vol_data73
+            // 
+            this.label_vol_data73.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data73.Location = new System.Drawing.Point(203, 537);
+            this.label_vol_data73.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data73.Name = "label_vol_data73";
+            this.label_vol_data73.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data73.TabIndex = 293;
+            this.label_vol_data73.Text = "--";
+            // 
+            // label282
+            // 
+            this.label282.AutoSize = true;
+            this.label282.Location = new System.Drawing.Point(305, 530);
+            this.label282.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label282.Name = "label282";
+            this.label282.Size = new System.Drawing.Size(49, 30);
+            this.label282.TabIndex = 294;
+            this.label282.Text = "mV";
+            // 
+            // label_vol_balance73
+            // 
+            this.label_vol_balance73.AutoSize = true;
+            this.label_vol_balance73.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance73.Location = new System.Drawing.Point(376, 541);
+            this.label_vol_balance73.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance73.Name = "label_vol_balance73";
+            this.label_vol_balance73.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance73.TabIndex = 295;
+            this.label_vol_balance73.Text = "◉";
+            // 
+            // label280
+            // 
+            this.label280.AutoSize = true;
+            this.label280.Location = new System.Drawing.Point(28, 574);
+            this.label280.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label280.Name = "label280";
+            this.label280.Size = new System.Drawing.Size(127, 30);
+            this.label280.TabIndex = 296;
+            this.label280.Text = "单体电压74";
+            // 
+            // label_vol_data74
+            // 
+            this.label_vol_data74.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data74.Location = new System.Drawing.Point(203, 571);
+            this.label_vol_data74.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data74.Name = "label_vol_data74";
+            this.label_vol_data74.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data74.TabIndex = 297;
+            this.label_vol_data74.Text = "--";
+            // 
+            // label278
+            // 
+            this.label278.AutoSize = true;
+            this.label278.Location = new System.Drawing.Point(305, 563);
+            this.label278.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label278.Name = "label278";
+            this.label278.Size = new System.Drawing.Size(49, 30);
+            this.label278.TabIndex = 298;
+            this.label278.Text = "mV";
+            // 
+            // label_vol_balance74
+            // 
+            this.label_vol_balance74.AutoSize = true;
+            this.label_vol_balance74.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance74.Location = new System.Drawing.Point(376, 576);
+            this.label_vol_balance74.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance74.Name = "label_vol_balance74";
+            this.label_vol_balance74.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance74.TabIndex = 299;
+            this.label_vol_balance74.Text = "◉";
+            // 
+            // label276
+            // 
+            this.label276.AutoSize = true;
+            this.label276.Location = new System.Drawing.Point(28, 608);
+            this.label276.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label276.Name = "label276";
+            this.label276.Size = new System.Drawing.Size(127, 30);
+            this.label276.TabIndex = 300;
+            this.label276.Text = "单体电压75";
+            // 
+            // label_vol_data75
+            // 
+            this.label_vol_data75.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data75.Location = new System.Drawing.Point(203, 605);
+            this.label_vol_data75.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data75.Name = "label_vol_data75";
+            this.label_vol_data75.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data75.TabIndex = 301;
+            this.label_vol_data75.Text = "--";
+            // 
+            // label274
+            // 
+            this.label274.AutoSize = true;
+            this.label274.Location = new System.Drawing.Point(305, 602);
+            this.label274.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label274.Name = "label274";
+            this.label274.Size = new System.Drawing.Size(49, 30);
+            this.label274.TabIndex = 302;
+            this.label274.Text = "mV";
+            // 
+            // label_vol_balance75
+            // 
+            this.label_vol_balance75.AutoSize = true;
+            this.label_vol_balance75.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance75.Location = new System.Drawing.Point(376, 610);
+            this.label_vol_balance75.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance75.Name = "label_vol_balance75";
+            this.label_vol_balance75.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance75.TabIndex = 303;
+            this.label_vol_balance75.Text = "◉";
+            // 
+            // label272
+            // 
+            this.label272.AutoSize = true;
+            this.label272.Location = new System.Drawing.Point(28, 642);
+            this.label272.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label272.Name = "label272";
+            this.label272.Size = new System.Drawing.Size(127, 30);
+            this.label272.TabIndex = 304;
+            this.label272.Text = "单体电压76";
+            // 
+            // label_vol_data76
+            // 
+            this.label_vol_data76.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data76.Location = new System.Drawing.Point(203, 640);
+            this.label_vol_data76.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data76.Name = "label_vol_data76";
+            this.label_vol_data76.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data76.TabIndex = 305;
+            this.label_vol_data76.Text = "--";
+            // 
+            // label270
+            // 
+            this.label270.AutoSize = true;
+            this.label270.Location = new System.Drawing.Point(305, 640);
+            this.label270.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label270.Name = "label270";
+            this.label270.Size = new System.Drawing.Size(49, 30);
+            this.label270.TabIndex = 306;
+            this.label270.Text = "mV";
+            // 
+            // label_vol_balance76
+            // 
+            this.label_vol_balance76.AutoSize = true;
+            this.label_vol_balance76.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance76.Location = new System.Drawing.Point(376, 644);
+            this.label_vol_balance76.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance76.Name = "label_vol_balance76";
+            this.label_vol_balance76.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance76.TabIndex = 307;
+            this.label_vol_balance76.Text = "◉";
+            // 
+            // label268
+            // 
+            this.label268.AutoSize = true;
+            this.label268.Location = new System.Drawing.Point(28, 677);
+            this.label268.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label268.Name = "label268";
+            this.label268.Size = new System.Drawing.Size(127, 30);
+            this.label268.TabIndex = 308;
+            this.label268.Text = "单体电压77";
+            // 
+            // label_vol_data77
+            // 
+            this.label_vol_data77.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data77.Location = new System.Drawing.Point(203, 674);
+            this.label_vol_data77.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data77.Name = "label_vol_data77";
+            this.label_vol_data77.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data77.TabIndex = 309;
+            this.label_vol_data77.Text = "--";
+            // 
+            // label266
+            // 
+            this.label266.AutoSize = true;
+            this.label266.Location = new System.Drawing.Point(305, 674);
+            this.label266.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label266.Name = "label266";
+            this.label266.Size = new System.Drawing.Size(49, 30);
+            this.label266.TabIndex = 310;
+            this.label266.Text = "mV";
+            // 
+            // label_vol_balance77
+            // 
+            this.label_vol_balance77.AutoSize = true;
+            this.label_vol_balance77.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance77.Location = new System.Drawing.Point(376, 678);
+            this.label_vol_balance77.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance77.Name = "label_vol_balance77";
+            this.label_vol_balance77.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance77.TabIndex = 311;
+            this.label_vol_balance77.Text = "◉";
+            // 
+            // label264
+            // 
+            this.label264.AutoSize = true;
+            this.label264.Location = new System.Drawing.Point(28, 711);
+            this.label264.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label264.Name = "label264";
+            this.label264.Size = new System.Drawing.Size(127, 30);
+            this.label264.TabIndex = 312;
+            this.label264.Text = "单体电压78";
+            // 
+            // label_vol_data78
+            // 
+            this.label_vol_data78.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data78.Location = new System.Drawing.Point(203, 708);
+            this.label_vol_data78.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data78.Name = "label_vol_data78";
+            this.label_vol_data78.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data78.TabIndex = 313;
+            this.label_vol_data78.Text = "--";
+            // 
+            // label262
+            // 
+            this.label262.AutoSize = true;
+            this.label262.Location = new System.Drawing.Point(305, 709);
+            this.label262.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label262.Name = "label262";
+            this.label262.Size = new System.Drawing.Size(49, 30);
+            this.label262.TabIndex = 314;
+            this.label262.Text = "mV";
+            // 
+            // label_vol_balance78
+            // 
+            this.label_vol_balance78.AutoSize = true;
+            this.label_vol_balance78.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance78.Location = new System.Drawing.Point(376, 713);
+            this.label_vol_balance78.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance78.Name = "label_vol_balance78";
+            this.label_vol_balance78.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance78.TabIndex = 315;
+            this.label_vol_balance78.Text = "◉";
+            // 
+            // label260
+            // 
+            this.label260.AutoSize = true;
+            this.label260.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label260.ForeColor = System.Drawing.Color.White;
+            this.label260.Location = new System.Drawing.Point(28, 744);
+            this.label260.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label260.Name = "label260";
+            this.label260.Size = new System.Drawing.Size(127, 30);
+            this.label260.TabIndex = 316;
+            this.label260.Text = "单体电压79";
+            // 
+            // label_vol_data79
+            // 
+            this.label_vol_data79.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data79.Location = new System.Drawing.Point(203, 743);
+            this.label_vol_data79.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data79.Name = "label_vol_data79";
+            this.label_vol_data79.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data79.TabIndex = 317;
+            this.label_vol_data79.Text = "--";
+            // 
+            // label258
+            // 
+            this.label258.AutoSize = true;
+            this.label258.Location = new System.Drawing.Point(305, 743);
+            this.label258.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label258.Name = "label258";
+            this.label258.Size = new System.Drawing.Size(49, 30);
+            this.label258.TabIndex = 318;
+            this.label258.Text = "mV";
+            // 
+            // label_vol_balance79
+            // 
+            this.label_vol_balance79.AutoSize = true;
+            this.label_vol_balance79.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance79.Location = new System.Drawing.Point(376, 743);
+            this.label_vol_balance79.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance79.Name = "label_vol_balance79";
+            this.label_vol_balance79.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance79.TabIndex = 319;
+            this.label_vol_balance79.Text = "◉";
+            // 
+            // label256
+            // 
+            this.label256.AutoSize = true;
+            this.label256.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label256.ForeColor = System.Drawing.Color.White;
+            this.label256.Location = new System.Drawing.Point(430, 91);
+            this.label256.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label256.Name = "label256";
+            this.label256.Size = new System.Drawing.Size(127, 30);
+            this.label256.TabIndex = 320;
+            this.label256.Text = "单体电压80";
+            // 
+            // label_vol_data80
+            // 
+            this.label_vol_data80.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data80.Location = new System.Drawing.Point(598, 91);
+            this.label_vol_data80.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data80.Name = "label_vol_data80";
+            this.label_vol_data80.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data80.TabIndex = 321;
+            this.label_vol_data80.Text = "--";
+            // 
+            // label254
+            // 
+            this.label254.AutoSize = true;
+            this.label254.Location = new System.Drawing.Point(698, 91);
+            this.label254.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label254.Name = "label254";
+            this.label254.Size = new System.Drawing.Size(49, 30);
+            this.label254.TabIndex = 322;
+            this.label254.Text = "mV";
+            // 
+            // label_vol_balance80
+            // 
+            this.label_vol_balance80.AutoSize = true;
+            this.label_vol_balance80.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance80.Location = new System.Drawing.Point(762, 91);
+            this.label_vol_balance80.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance80.Name = "label_vol_balance80";
+            this.label_vol_balance80.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance80.TabIndex = 323;
+            this.label_vol_balance80.Text = "◉";
+            // 
+            // label252
+            // 
+            this.label252.AutoSize = true;
+            this.label252.Location = new System.Drawing.Point(430, 125);
+            this.label252.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label252.Name = "label252";
+            this.label252.Size = new System.Drawing.Size(127, 30);
+            this.label252.TabIndex = 324;
+            this.label252.Text = "单体电压81";
+            // 
+            // label_vol_data81
+            // 
+            this.label_vol_data81.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data81.Location = new System.Drawing.Point(598, 117);
+            this.label_vol_data81.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data81.Name = "label_vol_data81";
+            this.label_vol_data81.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data81.TabIndex = 325;
+            this.label_vol_data81.Text = "--";
+            // 
+            // label250
+            // 
+            this.label250.AutoSize = true;
+            this.label250.Location = new System.Drawing.Point(698, 117);
+            this.label250.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label250.Name = "label250";
+            this.label250.Size = new System.Drawing.Size(49, 30);
+            this.label250.TabIndex = 326;
+            this.label250.Text = "mV";
+            // 
+            // label_vol_balance81
+            // 
+            this.label_vol_balance81.AutoSize = true;
+            this.label_vol_balance81.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance81.Location = new System.Drawing.Point(762, 117);
+            this.label_vol_balance81.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance81.Name = "label_vol_balance81";
+            this.label_vol_balance81.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance81.TabIndex = 327;
+            this.label_vol_balance81.Text = "◉";
+            // 
+            // label248
+            // 
+            this.label248.AutoSize = true;
+            this.label248.Location = new System.Drawing.Point(430, 159);
+            this.label248.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label248.Name = "label248";
+            this.label248.Size = new System.Drawing.Size(127, 30);
+            this.label248.TabIndex = 328;
+            this.label248.Text = "单体电压82";
+            // 
+            // label_vol_data82
+            // 
+            this.label_vol_data82.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data82.Location = new System.Drawing.Point(598, 151);
+            this.label_vol_data82.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data82.Name = "label_vol_data82";
+            this.label_vol_data82.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data82.TabIndex = 329;
+            this.label_vol_data82.Text = "--";
+            // 
+            // label246
+            // 
+            this.label246.AutoSize = true;
+            this.label246.Location = new System.Drawing.Point(698, 151);
+            this.label246.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label246.Name = "label246";
+            this.label246.Size = new System.Drawing.Size(49, 30);
+            this.label246.TabIndex = 330;
+            this.label246.Text = "mV";
+            // 
+            // label_vol_balance82
+            // 
+            this.label_vol_balance82.AutoSize = true;
+            this.label_vol_balance82.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance82.Location = new System.Drawing.Point(762, 151);
+            this.label_vol_balance82.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance82.Name = "label_vol_balance82";
+            this.label_vol_balance82.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance82.TabIndex = 331;
+            this.label_vol_balance82.Text = "◉";
+            // 
+            // label244
+            // 
+            this.label244.AutoSize = true;
+            this.label244.Location = new System.Drawing.Point(430, 194);
+            this.label244.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label244.Name = "label244";
+            this.label244.Size = new System.Drawing.Size(127, 30);
+            this.label244.TabIndex = 332;
+            this.label244.Text = "单体电压83";
+            // 
+            // label_vol_data83
+            // 
+            this.label_vol_data83.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data83.Location = new System.Drawing.Point(598, 186);
+            this.label_vol_data83.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data83.Name = "label_vol_data83";
+            this.label_vol_data83.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data83.TabIndex = 333;
+            this.label_vol_data83.Text = "--";
+            // 
+            // label242
+            // 
+            this.label242.AutoSize = true;
+            this.label242.Location = new System.Drawing.Point(698, 186);
+            this.label242.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label242.Name = "label242";
+            this.label242.Size = new System.Drawing.Size(49, 30);
+            this.label242.TabIndex = 334;
+            this.label242.Text = "mV";
+            // 
+            // label_vol_balance83
+            // 
+            this.label_vol_balance83.AutoSize = true;
+            this.label_vol_balance83.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance83.Location = new System.Drawing.Point(762, 186);
+            this.label_vol_balance83.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance83.Name = "label_vol_balance83";
+            this.label_vol_balance83.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance83.TabIndex = 335;
+            this.label_vol_balance83.Text = "◉";
+            // 
+            // label240
+            // 
+            this.label240.AutoSize = true;
+            this.label240.Location = new System.Drawing.Point(430, 228);
+            this.label240.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label240.Name = "label240";
+            this.label240.Size = new System.Drawing.Size(127, 30);
+            this.label240.TabIndex = 336;
+            this.label240.Text = "单体电压84";
+            // 
+            // label_vol_data84
+            // 
+            this.label_vol_data84.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data84.Location = new System.Drawing.Point(598, 220);
+            this.label_vol_data84.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data84.Name = "label_vol_data84";
+            this.label_vol_data84.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data84.TabIndex = 337;
+            this.label_vol_data84.Text = "--";
+            // 
+            // label238
+            // 
+            this.label238.AutoSize = true;
+            this.label238.Location = new System.Drawing.Point(698, 220);
+            this.label238.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label238.Name = "label238";
+            this.label238.Size = new System.Drawing.Size(49, 30);
+            this.label238.TabIndex = 338;
+            this.label238.Text = "mV";
+            // 
+            // label_vol_balance84
+            // 
+            this.label_vol_balance84.AutoSize = true;
+            this.label_vol_balance84.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance84.Location = new System.Drawing.Point(762, 220);
+            this.label_vol_balance84.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance84.Name = "label_vol_balance84";
+            this.label_vol_balance84.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance84.TabIndex = 339;
+            this.label_vol_balance84.Text = "◉";
+            // 
+            // label236
+            // 
+            this.label236.AutoSize = true;
+            this.label236.Location = new System.Drawing.Point(430, 262);
+            this.label236.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label236.Name = "label236";
+            this.label236.Size = new System.Drawing.Size(127, 30);
+            this.label236.TabIndex = 340;
+            this.label236.Text = "单体电压85";
+            // 
+            // label_vol_data85
+            // 
+            this.label_vol_data85.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data85.Location = new System.Drawing.Point(598, 254);
+            this.label_vol_data85.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data85.Name = "label_vol_data85";
+            this.label_vol_data85.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data85.TabIndex = 341;
+            this.label_vol_data85.Text = "--";
+            // 
+            // label234
+            // 
+            this.label234.AutoSize = true;
+            this.label234.Location = new System.Drawing.Point(698, 254);
+            this.label234.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label234.Name = "label234";
+            this.label234.Size = new System.Drawing.Size(49, 30);
+            this.label234.TabIndex = 342;
+            this.label234.Text = "mV";
+            // 
+            // label_vol_balance85
+            // 
+            this.label_vol_balance85.AutoSize = true;
+            this.label_vol_balance85.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance85.Location = new System.Drawing.Point(762, 254);
+            this.label_vol_balance85.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance85.Name = "label_vol_balance85";
+            this.label_vol_balance85.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance85.TabIndex = 343;
+            this.label_vol_balance85.Text = "◉";
+            // 
+            // label232
+            // 
+            this.label232.AutoSize = true;
+            this.label232.Location = new System.Drawing.Point(430, 297);
+            this.label232.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label232.Name = "label232";
+            this.label232.Size = new System.Drawing.Size(127, 30);
+            this.label232.TabIndex = 344;
+            this.label232.Text = "单体电压86";
+            // 
+            // label_vol_data86
+            // 
+            this.label_vol_data86.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data86.Location = new System.Drawing.Point(598, 289);
+            this.label_vol_data86.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data86.Name = "label_vol_data86";
+            this.label_vol_data86.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data86.TabIndex = 345;
+            this.label_vol_data86.Text = "--";
+            // 
+            // label230
+            // 
+            this.label230.AutoSize = true;
+            this.label230.Location = new System.Drawing.Point(698, 289);
+            this.label230.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label230.Name = "label230";
+            this.label230.Size = new System.Drawing.Size(49, 30);
+            this.label230.TabIndex = 346;
+            this.label230.Text = "mV";
+            // 
+            // label_vol_balance86
+            // 
+            this.label_vol_balance86.AutoSize = true;
+            this.label_vol_balance86.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance86.Location = new System.Drawing.Point(762, 289);
+            this.label_vol_balance86.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance86.Name = "label_vol_balance86";
+            this.label_vol_balance86.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance86.TabIndex = 347;
+            this.label_vol_balance86.Text = "◉";
+            // 
+            // label228
+            // 
+            this.label228.AutoSize = true;
+            this.label228.Location = new System.Drawing.Point(430, 331);
+            this.label228.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label228.Name = "label228";
+            this.label228.Size = new System.Drawing.Size(127, 30);
+            this.label228.TabIndex = 348;
+            this.label228.Text = "单体电压87";
+            // 
+            // label_vol_data87
+            // 
+            this.label_vol_data87.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data87.Location = new System.Drawing.Point(598, 323);
+            this.label_vol_data87.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data87.Name = "label_vol_data87";
+            this.label_vol_data87.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data87.TabIndex = 349;
+            this.label_vol_data87.Text = "--";
+            // 
+            // label226
+            // 
+            this.label226.AutoSize = true;
+            this.label226.Location = new System.Drawing.Point(698, 323);
+            this.label226.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label226.Name = "label226";
+            this.label226.Size = new System.Drawing.Size(49, 30);
+            this.label226.TabIndex = 350;
+            this.label226.Text = "mV";
+            // 
+            // label_vol_balance87
+            // 
+            this.label_vol_balance87.AutoSize = true;
+            this.label_vol_balance87.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance87.Location = new System.Drawing.Point(762, 323);
+            this.label_vol_balance87.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance87.Name = "label_vol_balance87";
+            this.label_vol_balance87.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance87.TabIndex = 351;
+            this.label_vol_balance87.Text = "◉";
+            // 
+            // label224
+            // 
+            this.label224.AutoSize = true;
+            this.label224.Location = new System.Drawing.Point(430, 365);
+            this.label224.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label224.Name = "label224";
+            this.label224.Size = new System.Drawing.Size(127, 30);
+            this.label224.TabIndex = 352;
+            this.label224.Text = "单体电压88";
+            // 
+            // label_vol_data88
+            // 
+            this.label_vol_data88.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data88.Location = new System.Drawing.Point(598, 357);
+            this.label_vol_data88.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data88.Name = "label_vol_data88";
+            this.label_vol_data88.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data88.TabIndex = 353;
+            this.label_vol_data88.Text = "--";
+            // 
+            // label222
+            // 
+            this.label222.AutoSize = true;
+            this.label222.Location = new System.Drawing.Point(698, 357);
+            this.label222.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label222.Name = "label222";
+            this.label222.Size = new System.Drawing.Size(49, 30);
+            this.label222.TabIndex = 354;
+            this.label222.Text = "mV";
+            // 
+            // label_vol_balance88
+            // 
+            this.label_vol_balance88.AutoSize = true;
+            this.label_vol_balance88.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance88.Location = new System.Drawing.Point(762, 357);
+            this.label_vol_balance88.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance88.Name = "label_vol_balance88";
+            this.label_vol_balance88.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance88.TabIndex = 355;
+            this.label_vol_balance88.Text = "◉";
+            // 
+            // label220
+            // 
+            this.label220.AutoSize = true;
+            this.label220.ForeColor = System.Drawing.Color.DeepSkyBlue;
+            this.label220.Location = new System.Drawing.Point(430, 400);
+            this.label220.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label220.Name = "label220";
+            this.label220.Size = new System.Drawing.Size(127, 30);
+            this.label220.TabIndex = 356;
+            this.label220.Text = "单体电压89";
+            // 
+            // label_vol_data89
+            // 
+            this.label_vol_data89.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data89.Location = new System.Drawing.Point(598, 392);
+            this.label_vol_data89.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data89.Name = "label_vol_data89";
+            this.label_vol_data89.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data89.TabIndex = 357;
+            this.label_vol_data89.Text = "--";
+            // 
+            // label218
+            // 
+            this.label218.AutoSize = true;
+            this.label218.Location = new System.Drawing.Point(698, 392);
+            this.label218.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label218.Name = "label218";
+            this.label218.Size = new System.Drawing.Size(49, 30);
+            this.label218.TabIndex = 358;
+            this.label218.Text = "mV";
+            // 
+            // label_vol_balance89
+            // 
+            this.label_vol_balance89.AutoSize = true;
+            this.label_vol_balance89.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance89.Location = new System.Drawing.Point(762, 392);
+            this.label_vol_balance89.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance89.Name = "label_vol_balance89";
+            this.label_vol_balance89.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance89.TabIndex = 359;
+            this.label_vol_balance89.Text = "◉";
+            // 
+            // label216
+            // 
+            this.label216.AutoSize = true;
+            this.label216.Location = new System.Drawing.Point(430, 434);
+            this.label216.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label216.Name = "label216";
+            this.label216.Size = new System.Drawing.Size(127, 30);
+            this.label216.TabIndex = 360;
+            this.label216.Text = "单体电压90";
+            // 
+            // label_vol_data90
+            // 
+            this.label_vol_data90.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data90.Location = new System.Drawing.Point(598, 426);
+            this.label_vol_data90.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data90.Name = "label_vol_data90";
+            this.label_vol_data90.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data90.TabIndex = 361;
+            this.label_vol_data90.Text = "--";
+            // 
+            // label214
+            // 
+            this.label214.AutoSize = true;
+            this.label214.Location = new System.Drawing.Point(698, 426);
+            this.label214.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label214.Name = "label214";
+            this.label214.Size = new System.Drawing.Size(49, 30);
+            this.label214.TabIndex = 362;
+            this.label214.Text = "mV";
+            // 
+            // label_vol_balance90
+            // 
+            this.label_vol_balance90.AutoSize = true;
+            this.label_vol_balance90.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance90.Location = new System.Drawing.Point(762, 426);
+            this.label_vol_balance90.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance90.Name = "label_vol_balance90";
+            this.label_vol_balance90.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance90.TabIndex = 363;
+            this.label_vol_balance90.Text = "◉";
+            // 
+            // label212
+            // 
+            this.label212.AutoSize = true;
+            this.label212.Location = new System.Drawing.Point(430, 468);
+            this.label212.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label212.Name = "label212";
+            this.label212.Size = new System.Drawing.Size(127, 30);
+            this.label212.TabIndex = 364;
+            this.label212.Text = "单体电压91";
+            // 
+            // label_vol_data91
+            // 
+            this.label_vol_data91.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data91.Location = new System.Drawing.Point(598, 460);
+            this.label_vol_data91.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data91.Name = "label_vol_data91";
+            this.label_vol_data91.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data91.TabIndex = 365;
+            this.label_vol_data91.Text = "--";
+            // 
+            // label210
+            // 
+            this.label210.AutoSize = true;
+            this.label210.Location = new System.Drawing.Point(698, 460);
+            this.label210.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label210.Name = "label210";
+            this.label210.Size = new System.Drawing.Size(49, 30);
+            this.label210.TabIndex = 366;
+            this.label210.Text = "mV";
+            // 
+            // label_vol_balance91
+            // 
+            this.label_vol_balance91.AutoSize = true;
+            this.label_vol_balance91.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance91.Location = new System.Drawing.Point(762, 460);
+            this.label_vol_balance91.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance91.Name = "label_vol_balance91";
+            this.label_vol_balance91.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance91.TabIndex = 367;
+            this.label_vol_balance91.Text = "◉";
+            // 
+            // label208
+            // 
+            this.label208.AutoSize = true;
+            this.label208.Location = new System.Drawing.Point(430, 502);
+            this.label208.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label208.Name = "label208";
+            this.label208.Size = new System.Drawing.Size(127, 30);
+            this.label208.TabIndex = 368;
+            this.label208.Text = "单体电压92";
+            // 
+            // label_vol_data92
+            // 
+            this.label_vol_data92.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data92.Location = new System.Drawing.Point(598, 495);
+            this.label_vol_data92.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data92.Name = "label_vol_data92";
+            this.label_vol_data92.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data92.TabIndex = 369;
+            this.label_vol_data92.Text = "--";
+            // 
+            // label206
+            // 
+            this.label206.AutoSize = true;
+            this.label206.Location = new System.Drawing.Point(698, 495);
+            this.label206.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label206.Name = "label206";
+            this.label206.Size = new System.Drawing.Size(49, 30);
+            this.label206.TabIndex = 370;
+            this.label206.Text = "mV";
+            // 
+            // label_vol_balance92
+            // 
+            this.label_vol_balance92.AutoSize = true;
+            this.label_vol_balance92.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance92.Location = new System.Drawing.Point(762, 495);
+            this.label_vol_balance92.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance92.Name = "label_vol_balance92";
+            this.label_vol_balance92.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance92.TabIndex = 371;
+            this.label_vol_balance92.Text = "◉";
+            // 
+            // label204
+            // 
+            this.label204.AutoSize = true;
+            this.label204.Location = new System.Drawing.Point(430, 537);
+            this.label204.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label204.Name = "label204";
+            this.label204.Size = new System.Drawing.Size(127, 30);
+            this.label204.TabIndex = 372;
+            this.label204.Text = "单体电压93";
+            // 
+            // label_vol_data93
+            // 
+            this.label_vol_data93.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data93.Location = new System.Drawing.Point(598, 529);
+            this.label_vol_data93.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data93.Name = "label_vol_data93";
+            this.label_vol_data93.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data93.TabIndex = 373;
+            this.label_vol_data93.Text = "--";
+            // 
+            // label202
+            // 
+            this.label202.AutoSize = true;
+            this.label202.Location = new System.Drawing.Point(698, 529);
+            this.label202.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label202.Name = "label202";
+            this.label202.Size = new System.Drawing.Size(49, 30);
+            this.label202.TabIndex = 374;
+            this.label202.Text = "mV";
+            // 
+            // label_vol_balance93
+            // 
+            this.label_vol_balance93.AutoSize = true;
+            this.label_vol_balance93.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance93.Location = new System.Drawing.Point(762, 529);
+            this.label_vol_balance93.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance93.Name = "label_vol_balance93";
+            this.label_vol_balance93.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance93.TabIndex = 375;
+            this.label_vol_balance93.Text = "◉";
+            // 
+            // label200
+            // 
+            this.label200.AutoSize = true;
+            this.label200.Location = new System.Drawing.Point(430, 571);
+            this.label200.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label200.Name = "label200";
+            this.label200.Size = new System.Drawing.Size(127, 30);
+            this.label200.TabIndex = 376;
+            this.label200.Text = "单体电压94";
+            // 
+            // label_vol_data94
+            // 
+            this.label_vol_data94.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data94.Location = new System.Drawing.Point(598, 563);
+            this.label_vol_data94.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data94.Name = "label_vol_data94";
+            this.label_vol_data94.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data94.TabIndex = 377;
+            this.label_vol_data94.Text = "--";
+            // 
+            // label198
+            // 
+            this.label198.AutoSize = true;
+            this.label198.Location = new System.Drawing.Point(698, 563);
+            this.label198.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label198.Name = "label198";
+            this.label198.Size = new System.Drawing.Size(49, 30);
+            this.label198.TabIndex = 378;
+            this.label198.Text = "mV";
+            // 
+            // label_vol_balance94
+            // 
+            this.label_vol_balance94.AutoSize = true;
+            this.label_vol_balance94.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance94.Location = new System.Drawing.Point(762, 563);
+            this.label_vol_balance94.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance94.Name = "label_vol_balance94";
+            this.label_vol_balance94.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance94.TabIndex = 379;
+            this.label_vol_balance94.Text = "◉";
+            // 
+            // label196
+            // 
+            this.label196.AutoSize = true;
+            this.label196.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label196.Location = new System.Drawing.Point(430, 605);
+            this.label196.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label196.Name = "label196";
+            this.label196.Size = new System.Drawing.Size(127, 30);
+            this.label196.TabIndex = 380;
+            this.label196.Text = "单体电压95";
+            // 
+            // label_vol_data95
+            // 
+            this.label_vol_data95.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data95.Location = new System.Drawing.Point(598, 598);
+            this.label_vol_data95.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data95.Name = "label_vol_data95";
+            this.label_vol_data95.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data95.TabIndex = 381;
+            this.label_vol_data95.Text = "--";
+            // 
+            // label194
+            // 
+            this.label194.AutoSize = true;
+            this.label194.Location = new System.Drawing.Point(698, 598);
+            this.label194.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label194.Name = "label194";
+            this.label194.Size = new System.Drawing.Size(49, 30);
+            this.label194.TabIndex = 382;
+            this.label194.Text = "mV";
+            // 
+            // label_vol_balance95
+            // 
+            this.label_vol_balance95.AutoSize = true;
+            this.label_vol_balance95.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance95.Location = new System.Drawing.Point(762, 598);
+            this.label_vol_balance95.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance95.Name = "label_vol_balance95";
+            this.label_vol_balance95.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance95.TabIndex = 383;
+            this.label_vol_balance95.Text = "◉";
+            // 
+            // label383
+            // 
+            this.label383.AutoSize = true;
+            this.label383.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label383.ForeColor = System.Drawing.Color.White;
+            this.label383.Location = new System.Drawing.Point(430, 640);
+            this.label383.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label383.Name = "label383";
+            this.label383.Size = new System.Drawing.Size(127, 30);
+            this.label383.TabIndex = 404;
+            this.label383.Text = "单体电压96";
+            // 
+            // label_vol_data96
+            // 
+            this.label_vol_data96.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data96.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data96.Location = new System.Drawing.Point(598, 632);
+            this.label_vol_data96.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data96.Name = "label_vol_data96";
+            this.label_vol_data96.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data96.TabIndex = 405;
+            this.label_vol_data96.Text = "--";
+            // 
+            // label379
+            // 
+            this.label379.AutoSize = true;
+            this.label379.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label379.ForeColor = System.Drawing.Color.White;
+            this.label379.Location = new System.Drawing.Point(698, 632);
+            this.label379.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label379.Name = "label379";
+            this.label379.Size = new System.Drawing.Size(49, 30);
+            this.label379.TabIndex = 406;
+            this.label379.Text = "mV";
+            // 
+            // label_vol_balance96
+            // 
+            this.label_vol_balance96.AutoSize = true;
+            this.label_vol_balance96.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance96.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance96.Location = new System.Drawing.Point(762, 632);
+            this.label_vol_balance96.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance96.Name = "label_vol_balance96";
+            this.label_vol_balance96.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance96.TabIndex = 407;
+            this.label_vol_balance96.Text = "◉";
+            // 
+            // label367
+            // 
+            this.label367.AutoSize = true;
+            this.label367.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label367.ForeColor = System.Drawing.Color.White;
+            this.label367.Location = new System.Drawing.Point(430, 674);
+            this.label367.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label367.Name = "label367";
+            this.label367.Size = new System.Drawing.Size(127, 30);
+            this.label367.TabIndex = 408;
+            this.label367.Text = "单体电压97";
+            // 
+            // label_vol_data97
+            // 
+            this.label_vol_data97.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data97.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data97.Location = new System.Drawing.Point(598, 666);
+            this.label_vol_data97.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data97.Name = "label_vol_data97";
+            this.label_vol_data97.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data97.TabIndex = 409;
+            this.label_vol_data97.Text = "--";
+            // 
+            // label363
+            // 
+            this.label363.AutoSize = true;
+            this.label363.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label363.ForeColor = System.Drawing.Color.White;
+            this.label363.Location = new System.Drawing.Point(698, 666);
+            this.label363.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label363.Name = "label363";
+            this.label363.Size = new System.Drawing.Size(49, 30);
+            this.label363.TabIndex = 410;
+            this.label363.Text = "mV";
+            // 
+            // label_vol_balance97
+            // 
+            this.label_vol_balance97.AutoSize = true;
+            this.label_vol_balance97.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance97.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance97.Location = new System.Drawing.Point(762, 666);
+            this.label_vol_balance97.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance97.Name = "label_vol_balance97";
+            this.label_vol_balance97.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance97.TabIndex = 411;
+            this.label_vol_balance97.Text = "◉";
+            // 
+            // label359
+            // 
+            this.label359.AutoSize = true;
+            this.label359.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label359.ForeColor = System.Drawing.Color.White;
+            this.label359.Location = new System.Drawing.Point(430, 708);
+            this.label359.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label359.Name = "label359";
+            this.label359.Size = new System.Drawing.Size(127, 30);
+            this.label359.TabIndex = 412;
+            this.label359.Text = "单体电压98";
+            // 
+            // label_vol_data98
+            // 
+            this.label_vol_data98.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data98.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data98.Location = new System.Drawing.Point(598, 700);
+            this.label_vol_data98.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data98.Name = "label_vol_data98";
+            this.label_vol_data98.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data98.TabIndex = 413;
+            this.label_vol_data98.Text = "--";
+            // 
+            // label355
+            // 
+            this.label355.AutoSize = true;
+            this.label355.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label355.ForeColor = System.Drawing.Color.White;
+            this.label355.Location = new System.Drawing.Point(698, 700);
+            this.label355.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label355.Name = "label355";
+            this.label355.Size = new System.Drawing.Size(49, 30);
+            this.label355.TabIndex = 414;
+            this.label355.Text = "mV";
+            // 
+            // label_vol_balance98
+            // 
+            this.label_vol_balance98.AutoSize = true;
+            this.label_vol_balance98.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance98.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance98.Location = new System.Drawing.Point(762, 700);
+            this.label_vol_balance98.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance98.Name = "label_vol_balance98";
+            this.label_vol_balance98.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance98.TabIndex = 415;
+            this.label_vol_balance98.Text = "◉";
+            // 
+            // label351
+            // 
+            this.label351.AutoSize = true;
+            this.label351.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label351.ForeColor = System.Drawing.Color.White;
+            this.label351.Location = new System.Drawing.Point(432, 744);
+            this.label351.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label351.Name = "label351";
+            this.label351.Size = new System.Drawing.Size(127, 30);
+            this.label351.TabIndex = 416;
+            this.label351.Text = "单体电压99";
+            // 
+            // label_vol_data99
+            // 
+            this.label_vol_data99.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data99.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data99.Location = new System.Drawing.Point(598, 743);
+            this.label_vol_data99.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data99.Name = "label_vol_data99";
+            this.label_vol_data99.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data99.TabIndex = 417;
+            this.label_vol_data99.Text = "--";
+            // 
+            // label347
+            // 
+            this.label347.AutoSize = true;
+            this.label347.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label347.ForeColor = System.Drawing.Color.White;
+            this.label347.Location = new System.Drawing.Point(698, 743);
+            this.label347.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label347.Name = "label347";
+            this.label347.Size = new System.Drawing.Size(49, 30);
+            this.label347.TabIndex = 418;
+            this.label347.Text = "mV";
+            // 
+            // label_vol_balance99
+            // 
+            this.label_vol_balance99.AutoSize = true;
+            this.label_vol_balance99.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance99.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance99.Location = new System.Drawing.Point(762, 743);
+            this.label_vol_balance99.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance99.Name = "label_vol_balance99";
+            this.label_vol_balance99.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance99.TabIndex = 419;
+            this.label_vol_balance99.Text = "◉";
+            // 
+            // label343
+            // 
+            this.label343.AutoSize = true;
+            this.label343.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label343.ForeColor = System.Drawing.Color.White;
+            this.label343.Location = new System.Drawing.Point(818, 91);
+            this.label343.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label343.Name = "label343";
+            this.label343.Size = new System.Drawing.Size(140, 30);
+            this.label343.TabIndex = 484;
+            this.label343.Text = "单体电压100";
+            // 
+            // label_vol_data100
+            // 
+            this.label_vol_data100.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data100.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data100.Location = new System.Drawing.Point(979, 91);
+            this.label_vol_data100.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data100.Name = "label_vol_data100";
+            this.label_vol_data100.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data100.TabIndex = 485;
+            this.label_vol_data100.Text = "--";
+            // 
+            // label339
+            // 
+            this.label339.AutoSize = true;
+            this.label339.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label339.ForeColor = System.Drawing.Color.White;
+            this.label339.Location = new System.Drawing.Point(1088, 91);
+            this.label339.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label339.Name = "label339";
+            this.label339.Size = new System.Drawing.Size(49, 30);
+            this.label339.TabIndex = 486;
+            this.label339.Text = "mV";
+            // 
+            // label_vol_balance100
+            // 
+            this.label_vol_balance100.AutoSize = true;
+            this.label_vol_balance100.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance100.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance100.Location = new System.Drawing.Point(1154, 91);
+            this.label_vol_balance100.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance100.Name = "label_vol_balance100";
+            this.label_vol_balance100.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance100.TabIndex = 487;
+            this.label_vol_balance100.Text = "◉";
+            // 
+            // label335
+            // 
+            this.label335.AutoSize = true;
+            this.label335.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label335.ForeColor = System.Drawing.Color.White;
+            this.label335.Location = new System.Drawing.Point(818, 128);
+            this.label335.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label335.Name = "label335";
+            this.label335.Size = new System.Drawing.Size(140, 30);
+            this.label335.TabIndex = 488;
+            this.label335.Text = "单体电压101";
+            // 
+            // label_vol_data101
+            // 
+            this.label_vol_data101.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data101.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data101.Location = new System.Drawing.Point(979, 125);
+            this.label_vol_data101.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data101.Name = "label_vol_data101";
+            this.label_vol_data101.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data101.TabIndex = 489;
+            this.label_vol_data101.Text = "--";
+            // 
+            // label331
+            // 
+            this.label331.AutoSize = true;
+            this.label331.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label331.ForeColor = System.Drawing.Color.White;
+            this.label331.Location = new System.Drawing.Point(1088, 128);
+            this.label331.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label331.Name = "label331";
+            this.label331.Size = new System.Drawing.Size(49, 30);
+            this.label331.TabIndex = 490;
+            this.label331.Text = "mV";
+            // 
+            // label_vol_balance101
+            // 
+            this.label_vol_balance101.AutoSize = true;
+            this.label_vol_balance101.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance101.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance101.Location = new System.Drawing.Point(1154, 125);
+            this.label_vol_balance101.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance101.Name = "label_vol_balance101";
+            this.label_vol_balance101.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance101.TabIndex = 491;
+            this.label_vol_balance101.Text = "◉";
+            // 
+            // label327
+            // 
+            this.label327.AutoSize = true;
+            this.label327.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label327.ForeColor = System.Drawing.Color.White;
+            this.label327.Location = new System.Drawing.Point(818, 162);
+            this.label327.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label327.Name = "label327";
+            this.label327.Size = new System.Drawing.Size(140, 30);
+            this.label327.TabIndex = 492;
+            this.label327.Text = "单体电压102";
+            // 
+            // label_vol_data102
+            // 
+            this.label_vol_data102.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data102.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data102.Location = new System.Drawing.Point(979, 159);
+            this.label_vol_data102.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data102.Name = "label_vol_data102";
+            this.label_vol_data102.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data102.TabIndex = 493;
+            this.label_vol_data102.Text = "--";
+            // 
+            // label323
+            // 
+            this.label323.AutoSize = true;
+            this.label323.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label323.ForeColor = System.Drawing.Color.White;
+            this.label323.Location = new System.Drawing.Point(1088, 162);
+            this.label323.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label323.Name = "label323";
+            this.label323.Size = new System.Drawing.Size(49, 30);
+            this.label323.TabIndex = 494;
+            this.label323.Text = "mV";
+            // 
+            // label_vol_balance102
+            // 
+            this.label_vol_balance102.AutoSize = true;
+            this.label_vol_balance102.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance102.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance102.Location = new System.Drawing.Point(1154, 159);
+            this.label_vol_balance102.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance102.Name = "label_vol_balance102";
+            this.label_vol_balance102.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance102.TabIndex = 495;
+            this.label_vol_balance102.Text = "◉";
+            // 
+            // label319
+            // 
+            this.label319.AutoSize = true;
+            this.label319.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label319.ForeColor = System.Drawing.Color.White;
+            this.label319.Location = new System.Drawing.Point(818, 196);
+            this.label319.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label319.Name = "label319";
+            this.label319.Size = new System.Drawing.Size(140, 30);
+            this.label319.TabIndex = 496;
+            this.label319.Text = "单体电压103";
+            // 
+            // label_vol_data103
+            // 
+            this.label_vol_data103.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data103.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data103.Location = new System.Drawing.Point(979, 194);
+            this.label_vol_data103.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data103.Name = "label_vol_data103";
+            this.label_vol_data103.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data103.TabIndex = 497;
+            this.label_vol_data103.Text = "--";
+            // 
+            // label315
+            // 
+            this.label315.AutoSize = true;
+            this.label315.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label315.ForeColor = System.Drawing.Color.White;
+            this.label315.Location = new System.Drawing.Point(1088, 196);
+            this.label315.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label315.Name = "label315";
+            this.label315.Size = new System.Drawing.Size(49, 30);
+            this.label315.TabIndex = 498;
+            this.label315.Text = "mV";
+            // 
+            // label_vol_balance103
+            // 
+            this.label_vol_balance103.AutoSize = true;
+            this.label_vol_balance103.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance103.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance103.Location = new System.Drawing.Point(1154, 194);
+            this.label_vol_balance103.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance103.Name = "label_vol_balance103";
+            this.label_vol_balance103.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance103.TabIndex = 499;
+            this.label_vol_balance103.Text = "◉";
+            // 
+            // label311
+            // 
+            this.label311.AutoSize = true;
+            this.label311.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label311.ForeColor = System.Drawing.Color.White;
+            this.label311.Location = new System.Drawing.Point(818, 231);
+            this.label311.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label311.Name = "label311";
+            this.label311.Size = new System.Drawing.Size(140, 30);
+            this.label311.TabIndex = 500;
+            this.label311.Text = "单体电压104";
+            // 
+            // label_vol_data104
+            // 
+            this.label_vol_data104.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data104.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data104.Location = new System.Drawing.Point(979, 228);
+            this.label_vol_data104.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data104.Name = "label_vol_data104";
+            this.label_vol_data104.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data104.TabIndex = 501;
+            this.label_vol_data104.Text = "--";
+            // 
+            // label307
+            // 
+            this.label307.AutoSize = true;
+            this.label307.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label307.ForeColor = System.Drawing.Color.White;
+            this.label307.Location = new System.Drawing.Point(1088, 231);
+            this.label307.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label307.Name = "label307";
+            this.label307.Size = new System.Drawing.Size(49, 30);
+            this.label307.TabIndex = 502;
+            this.label307.Text = "mV";
+            // 
+            // label_vol_balance104
+            // 
+            this.label_vol_balance104.AutoSize = true;
+            this.label_vol_balance104.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance104.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance104.Location = new System.Drawing.Point(1154, 228);
+            this.label_vol_balance104.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance104.Name = "label_vol_balance104";
+            this.label_vol_balance104.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance104.TabIndex = 503;
+            this.label_vol_balance104.Text = "◉";
+            // 
+            // label303
+            // 
+            this.label303.AutoSize = true;
+            this.label303.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label303.ForeColor = System.Drawing.Color.White;
+            this.label303.Location = new System.Drawing.Point(818, 265);
+            this.label303.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label303.Name = "label303";
+            this.label303.Size = new System.Drawing.Size(140, 30);
+            this.label303.TabIndex = 504;
+            this.label303.Text = "单体电压105";
+            // 
+            // label_vol_data105
+            // 
+            this.label_vol_data105.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data105.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data105.Location = new System.Drawing.Point(979, 262);
+            this.label_vol_data105.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data105.Name = "label_vol_data105";
+            this.label_vol_data105.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data105.TabIndex = 505;
+            this.label_vol_data105.Text = "--";
+            // 
+            // label299
+            // 
+            this.label299.AutoSize = true;
+            this.label299.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label299.ForeColor = System.Drawing.Color.White;
+            this.label299.Location = new System.Drawing.Point(1088, 265);
+            this.label299.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label299.Name = "label299";
+            this.label299.Size = new System.Drawing.Size(49, 30);
+            this.label299.TabIndex = 506;
+            this.label299.Text = "mV";
+            // 
+            // label_vol_balance105
+            // 
+            this.label_vol_balance105.AutoSize = true;
+            this.label_vol_balance105.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance105.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance105.Location = new System.Drawing.Point(1154, 262);
+            this.label_vol_balance105.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance105.Name = "label_vol_balance105";
+            this.label_vol_balance105.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance105.TabIndex = 507;
+            this.label_vol_balance105.Text = "◉";
+            // 
+            // label295
+            // 
+            this.label295.AutoSize = true;
+            this.label295.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label295.ForeColor = System.Drawing.Color.White;
+            this.label295.Location = new System.Drawing.Point(818, 299);
+            this.label295.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label295.Name = "label295";
+            this.label295.Size = new System.Drawing.Size(140, 30);
+            this.label295.TabIndex = 508;
+            this.label295.Text = "单体电压106";
+            // 
+            // label_vol_data106
+            // 
+            this.label_vol_data106.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data106.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data106.Location = new System.Drawing.Point(979, 297);
+            this.label_vol_data106.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data106.Name = "label_vol_data106";
+            this.label_vol_data106.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data106.TabIndex = 509;
+            this.label_vol_data106.Text = "--";
+            // 
+            // label291
+            // 
+            this.label291.AutoSize = true;
+            this.label291.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label291.ForeColor = System.Drawing.Color.White;
+            this.label291.Location = new System.Drawing.Point(1088, 299);
+            this.label291.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label291.Name = "label291";
+            this.label291.Size = new System.Drawing.Size(49, 30);
+            this.label291.TabIndex = 510;
+            this.label291.Text = "mV";
+            // 
+            // label_vol_balance106
+            // 
+            this.label_vol_balance106.AutoSize = true;
+            this.label_vol_balance106.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance106.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance106.Location = new System.Drawing.Point(1154, 297);
+            this.label_vol_balance106.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance106.Name = "label_vol_balance106";
+            this.label_vol_balance106.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance106.TabIndex = 511;
+            this.label_vol_balance106.Text = "◉";
+            // 
+            // label287
+            // 
+            this.label287.AutoSize = true;
+            this.label287.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label287.ForeColor = System.Drawing.Color.White;
+            this.label287.Location = new System.Drawing.Point(818, 334);
+            this.label287.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label287.Name = "label287";
+            this.label287.Size = new System.Drawing.Size(140, 30);
+            this.label287.TabIndex = 512;
+            this.label287.Text = "单体电压107";
+            // 
+            // label_vol_data107
+            // 
+            this.label_vol_data107.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data107.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data107.Location = new System.Drawing.Point(979, 331);
+            this.label_vol_data107.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data107.Name = "label_vol_data107";
+            this.label_vol_data107.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data107.TabIndex = 513;
+            this.label_vol_data107.Text = "--";
+            // 
+            // label283
+            // 
+            this.label283.AutoSize = true;
+            this.label283.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label283.ForeColor = System.Drawing.Color.White;
+            this.label283.Location = new System.Drawing.Point(1088, 334);
+            this.label283.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label283.Name = "label283";
+            this.label283.Size = new System.Drawing.Size(49, 30);
+            this.label283.TabIndex = 514;
+            this.label283.Text = "mV";
+            // 
+            // label_vol_balance107
+            // 
+            this.label_vol_balance107.AutoSize = true;
+            this.label_vol_balance107.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance107.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance107.Location = new System.Drawing.Point(1154, 331);
+            this.label_vol_balance107.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance107.Name = "label_vol_balance107";
+            this.label_vol_balance107.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance107.TabIndex = 515;
+            this.label_vol_balance107.Text = "◉";
+            // 
+            // label279
+            // 
+            this.label279.AutoSize = true;
+            this.label279.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label279.ForeColor = System.Drawing.Color.White;
+            this.label279.Location = new System.Drawing.Point(818, 368);
+            this.label279.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label279.Name = "label279";
+            this.label279.Size = new System.Drawing.Size(140, 30);
+            this.label279.TabIndex = 516;
+            this.label279.Text = "单体电压108";
+            // 
+            // label_vol_data108
+            // 
+            this.label_vol_data108.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data108.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data108.Location = new System.Drawing.Point(979, 365);
+            this.label_vol_data108.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data108.Name = "label_vol_data108";
+            this.label_vol_data108.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data108.TabIndex = 517;
+            this.label_vol_data108.Text = "--";
+            // 
+            // label275
+            // 
+            this.label275.AutoSize = true;
+            this.label275.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label275.ForeColor = System.Drawing.Color.White;
+            this.label275.Location = new System.Drawing.Point(1088, 368);
+            this.label275.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label275.Name = "label275";
+            this.label275.Size = new System.Drawing.Size(49, 30);
+            this.label275.TabIndex = 518;
+            this.label275.Text = "mV";
+            // 
+            // label_vol_balance108
+            // 
+            this.label_vol_balance108.AutoSize = true;
+            this.label_vol_balance108.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance108.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance108.Location = new System.Drawing.Point(1154, 365);
+            this.label_vol_balance108.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance108.Name = "label_vol_balance108";
+            this.label_vol_balance108.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance108.TabIndex = 519;
+            this.label_vol_balance108.Text = "◉";
+            // 
+            // label271
+            // 
+            this.label271.AutoSize = true;
+            this.label271.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label271.ForeColor = System.Drawing.Color.DeepSkyBlue;
+            this.label271.Location = new System.Drawing.Point(818, 402);
+            this.label271.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label271.Name = "label271";
+            this.label271.Size = new System.Drawing.Size(140, 30);
+            this.label271.TabIndex = 520;
+            this.label271.Text = "单体电压109";
+            // 
+            // label_vol_data109
+            // 
+            this.label_vol_data109.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data109.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data109.Location = new System.Drawing.Point(979, 400);
+            this.label_vol_data109.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data109.Name = "label_vol_data109";
+            this.label_vol_data109.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data109.TabIndex = 521;
+            this.label_vol_data109.Text = "--";
+            // 
+            // label267
+            // 
+            this.label267.AutoSize = true;
+            this.label267.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label267.ForeColor = System.Drawing.Color.White;
+            this.label267.Location = new System.Drawing.Point(1088, 402);
+            this.label267.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label267.Name = "label267";
+            this.label267.Size = new System.Drawing.Size(49, 30);
+            this.label267.TabIndex = 522;
+            this.label267.Text = "mV";
+            // 
+            // label_vol_balance109
+            // 
+            this.label_vol_balance109.AutoSize = true;
+            this.label_vol_balance109.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance109.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance109.Location = new System.Drawing.Point(1154, 400);
+            this.label_vol_balance109.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance109.Name = "label_vol_balance109";
+            this.label_vol_balance109.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance109.TabIndex = 523;
+            this.label_vol_balance109.Text = "◉";
+            // 
+            // label263
+            // 
+            this.label263.AutoSize = true;
+            this.label263.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label263.ForeColor = System.Drawing.Color.White;
+            this.label263.Location = new System.Drawing.Point(818, 436);
+            this.label263.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label263.Name = "label263";
+            this.label263.Size = new System.Drawing.Size(140, 30);
+            this.label263.TabIndex = 524;
+            this.label263.Text = "单体电压110";
+            // 
+            // label_vol_data110
+            // 
+            this.label_vol_data110.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data110.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data110.Location = new System.Drawing.Point(979, 434);
+            this.label_vol_data110.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data110.Name = "label_vol_data110";
+            this.label_vol_data110.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data110.TabIndex = 525;
+            this.label_vol_data110.Text = "--";
+            // 
+            // label259
+            // 
+            this.label259.AutoSize = true;
+            this.label259.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label259.ForeColor = System.Drawing.Color.White;
+            this.label259.Location = new System.Drawing.Point(1088, 436);
+            this.label259.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label259.Name = "label259";
+            this.label259.Size = new System.Drawing.Size(49, 30);
+            this.label259.TabIndex = 526;
+            this.label259.Text = "mV";
+            // 
+            // label_vol_balance110
+            // 
+            this.label_vol_balance110.AutoSize = true;
+            this.label_vol_balance110.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance110.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance110.Location = new System.Drawing.Point(1154, 434);
+            this.label_vol_balance110.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance110.Name = "label_vol_balance110";
+            this.label_vol_balance110.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance110.TabIndex = 527;
+            this.label_vol_balance110.Text = "◉";
+            // 
+            // label255
+            // 
+            this.label255.AutoSize = true;
+            this.label255.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label255.ForeColor = System.Drawing.Color.White;
+            this.label255.Location = new System.Drawing.Point(818, 471);
+            this.label255.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label255.Name = "label255";
+            this.label255.Size = new System.Drawing.Size(140, 30);
+            this.label255.TabIndex = 528;
+            this.label255.Text = "单体电压111";
+            // 
+            // label_vol_data111
+            // 
+            this.label_vol_data111.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data111.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data111.Location = new System.Drawing.Point(979, 468);
+            this.label_vol_data111.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data111.Name = "label_vol_data111";
+            this.label_vol_data111.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data111.TabIndex = 529;
+            this.label_vol_data111.Text = "--";
+            // 
+            // label251
+            // 
+            this.label251.AutoSize = true;
+            this.label251.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label251.ForeColor = System.Drawing.Color.White;
+            this.label251.Location = new System.Drawing.Point(1088, 471);
+            this.label251.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label251.Name = "label251";
+            this.label251.Size = new System.Drawing.Size(49, 30);
+            this.label251.TabIndex = 530;
+            this.label251.Text = "mV";
+            // 
+            // label_vol_balance111
+            // 
+            this.label_vol_balance111.AutoSize = true;
+            this.label_vol_balance111.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance111.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance111.Location = new System.Drawing.Point(1154, 468);
+            this.label_vol_balance111.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance111.Name = "label_vol_balance111";
+            this.label_vol_balance111.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance111.TabIndex = 531;
+            this.label_vol_balance111.Text = "◉";
+            // 
+            // label247
+            // 
+            this.label247.AutoSize = true;
+            this.label247.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label247.ForeColor = System.Drawing.Color.White;
+            this.label247.Location = new System.Drawing.Point(818, 505);
+            this.label247.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label247.Name = "label247";
+            this.label247.Size = new System.Drawing.Size(140, 30);
+            this.label247.TabIndex = 532;
+            this.label247.Text = "单体电压112";
+            // 
+            // label_vol_data112
+            // 
+            this.label_vol_data112.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data112.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data112.Location = new System.Drawing.Point(979, 502);
+            this.label_vol_data112.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data112.Name = "label_vol_data112";
+            this.label_vol_data112.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data112.TabIndex = 533;
+            this.label_vol_data112.Text = "--";
+            // 
+            // label243
+            // 
+            this.label243.AutoSize = true;
+            this.label243.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label243.ForeColor = System.Drawing.Color.White;
+            this.label243.Location = new System.Drawing.Point(1088, 505);
+            this.label243.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label243.Name = "label243";
+            this.label243.Size = new System.Drawing.Size(49, 30);
+            this.label243.TabIndex = 534;
+            this.label243.Text = "mV";
+            // 
+            // label_vol_balance112
+            // 
+            this.label_vol_balance112.AutoSize = true;
+            this.label_vol_balance112.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance112.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance112.Location = new System.Drawing.Point(1154, 502);
+            this.label_vol_balance112.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance112.Name = "label_vol_balance112";
+            this.label_vol_balance112.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance112.TabIndex = 535;
+            this.label_vol_balance112.Text = "◉";
+            // 
+            // label239
+            // 
+            this.label239.AutoSize = true;
+            this.label239.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label239.ForeColor = System.Drawing.Color.White;
+            this.label239.Location = new System.Drawing.Point(818, 539);
+            this.label239.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label239.Name = "label239";
+            this.label239.Size = new System.Drawing.Size(140, 30);
+            this.label239.TabIndex = 536;
+            this.label239.Text = "单体电压113";
+            // 
+            // label_vol_data113
+            // 
+            this.label_vol_data113.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data113.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data113.Location = new System.Drawing.Point(979, 537);
+            this.label_vol_data113.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data113.Name = "label_vol_data113";
+            this.label_vol_data113.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data113.TabIndex = 537;
+            this.label_vol_data113.Text = "--";
+            // 
+            // label235
+            // 
+            this.label235.AutoSize = true;
+            this.label235.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label235.ForeColor = System.Drawing.Color.White;
+            this.label235.Location = new System.Drawing.Point(1088, 539);
+            this.label235.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label235.Name = "label235";
+            this.label235.Size = new System.Drawing.Size(49, 30);
+            this.label235.TabIndex = 538;
+            this.label235.Text = "mV";
+            // 
+            // label_vol_balance113
+            // 
+            this.label_vol_balance113.AutoSize = true;
+            this.label_vol_balance113.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance113.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance113.Location = new System.Drawing.Point(1154, 537);
+            this.label_vol_balance113.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance113.Name = "label_vol_balance113";
+            this.label_vol_balance113.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance113.TabIndex = 539;
+            this.label_vol_balance113.Text = "◉";
+            // 
+            // label231
+            // 
+            this.label231.AutoSize = true;
+            this.label231.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label231.ForeColor = System.Drawing.Color.White;
+            this.label231.Location = new System.Drawing.Point(818, 574);
+            this.label231.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label231.Name = "label231";
+            this.label231.Size = new System.Drawing.Size(140, 30);
+            this.label231.TabIndex = 540;
+            this.label231.Text = "单体电压114";
+            // 
+            // label_vol_data114
+            // 
+            this.label_vol_data114.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data114.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data114.Location = new System.Drawing.Point(979, 571);
+            this.label_vol_data114.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data114.Name = "label_vol_data114";
+            this.label_vol_data114.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data114.TabIndex = 541;
+            this.label_vol_data114.Text = "--";
+            // 
+            // label227
+            // 
+            this.label227.AutoSize = true;
+            this.label227.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label227.ForeColor = System.Drawing.Color.White;
+            this.label227.Location = new System.Drawing.Point(1088, 574);
+            this.label227.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label227.Name = "label227";
+            this.label227.Size = new System.Drawing.Size(49, 30);
+            this.label227.TabIndex = 542;
+            this.label227.Text = "mV";
+            // 
+            // label_vol_balance114
+            // 
+            this.label_vol_balance114.AutoSize = true;
+            this.label_vol_balance114.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance114.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance114.Location = new System.Drawing.Point(1154, 571);
+            this.label_vol_balance114.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance114.Name = "label_vol_balance114";
+            this.label_vol_balance114.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance114.TabIndex = 543;
+            this.label_vol_balance114.Text = "◉";
+            // 
+            // label223
+            // 
+            this.label223.AutoSize = true;
+            this.label223.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label223.ForeColor = System.Drawing.Color.White;
+            this.label223.Location = new System.Drawing.Point(818, 608);
+            this.label223.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label223.Name = "label223";
+            this.label223.Size = new System.Drawing.Size(140, 30);
+            this.label223.TabIndex = 544;
+            this.label223.Text = "单体电压115";
+            // 
+            // label_vol_data115
+            // 
+            this.label_vol_data115.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data115.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data115.Location = new System.Drawing.Point(979, 605);
+            this.label_vol_data115.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data115.Name = "label_vol_data115";
+            this.label_vol_data115.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data115.TabIndex = 545;
+            this.label_vol_data115.Text = "--";
+            // 
+            // label219
+            // 
+            this.label219.AutoSize = true;
+            this.label219.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label219.ForeColor = System.Drawing.Color.White;
+            this.label219.Location = new System.Drawing.Point(1088, 605);
+            this.label219.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label219.Name = "label219";
+            this.label219.Size = new System.Drawing.Size(49, 30);
+            this.label219.TabIndex = 546;
+            this.label219.Text = "mV";
+            // 
+            // label_vol_balance115
+            // 
+            this.label_vol_balance115.AutoSize = true;
+            this.label_vol_balance115.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance115.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance115.Location = new System.Drawing.Point(1154, 605);
+            this.label_vol_balance115.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance115.Name = "label_vol_balance115";
+            this.label_vol_balance115.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance115.TabIndex = 547;
+            this.label_vol_balance115.Text = "◉";
+            // 
+            // label215
+            // 
+            this.label215.AutoSize = true;
+            this.label215.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label215.ForeColor = System.Drawing.Color.White;
+            this.label215.Location = new System.Drawing.Point(818, 642);
+            this.label215.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label215.Name = "label215";
+            this.label215.Size = new System.Drawing.Size(140, 30);
+            this.label215.TabIndex = 548;
+            this.label215.Text = "单体电压116";
+            // 
+            // label_vol_data116
+            // 
+            this.label_vol_data116.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data116.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data116.Location = new System.Drawing.Point(979, 640);
+            this.label_vol_data116.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data116.Name = "label_vol_data116";
+            this.label_vol_data116.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data116.TabIndex = 549;
+            this.label_vol_data116.Text = "--";
+            // 
+            // label211
+            // 
+            this.label211.AutoSize = true;
+            this.label211.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label211.ForeColor = System.Drawing.Color.White;
+            this.label211.Location = new System.Drawing.Point(1088, 640);
+            this.label211.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label211.Name = "label211";
+            this.label211.Size = new System.Drawing.Size(49, 30);
+            this.label211.TabIndex = 550;
+            this.label211.Text = "mV";
+            // 
+            // label_vol_balance116
+            // 
+            this.label_vol_balance116.AutoSize = true;
+            this.label_vol_balance116.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance116.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance116.Location = new System.Drawing.Point(1154, 640);
+            this.label_vol_balance116.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance116.Name = "label_vol_balance116";
+            this.label_vol_balance116.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance116.TabIndex = 551;
+            this.label_vol_balance116.Text = "◉";
+            // 
+            // label207
+            // 
+            this.label207.AutoSize = true;
+            this.label207.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label207.ForeColor = System.Drawing.Color.White;
+            this.label207.Location = new System.Drawing.Point(818, 677);
+            this.label207.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label207.Name = "label207";
+            this.label207.Size = new System.Drawing.Size(140, 30);
+            this.label207.TabIndex = 552;
+            this.label207.Text = "单体电压117";
+            // 
+            // label_vol_data117
+            // 
+            this.label_vol_data117.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data117.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data117.Location = new System.Drawing.Point(979, 674);
+            this.label_vol_data117.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data117.Name = "label_vol_data117";
+            this.label_vol_data117.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data117.TabIndex = 553;
+            this.label_vol_data117.Text = "--";
+            // 
+            // label203
+            // 
+            this.label203.AutoSize = true;
+            this.label203.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label203.ForeColor = System.Drawing.Color.White;
+            this.label203.Location = new System.Drawing.Point(1088, 674);
+            this.label203.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label203.Name = "label203";
+            this.label203.Size = new System.Drawing.Size(49, 30);
+            this.label203.TabIndex = 554;
+            this.label203.Text = "mV";
+            // 
+            // label_vol_balance117
+            // 
+            this.label_vol_balance117.AutoSize = true;
+            this.label_vol_balance117.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance117.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance117.Location = new System.Drawing.Point(1154, 674);
+            this.label_vol_balance117.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance117.Name = "label_vol_balance117";
+            this.label_vol_balance117.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance117.TabIndex = 555;
+            this.label_vol_balance117.Text = "◉";
+            // 
+            // label199
+            // 
+            this.label199.AutoSize = true;
+            this.label199.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label199.ForeColor = System.Drawing.Color.White;
+            this.label199.Location = new System.Drawing.Point(818, 711);
+            this.label199.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label199.Name = "label199";
+            this.label199.Size = new System.Drawing.Size(140, 30);
+            this.label199.TabIndex = 556;
+            this.label199.Text = "单体电压118";
+            // 
+            // label_vol_data118
+            // 
+            this.label_vol_data118.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data118.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data118.Location = new System.Drawing.Point(979, 708);
+            this.label_vol_data118.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data118.Name = "label_vol_data118";
+            this.label_vol_data118.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data118.TabIndex = 557;
+            this.label_vol_data118.Text = "--";
+            // 
+            // label195
+            // 
+            this.label195.AutoSize = true;
+            this.label195.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label195.ForeColor = System.Drawing.Color.White;
+            this.label195.Location = new System.Drawing.Point(1088, 708);
+            this.label195.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label195.Name = "label195";
+            this.label195.Size = new System.Drawing.Size(49, 30);
+            this.label195.TabIndex = 558;
+            this.label195.Text = "mV";
+            // 
+            // label_vol_balance118
+            // 
+            this.label_vol_balance118.AutoSize = true;
+            this.label_vol_balance118.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance118.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance118.Location = new System.Drawing.Point(1154, 708);
+            this.label_vol_balance118.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance118.Name = "label_vol_balance118";
+            this.label_vol_balance118.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance118.TabIndex = 559;
+            this.label_vol_balance118.Text = "◉";
+            // 
+            // label191
+            // 
+            this.label191.AutoSize = true;
+            this.label191.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label191.ForeColor = System.Drawing.Color.White;
+            this.label191.Location = new System.Drawing.Point(821, 744);
+            this.label191.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label191.Name = "label191";
+            this.label191.Size = new System.Drawing.Size(140, 30);
+            this.label191.TabIndex = 560;
+            this.label191.Text = "单体电压119";
+            // 
+            // label_vol_data119
+            // 
+            this.label_vol_data119.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_data119.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data119.Location = new System.Drawing.Point(979, 743);
+            this.label_vol_data119.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data119.Name = "label_vol_data119";
+            this.label_vol_data119.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data119.TabIndex = 561;
+            this.label_vol_data119.Text = "--";
+            // 
+            // label187
+            // 
+            this.label187.AutoSize = true;
+            this.label187.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label187.ForeColor = System.Drawing.Color.White;
+            this.label187.Location = new System.Drawing.Point(1088, 743);
+            this.label187.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label187.Name = "label187";
+            this.label187.Size = new System.Drawing.Size(49, 30);
+            this.label187.TabIndex = 562;
+            this.label187.Text = "mV";
+            // 
+            // label_vol_balance119
+            // 
+            this.label_vol_balance119.AutoSize = true;
+            this.label_vol_balance119.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance119.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance119.Location = new System.Drawing.Point(1154, 743);
+            this.label_vol_balance119.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance119.Name = "label_vol_balance119";
+            this.label_vol_balance119.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance119.TabIndex = 563;
+            this.label_vol_balance119.Text = "◉";
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label9.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label9.Location = new System.Drawing.Point(32, 25);
+            this.label9.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(103, 43);
+            this.label9.TabIndex = 564;
+            this.label9.Text = "模组4";
+            // 
+            // label13
+            // 
+            this.label13.AutoSize = true;
+            this.label13.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label13.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label13.Location = new System.Drawing.Point(437, 25);
+            this.label13.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label13.Name = "label13";
+            this.label13.Size = new System.Drawing.Size(103, 43);
+            this.label13.TabIndex = 564;
+            this.label13.Text = "模组5";
+            // 
+            // label17
+            // 
+            this.label17.AutoSize = true;
+            this.label17.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label17.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label17.Location = new System.Drawing.Point(823, 25);
+            this.label17.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label17.Name = "label17";
+            this.label17.Size = new System.Drawing.Size(103, 43);
+            this.label17.TabIndex = 564;
+            this.label17.Text = "模组6";
             // 
             // cell_vol0_47
             // 
@@ -3809,2738 +5054,38 @@ namespace BMS_E_UpperComputer
             this.cell_vol0_47.TabIndex = 2;
             this.cell_vol0_47.Text = "cell_vol0~59";
             // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.label2.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label2.Location = new System.Drawing.Point(34, 26);
-            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(103, 43);
-            this.label2.TabIndex = 496;
-            this.label2.Text = "模组1";
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.label6.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label6.Location = new System.Drawing.Point(828, 26);
-            this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(103, 43);
-            this.label6.TabIndex = 496;
-            this.label6.Text = "模组3";
-            // 
-            // label77
-            // 
-            this.label77.AutoSize = true;
-            this.label77.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.label77.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label77.Location = new System.Drawing.Point(438, 26);
-            this.label77.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label77.Name = "label77";
-            this.label77.Size = new System.Drawing.Size(103, 43);
-            this.label77.TabIndex = 496;
-            this.label77.Text = "模组2";
-            // 
-            // label_vol_balance59
-            // 
-            this.label_vol_balance59.AutoSize = true;
-            this.label_vol_balance59.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance59.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance59.Location = new System.Drawing.Point(1172, 737);
-            this.label_vol_balance59.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance59.Name = "label_vol_balance59";
-            this.label_vol_balance59.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance59.TabIndex = 495;
-            this.label_vol_balance59.Text = "◉";
-            // 
-            // label334
-            // 
-            this.label334.AutoSize = true;
-            this.label334.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label334.Location = new System.Drawing.Point(1102, 737);
-            this.label334.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label334.Name = "label334";
-            this.label334.Size = new System.Drawing.Size(49, 30);
-            this.label334.TabIndex = 494;
-            this.label334.Text = "mV";
-            // 
-            // label_vol_data59
-            // 
-            this.label_vol_data59.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data59.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data59.Location = new System.Drawing.Point(998, 737);
-            this.label_vol_data59.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data59.Name = "label_vol_data59";
-            this.label_vol_data59.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data59.TabIndex = 493;
-            this.label_vol_data59.Text = "--";
-            // 
-            // label336
-            // 
-            this.label336.AutoSize = true;
-            this.label336.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label336.ForeColor = System.Drawing.Color.White;
-            this.label336.Location = new System.Drawing.Point(822, 742);
-            this.label336.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label336.Name = "label336";
-            this.label336.Size = new System.Drawing.Size(127, 30);
-            this.label336.TabIndex = 492;
-            this.label336.Text = "单体电压59";
-            // 
-            // label_vol_balance58
-            // 
-            this.label_vol_balance58.AutoSize = true;
-            this.label_vol_balance58.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance58.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance58.Location = new System.Drawing.Point(1172, 703);
-            this.label_vol_balance58.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance58.Name = "label_vol_balance58";
-            this.label_vol_balance58.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance58.TabIndex = 491;
-            this.label_vol_balance58.Text = "◉";
-            // 
-            // label338
-            // 
-            this.label338.AutoSize = true;
-            this.label338.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label338.Location = new System.Drawing.Point(1102, 703);
-            this.label338.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label338.Name = "label338";
-            this.label338.Size = new System.Drawing.Size(49, 30);
-            this.label338.TabIndex = 490;
-            this.label338.Text = "mV";
-            // 
-            // label_vol_data58
-            // 
-            this.label_vol_data58.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data58.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data58.Location = new System.Drawing.Point(998, 703);
-            this.label_vol_data58.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data58.Name = "label_vol_data58";
-            this.label_vol_data58.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data58.TabIndex = 489;
-            this.label_vol_data58.Text = "--";
-            // 
-            // label340
-            // 
-            this.label340.AutoSize = true;
-            this.label340.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label340.ForeColor = System.Drawing.Color.White;
-            this.label340.Location = new System.Drawing.Point(822, 708);
-            this.label340.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label340.Name = "label340";
-            this.label340.Size = new System.Drawing.Size(127, 30);
-            this.label340.TabIndex = 488;
-            this.label340.Text = "单体电压58";
-            // 
-            // label_vol_balance57
-            // 
-            this.label_vol_balance57.AutoSize = true;
-            this.label_vol_balance57.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance57.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance57.Location = new System.Drawing.Point(1172, 669);
-            this.label_vol_balance57.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance57.Name = "label_vol_balance57";
-            this.label_vol_balance57.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance57.TabIndex = 487;
-            this.label_vol_balance57.Text = "◉";
-            // 
-            // label342
-            // 
-            this.label342.AutoSize = true;
-            this.label342.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label342.Location = new System.Drawing.Point(1102, 669);
-            this.label342.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label342.Name = "label342";
-            this.label342.Size = new System.Drawing.Size(49, 30);
-            this.label342.TabIndex = 486;
-            this.label342.Text = "mV";
-            // 
-            // label_vol_data57
-            // 
-            this.label_vol_data57.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data57.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data57.Location = new System.Drawing.Point(998, 669);
-            this.label_vol_data57.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data57.Name = "label_vol_data57";
-            this.label_vol_data57.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data57.TabIndex = 485;
-            this.label_vol_data57.Text = "--";
-            // 
-            // label344
-            // 
-            this.label344.AutoSize = true;
-            this.label344.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label344.ForeColor = System.Drawing.Color.White;
-            this.label344.Location = new System.Drawing.Point(822, 675);
-            this.label344.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label344.Name = "label344";
-            this.label344.Size = new System.Drawing.Size(127, 30);
-            this.label344.TabIndex = 484;
-            this.label344.Text = "单体电压57";
-            // 
-            // label_vol_balance56
-            // 
-            this.label_vol_balance56.AutoSize = true;
-            this.label_vol_balance56.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance56.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance56.Location = new System.Drawing.Point(1172, 634);
-            this.label_vol_balance56.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance56.Name = "label_vol_balance56";
-            this.label_vol_balance56.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance56.TabIndex = 483;
-            this.label_vol_balance56.Text = "◉";
-            // 
-            // label346
-            // 
-            this.label346.AutoSize = true;
-            this.label346.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label346.Location = new System.Drawing.Point(1102, 634);
-            this.label346.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label346.Name = "label346";
-            this.label346.Size = new System.Drawing.Size(49, 30);
-            this.label346.TabIndex = 482;
-            this.label346.Text = "mV";
-            // 
-            // label_vol_data56
-            // 
-            this.label_vol_data56.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data56.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data56.Location = new System.Drawing.Point(998, 634);
-            this.label_vol_data56.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data56.Name = "label_vol_data56";
-            this.label_vol_data56.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data56.TabIndex = 481;
-            this.label_vol_data56.Text = "--";
-            // 
-            // label348
-            // 
-            this.label348.AutoSize = true;
-            this.label348.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label348.ForeColor = System.Drawing.Color.White;
-            this.label348.Location = new System.Drawing.Point(822, 642);
-            this.label348.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label348.Name = "label348";
-            this.label348.Size = new System.Drawing.Size(127, 30);
-            this.label348.TabIndex = 480;
-            this.label348.Text = "单体电压56";
-            // 
-            // label_vol_balance55
-            // 
-            this.label_vol_balance55.AutoSize = true;
-            this.label_vol_balance55.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance55.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance55.Location = new System.Drawing.Point(1172, 600);
-            this.label_vol_balance55.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance55.Name = "label_vol_balance55";
-            this.label_vol_balance55.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance55.TabIndex = 479;
-            this.label_vol_balance55.Text = "◉";
-            // 
-            // label350
-            // 
-            this.label350.AutoSize = true;
-            this.label350.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label350.Location = new System.Drawing.Point(1102, 600);
-            this.label350.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label350.Name = "label350";
-            this.label350.Size = new System.Drawing.Size(49, 30);
-            this.label350.TabIndex = 478;
-            this.label350.Text = "mV";
-            // 
-            // label_vol_data55
-            // 
-            this.label_vol_data55.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data55.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data55.Location = new System.Drawing.Point(998, 600);
-            this.label_vol_data55.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data55.Name = "label_vol_data55";
-            this.label_vol_data55.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data55.TabIndex = 477;
-            this.label_vol_data55.Text = "--";
-            // 
-            // label352
-            // 
-            this.label352.AutoSize = true;
-            this.label352.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label352.ForeColor = System.Drawing.Color.White;
-            this.label352.Location = new System.Drawing.Point(822, 608);
-            this.label352.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label352.Name = "label352";
-            this.label352.Size = new System.Drawing.Size(127, 30);
-            this.label352.TabIndex = 476;
-            this.label352.Text = "单体电压55";
-            // 
-            // label_vol_balance54
-            // 
-            this.label_vol_balance54.AutoSize = true;
-            this.label_vol_balance54.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance54.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance54.Location = new System.Drawing.Point(1172, 566);
-            this.label_vol_balance54.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance54.Name = "label_vol_balance54";
-            this.label_vol_balance54.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance54.TabIndex = 475;
-            this.label_vol_balance54.Text = "◉";
-            // 
-            // label354
-            // 
-            this.label354.AutoSize = true;
-            this.label354.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label354.Location = new System.Drawing.Point(1102, 566);
-            this.label354.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label354.Name = "label354";
-            this.label354.Size = new System.Drawing.Size(49, 30);
-            this.label354.TabIndex = 474;
-            this.label354.Text = "mV";
-            // 
-            // label_vol_data54
-            // 
-            this.label_vol_data54.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data54.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data54.Location = new System.Drawing.Point(998, 566);
-            this.label_vol_data54.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data54.Name = "label_vol_data54";
-            this.label_vol_data54.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data54.TabIndex = 473;
-            this.label_vol_data54.Text = "--";
-            // 
-            // label356
-            // 
-            this.label356.AutoSize = true;
-            this.label356.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label356.ForeColor = System.Drawing.Color.White;
-            this.label356.Location = new System.Drawing.Point(822, 575);
-            this.label356.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label356.Name = "label356";
-            this.label356.Size = new System.Drawing.Size(127, 30);
-            this.label356.TabIndex = 472;
-            this.label356.Text = "单体电压54";
-            // 
-            // label_vol_balance53
-            // 
-            this.label_vol_balance53.AutoSize = true;
-            this.label_vol_balance53.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance53.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance53.Location = new System.Drawing.Point(1172, 532);
-            this.label_vol_balance53.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance53.Name = "label_vol_balance53";
-            this.label_vol_balance53.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance53.TabIndex = 471;
-            this.label_vol_balance53.Text = "◉";
-            // 
-            // label358
-            // 
-            this.label358.AutoSize = true;
-            this.label358.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label358.Location = new System.Drawing.Point(1102, 532);
-            this.label358.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label358.Name = "label358";
-            this.label358.Size = new System.Drawing.Size(49, 30);
-            this.label358.TabIndex = 470;
-            this.label358.Text = "mV";
-            // 
-            // label_vol_data53
-            // 
-            this.label_vol_data53.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data53.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data53.Location = new System.Drawing.Point(998, 532);
-            this.label_vol_data53.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data53.Name = "label_vol_data53";
-            this.label_vol_data53.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data53.TabIndex = 469;
-            this.label_vol_data53.Text = "--";
-            // 
-            // label360
-            // 
-            this.label360.AutoSize = true;
-            this.label360.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label360.ForeColor = System.Drawing.Color.White;
-            this.label360.Location = new System.Drawing.Point(822, 541);
-            this.label360.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label360.Name = "label360";
-            this.label360.Size = new System.Drawing.Size(127, 30);
-            this.label360.TabIndex = 468;
-            this.label360.Text = "单体电压53";
-            // 
-            // label_vol_balance52
-            // 
-            this.label_vol_balance52.AutoSize = true;
-            this.label_vol_balance52.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance52.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance52.Location = new System.Drawing.Point(1172, 497);
-            this.label_vol_balance52.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance52.Name = "label_vol_balance52";
-            this.label_vol_balance52.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance52.TabIndex = 467;
-            this.label_vol_balance52.Text = "◉";
-            // 
-            // label362
-            // 
-            this.label362.AutoSize = true;
-            this.label362.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label362.Location = new System.Drawing.Point(1102, 497);
-            this.label362.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label362.Name = "label362";
-            this.label362.Size = new System.Drawing.Size(49, 30);
-            this.label362.TabIndex = 466;
-            this.label362.Text = "mV";
-            // 
-            // label_vol_data52
-            // 
-            this.label_vol_data52.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data52.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data52.Location = new System.Drawing.Point(998, 497);
-            this.label_vol_data52.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data52.Name = "label_vol_data52";
-            this.label_vol_data52.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data52.TabIndex = 465;
-            this.label_vol_data52.Text = "--";
-            // 
-            // label364
-            // 
-            this.label364.AutoSize = true;
-            this.label364.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label364.ForeColor = System.Drawing.Color.White;
-            this.label364.Location = new System.Drawing.Point(822, 508);
-            this.label364.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label364.Name = "label364";
-            this.label364.Size = new System.Drawing.Size(127, 30);
-            this.label364.TabIndex = 464;
-            this.label364.Text = "单体电压52";
-            // 
-            // label_vol_balance51
-            // 
-            this.label_vol_balance51.AutoSize = true;
-            this.label_vol_balance51.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance51.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance51.Location = new System.Drawing.Point(1172, 463);
-            this.label_vol_balance51.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance51.Name = "label_vol_balance51";
-            this.label_vol_balance51.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance51.TabIndex = 463;
-            this.label_vol_balance51.Text = "◉";
-            // 
-            // label366
-            // 
-            this.label366.AutoSize = true;
-            this.label366.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label366.Location = new System.Drawing.Point(1102, 463);
-            this.label366.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label366.Name = "label366";
-            this.label366.Size = new System.Drawing.Size(49, 30);
-            this.label366.TabIndex = 462;
-            this.label366.Text = "mV";
-            // 
-            // label_vol_data51
-            // 
-            this.label_vol_data51.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data51.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data51.Location = new System.Drawing.Point(998, 463);
-            this.label_vol_data51.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data51.Name = "label_vol_data51";
-            this.label_vol_data51.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data51.TabIndex = 461;
-            this.label_vol_data51.Text = "--";
-            // 
-            // label368
-            // 
-            this.label368.AutoSize = true;
-            this.label368.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label368.ForeColor = System.Drawing.Color.White;
-            this.label368.Location = new System.Drawing.Point(822, 474);
-            this.label368.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label368.Name = "label368";
-            this.label368.Size = new System.Drawing.Size(127, 30);
-            this.label368.TabIndex = 460;
-            this.label368.Text = "单体电压51";
-            // 
-            // label_vol_balance50
-            // 
-            this.label_vol_balance50.AutoSize = true;
-            this.label_vol_balance50.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance50.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance50.Location = new System.Drawing.Point(1172, 429);
-            this.label_vol_balance50.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance50.Name = "label_vol_balance50";
-            this.label_vol_balance50.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance50.TabIndex = 459;
-            this.label_vol_balance50.Text = "◉";
-            // 
-            // label370
-            // 
-            this.label370.AutoSize = true;
-            this.label370.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label370.Location = new System.Drawing.Point(1102, 429);
-            this.label370.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label370.Name = "label370";
-            this.label370.Size = new System.Drawing.Size(49, 30);
-            this.label370.TabIndex = 458;
-            this.label370.Text = "mV";
-            // 
-            // label_vol_data50
-            // 
-            this.label_vol_data50.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data50.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data50.Location = new System.Drawing.Point(998, 429);
-            this.label_vol_data50.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data50.Name = "label_vol_data50";
-            this.label_vol_data50.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data50.TabIndex = 457;
-            this.label_vol_data50.Text = "--";
-            // 
-            // label372
-            // 
-            this.label372.AutoSize = true;
-            this.label372.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label372.ForeColor = System.Drawing.Color.White;
-            this.label372.Location = new System.Drawing.Point(822, 441);
-            this.label372.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label372.Name = "label372";
-            this.label372.Size = new System.Drawing.Size(127, 30);
-            this.label372.TabIndex = 456;
-            this.label372.Text = "单体电压50";
-            // 
-            // label_vol_balance49
-            // 
-            this.label_vol_balance49.AutoSize = true;
-            this.label_vol_balance49.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance49.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance49.Location = new System.Drawing.Point(1172, 394);
-            this.label_vol_balance49.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance49.Name = "label_vol_balance49";
-            this.label_vol_balance49.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance49.TabIndex = 455;
-            this.label_vol_balance49.Text = "◉";
-            // 
-            // label374
-            // 
-            this.label374.AutoSize = true;
-            this.label374.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label374.Location = new System.Drawing.Point(1102, 394);
-            this.label374.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label374.Name = "label374";
-            this.label374.Size = new System.Drawing.Size(49, 30);
-            this.label374.TabIndex = 454;
-            this.label374.Text = "mV";
-            // 
-            // label_vol_data49
-            // 
-            this.label_vol_data49.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data49.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data49.Location = new System.Drawing.Point(998, 394);
-            this.label_vol_data49.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data49.Name = "label_vol_data49";
-            this.label_vol_data49.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data49.TabIndex = 453;
-            this.label_vol_data49.Text = "--";
-            // 
-            // label376
-            // 
-            this.label376.AutoSize = true;
-            this.label376.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label376.ForeColor = System.Drawing.Color.DeepSkyBlue;
-            this.label376.Location = new System.Drawing.Point(822, 407);
-            this.label376.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label376.Name = "label376";
-            this.label376.Size = new System.Drawing.Size(127, 30);
-            this.label376.TabIndex = 452;
-            this.label376.Text = "单体电压49";
-            // 
-            // label_vol_balance48
-            // 
-            this.label_vol_balance48.AutoSize = true;
-            this.label_vol_balance48.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance48.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance48.Location = new System.Drawing.Point(1172, 360);
-            this.label_vol_balance48.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance48.Name = "label_vol_balance48";
-            this.label_vol_balance48.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance48.TabIndex = 451;
-            this.label_vol_balance48.Text = "◉";
-            // 
-            // label382
-            // 
-            this.label382.AutoSize = true;
-            this.label382.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label382.Location = new System.Drawing.Point(1102, 360);
-            this.label382.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label382.Name = "label382";
-            this.label382.Size = new System.Drawing.Size(49, 30);
-            this.label382.TabIndex = 450;
-            this.label382.Text = "mV";
-            // 
-            // label_vol_data48
-            // 
-            this.label_vol_data48.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data48.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data48.Location = new System.Drawing.Point(998, 360);
-            this.label_vol_data48.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data48.Name = "label_vol_data48";
-            this.label_vol_data48.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data48.TabIndex = 449;
-            this.label_vol_data48.Text = "--";
-            // 
-            // label384
-            // 
-            this.label384.AutoSize = true;
-            this.label384.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label384.ForeColor = System.Drawing.Color.White;
-            this.label384.Location = new System.Drawing.Point(822, 374);
-            this.label384.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label384.Name = "label384";
-            this.label384.Size = new System.Drawing.Size(127, 30);
-            this.label384.TabIndex = 448;
-            this.label384.Text = "单体电压48";
-            // 
-            // label_vol_balance47
-            // 
-            this.label_vol_balance47.AutoSize = true;
-            this.label_vol_balance47.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance47.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance47.Location = new System.Drawing.Point(1172, 326);
-            this.label_vol_balance47.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance47.Name = "label_vol_balance47";
-            this.label_vol_balance47.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance47.TabIndex = 447;
-            this.label_vol_balance47.Text = "◉";
-            // 
-            // label190
-            // 
-            this.label190.AutoSize = true;
-            this.label190.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label190.ForeColor = System.Drawing.Color.White;
-            this.label190.Location = new System.Drawing.Point(1102, 326);
-            this.label190.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label190.Name = "label190";
-            this.label190.Size = new System.Drawing.Size(49, 30);
-            this.label190.TabIndex = 446;
-            this.label190.Text = "mV";
-            // 
-            // label_vol_data47
-            // 
-            this.label_vol_data47.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data47.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data47.Location = new System.Drawing.Point(998, 326);
-            this.label_vol_data47.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data47.Name = "label_vol_data47";
-            this.label_vol_data47.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data47.TabIndex = 445;
-            this.label_vol_data47.Text = "--";
-            // 
-            // label192
-            // 
-            this.label192.AutoSize = true;
-            this.label192.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label192.ForeColor = System.Drawing.Color.White;
-            this.label192.Location = new System.Drawing.Point(821, 338);
-            this.label192.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label192.Name = "label192";
-            this.label192.Size = new System.Drawing.Size(127, 30);
-            this.label192.TabIndex = 444;
-            this.label192.Text = "单体电压47";
-            // 
-            // label_vol_balance46
-            // 
-            this.label_vol_balance46.AutoSize = true;
-            this.label_vol_balance46.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance46.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance46.Location = new System.Drawing.Point(1172, 291);
-            this.label_vol_balance46.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance46.Name = "label_vol_balance46";
-            this.label_vol_balance46.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance46.TabIndex = 443;
-            this.label_vol_balance46.Text = "◉";
-            // 
-            // label186
-            // 
-            this.label186.AutoSize = true;
-            this.label186.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label186.ForeColor = System.Drawing.Color.White;
-            this.label186.Location = new System.Drawing.Point(1102, 291);
-            this.label186.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label186.Name = "label186";
-            this.label186.Size = new System.Drawing.Size(49, 30);
-            this.label186.TabIndex = 442;
-            this.label186.Text = "mV";
-            // 
-            // label_vol_data46
-            // 
-            this.label_vol_data46.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data46.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data46.Location = new System.Drawing.Point(998, 291);
-            this.label_vol_data46.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data46.Name = "label_vol_data46";
-            this.label_vol_data46.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data46.TabIndex = 441;
-            this.label_vol_data46.Text = "--";
-            // 
-            // label188
-            // 
-            this.label188.AutoSize = true;
-            this.label188.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label188.ForeColor = System.Drawing.Color.White;
-            this.label188.Location = new System.Drawing.Point(821, 302);
-            this.label188.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label188.Name = "label188";
-            this.label188.Size = new System.Drawing.Size(127, 30);
-            this.label188.TabIndex = 440;
-            this.label188.Text = "单体电压46";
-            // 
-            // label_vol_balance45
-            // 
-            this.label_vol_balance45.AutoSize = true;
-            this.label_vol_balance45.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance45.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance45.Location = new System.Drawing.Point(1172, 257);
-            this.label_vol_balance45.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance45.Name = "label_vol_balance45";
-            this.label_vol_balance45.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance45.TabIndex = 439;
-            this.label_vol_balance45.Text = "◉";
-            // 
-            // label182
-            // 
-            this.label182.AutoSize = true;
-            this.label182.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label182.ForeColor = System.Drawing.Color.White;
-            this.label182.Location = new System.Drawing.Point(1102, 257);
-            this.label182.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label182.Name = "label182";
-            this.label182.Size = new System.Drawing.Size(49, 30);
-            this.label182.TabIndex = 438;
-            this.label182.Text = "mV";
-            // 
-            // label_vol_data45
-            // 
-            this.label_vol_data45.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data45.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data45.Location = new System.Drawing.Point(998, 257);
-            this.label_vol_data45.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data45.Name = "label_vol_data45";
-            this.label_vol_data45.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data45.TabIndex = 437;
-            this.label_vol_data45.Text = "--";
-            // 
-            // label184
-            // 
-            this.label184.AutoSize = true;
-            this.label184.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label184.ForeColor = System.Drawing.Color.White;
-            this.label184.Location = new System.Drawing.Point(821, 266);
-            this.label184.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label184.Name = "label184";
-            this.label184.Size = new System.Drawing.Size(127, 30);
-            this.label184.TabIndex = 436;
-            this.label184.Text = "单体电压45";
-            // 
-            // label_vol_balance44
-            // 
-            this.label_vol_balance44.AutoSize = true;
-            this.label_vol_balance44.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance44.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance44.Location = new System.Drawing.Point(1172, 223);
-            this.label_vol_balance44.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance44.Name = "label_vol_balance44";
-            this.label_vol_balance44.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance44.TabIndex = 435;
-            this.label_vol_balance44.Text = "◉";
-            // 
-            // label178
-            // 
-            this.label178.AutoSize = true;
-            this.label178.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label178.ForeColor = System.Drawing.Color.White;
-            this.label178.Location = new System.Drawing.Point(1102, 223);
-            this.label178.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label178.Name = "label178";
-            this.label178.Size = new System.Drawing.Size(49, 30);
-            this.label178.TabIndex = 434;
-            this.label178.Text = "mV";
-            // 
-            // label_vol_data44
-            // 
-            this.label_vol_data44.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data44.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data44.Location = new System.Drawing.Point(998, 223);
-            this.label_vol_data44.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data44.Name = "label_vol_data44";
-            this.label_vol_data44.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data44.TabIndex = 433;
-            this.label_vol_data44.Text = "--";
-            // 
-            // label180
-            // 
-            this.label180.AutoSize = true;
-            this.label180.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label180.ForeColor = System.Drawing.Color.White;
-            this.label180.Location = new System.Drawing.Point(821, 230);
-            this.label180.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label180.Name = "label180";
-            this.label180.Size = new System.Drawing.Size(127, 30);
-            this.label180.TabIndex = 432;
-            this.label180.Text = "单体电压44";
-            // 
-            // label_vol_balance43
-            // 
-            this.label_vol_balance43.AutoSize = true;
-            this.label_vol_balance43.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance43.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance43.Location = new System.Drawing.Point(1172, 188);
-            this.label_vol_balance43.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance43.Name = "label_vol_balance43";
-            this.label_vol_balance43.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance43.TabIndex = 431;
-            this.label_vol_balance43.Text = "◉";
-            // 
-            // label174
-            // 
-            this.label174.AutoSize = true;
-            this.label174.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label174.ForeColor = System.Drawing.Color.White;
-            this.label174.Location = new System.Drawing.Point(1102, 188);
-            this.label174.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label174.Name = "label174";
-            this.label174.Size = new System.Drawing.Size(49, 30);
-            this.label174.TabIndex = 430;
-            this.label174.Text = "mV";
-            // 
-            // label_vol_data43
-            // 
-            this.label_vol_data43.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data43.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data43.Location = new System.Drawing.Point(998, 188);
-            this.label_vol_data43.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data43.Name = "label_vol_data43";
-            this.label_vol_data43.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data43.TabIndex = 429;
-            this.label_vol_data43.Text = "--";
-            // 
-            // label176
-            // 
-            this.label176.AutoSize = true;
-            this.label176.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label176.ForeColor = System.Drawing.Color.White;
-            this.label176.Location = new System.Drawing.Point(821, 194);
-            this.label176.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label176.Name = "label176";
-            this.label176.Size = new System.Drawing.Size(127, 30);
-            this.label176.TabIndex = 428;
-            this.label176.Text = "单体电压43";
-            // 
-            // label_vol_balance42
-            // 
-            this.label_vol_balance42.AutoSize = true;
-            this.label_vol_balance42.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance42.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance42.Location = new System.Drawing.Point(1172, 154);
-            this.label_vol_balance42.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance42.Name = "label_vol_balance42";
-            this.label_vol_balance42.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance42.TabIndex = 427;
-            this.label_vol_balance42.Text = "◉";
-            // 
-            // label170
-            // 
-            this.label170.AutoSize = true;
-            this.label170.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label170.ForeColor = System.Drawing.Color.White;
-            this.label170.Location = new System.Drawing.Point(1102, 154);
-            this.label170.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label170.Name = "label170";
-            this.label170.Size = new System.Drawing.Size(49, 30);
-            this.label170.TabIndex = 426;
-            this.label170.Text = "mV";
-            // 
-            // label_vol_data42
-            // 
-            this.label_vol_data42.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data42.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data42.Location = new System.Drawing.Point(998, 154);
-            this.label_vol_data42.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data42.Name = "label_vol_data42";
-            this.label_vol_data42.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data42.TabIndex = 425;
-            this.label_vol_data42.Text = "--";
-            // 
-            // label172
-            // 
-            this.label172.AutoSize = true;
-            this.label172.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label172.ForeColor = System.Drawing.Color.White;
-            this.label172.Location = new System.Drawing.Point(821, 158);
-            this.label172.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label172.Name = "label172";
-            this.label172.Size = new System.Drawing.Size(127, 30);
-            this.label172.TabIndex = 424;
-            this.label172.Text = "单体电压42";
-            // 
-            // label_vol_balance41
-            // 
-            this.label_vol_balance41.AutoSize = true;
-            this.label_vol_balance41.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance41.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance41.Location = new System.Drawing.Point(1172, 120);
-            this.label_vol_balance41.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance41.Name = "label_vol_balance41";
-            this.label_vol_balance41.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance41.TabIndex = 423;
-            this.label_vol_balance41.Text = "◉";
-            // 
-            // label166
-            // 
-            this.label166.AutoSize = true;
-            this.label166.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label166.ForeColor = System.Drawing.Color.White;
-            this.label166.Location = new System.Drawing.Point(1102, 120);
-            this.label166.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label166.Name = "label166";
-            this.label166.Size = new System.Drawing.Size(49, 30);
-            this.label166.TabIndex = 422;
-            this.label166.Text = "mV";
-            // 
-            // label_vol_data41
-            // 
-            this.label_vol_data41.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data41.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data41.Location = new System.Drawing.Point(998, 120);
-            this.label_vol_data41.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data41.Name = "label_vol_data41";
-            this.label_vol_data41.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data41.TabIndex = 421;
-            this.label_vol_data41.Text = "--";
-            // 
-            // label168
-            // 
-            this.label168.AutoSize = true;
-            this.label168.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label168.ForeColor = System.Drawing.Color.White;
-            this.label168.Location = new System.Drawing.Point(821, 121);
-            this.label168.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label168.Name = "label168";
-            this.label168.Size = new System.Drawing.Size(127, 30);
-            this.label168.TabIndex = 420;
-            this.label168.Text = "单体电压41";
-            // 
-            // label_vol_balance40
-            // 
-            this.label_vol_balance40.AutoSize = true;
-            this.label_vol_balance40.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_balance40.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance40.Location = new System.Drawing.Point(1172, 85);
-            this.label_vol_balance40.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance40.Name = "label_vol_balance40";
-            this.label_vol_balance40.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance40.TabIndex = 419;
-            this.label_vol_balance40.Text = "◉";
-            // 
-            // label162
-            // 
-            this.label162.AutoSize = true;
-            this.label162.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label162.ForeColor = System.Drawing.Color.White;
-            this.label162.Location = new System.Drawing.Point(1102, 85);
-            this.label162.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label162.Name = "label162";
-            this.label162.Size = new System.Drawing.Size(49, 30);
-            this.label162.TabIndex = 418;
-            this.label162.Text = "mV";
-            // 
-            // label_vol_data40
-            // 
-            this.label_vol_data40.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data40.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data40.Location = new System.Drawing.Point(998, 85);
-            this.label_vol_data40.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data40.Name = "label_vol_data40";
-            this.label_vol_data40.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data40.TabIndex = 417;
-            this.label_vol_data40.Text = "--";
-            // 
-            // label164
-            // 
-            this.label164.AutoSize = true;
-            this.label164.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label164.ForeColor = System.Drawing.Color.White;
-            this.label164.Location = new System.Drawing.Point(821, 85);
-            this.label164.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label164.Name = "label164";
-            this.label164.Size = new System.Drawing.Size(127, 30);
-            this.label164.TabIndex = 416;
-            this.label164.Text = "单体电压40";
-            // 
-            // label_vol_balance23
-            // 
-            this.label_vol_balance23.AutoSize = true;
-            this.label_vol_balance23.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance23.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance23.Location = new System.Drawing.Point(785, 193);
-            this.label_vol_balance23.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance23.Name = "label_vol_balance23";
-            this.label_vol_balance23.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance23.TabIndex = 383;
-            this.label_vol_balance23.Text = "◉";
-            // 
-            // label98
-            // 
-            this.label98.AutoSize = true;
-            this.label98.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label98.ForeColor = System.Drawing.Color.White;
-            this.label98.Location = new System.Drawing.Point(713, 193);
-            this.label98.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label98.Name = "label98";
-            this.label98.Size = new System.Drawing.Size(49, 30);
-            this.label98.TabIndex = 382;
-            this.label98.Text = "mV";
-            // 
-            // label_vol_data23
-            // 
-            this.label_vol_data23.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data23.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data23.Location = new System.Drawing.Point(605, 193);
-            this.label_vol_data23.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data23.Name = "label_vol_data23";
-            this.label_vol_data23.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data23.TabIndex = 381;
-            this.label_vol_data23.Text = "--";
-            // 
-            // label100
-            // 
-            this.label100.AutoSize = true;
-            this.label100.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label100.ForeColor = System.Drawing.Color.White;
-            this.label100.Location = new System.Drawing.Point(433, 193);
-            this.label100.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label100.Name = "label100";
-            this.label100.Size = new System.Drawing.Size(127, 30);
-            this.label100.TabIndex = 380;
-            this.label100.Text = "单体电压23";
-            // 
-            // label_vol_balance22
-            // 
-            this.label_vol_balance22.AutoSize = true;
-            this.label_vol_balance22.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance22.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance22.Location = new System.Drawing.Point(785, 158);
-            this.label_vol_balance22.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance22.Name = "label_vol_balance22";
-            this.label_vol_balance22.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance22.TabIndex = 379;
-            this.label_vol_balance22.Text = "◉";
-            // 
-            // label94
-            // 
-            this.label94.AutoSize = true;
-            this.label94.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label94.ForeColor = System.Drawing.Color.White;
-            this.label94.Location = new System.Drawing.Point(713, 158);
-            this.label94.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label94.Name = "label94";
-            this.label94.Size = new System.Drawing.Size(49, 30);
-            this.label94.TabIndex = 378;
-            this.label94.Text = "mV";
-            // 
-            // label_vol_data22
-            // 
-            this.label_vol_data22.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data22.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data22.Location = new System.Drawing.Point(605, 158);
-            this.label_vol_data22.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data22.Name = "label_vol_data22";
-            this.label_vol_data22.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data22.TabIndex = 377;
-            this.label_vol_data22.Text = "--";
-            // 
-            // label96
-            // 
-            this.label96.AutoSize = true;
-            this.label96.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label96.ForeColor = System.Drawing.Color.White;
-            this.label96.Location = new System.Drawing.Point(433, 158);
-            this.label96.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label96.Name = "label96";
-            this.label96.Size = new System.Drawing.Size(127, 30);
-            this.label96.TabIndex = 376;
-            this.label96.Text = "单体电压22";
-            // 
-            // label_vol_balance21
-            // 
-            this.label_vol_balance21.AutoSize = true;
-            this.label_vol_balance21.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance21.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance21.Location = new System.Drawing.Point(785, 124);
-            this.label_vol_balance21.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance21.Name = "label_vol_balance21";
-            this.label_vol_balance21.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance21.TabIndex = 375;
-            this.label_vol_balance21.Text = "◉";
-            // 
-            // label90
-            // 
-            this.label90.AutoSize = true;
-            this.label90.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label90.ForeColor = System.Drawing.Color.White;
-            this.label90.Location = new System.Drawing.Point(713, 124);
-            this.label90.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label90.Name = "label90";
-            this.label90.Size = new System.Drawing.Size(49, 30);
-            this.label90.TabIndex = 374;
-            this.label90.Text = "mV";
-            // 
-            // label_vol_data21
-            // 
-            this.label_vol_data21.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data21.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data21.Location = new System.Drawing.Point(605, 124);
-            this.label_vol_data21.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data21.Name = "label_vol_data21";
-            this.label_vol_data21.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data21.TabIndex = 373;
-            this.label_vol_data21.Text = "--";
-            // 
-            // label92
-            // 
-            this.label92.AutoSize = true;
-            this.label92.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label92.ForeColor = System.Drawing.Color.White;
-            this.label92.Location = new System.Drawing.Point(433, 124);
-            this.label92.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label92.Name = "label92";
-            this.label92.Size = new System.Drawing.Size(127, 30);
-            this.label92.TabIndex = 372;
-            this.label92.Text = "单体电压21";
-            // 
-            // label_vol_balance20
-            // 
-            this.label_vol_balance20.AutoSize = true;
-            this.label_vol_balance20.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance20.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance20.Location = new System.Drawing.Point(785, 90);
-            this.label_vol_balance20.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance20.Name = "label_vol_balance20";
-            this.label_vol_balance20.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance20.TabIndex = 371;
-            this.label_vol_balance20.Text = "◉";
-            // 
-            // label86
-            // 
-            this.label86.AutoSize = true;
-            this.label86.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label86.ForeColor = System.Drawing.Color.White;
-            this.label86.Location = new System.Drawing.Point(713, 90);
-            this.label86.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label86.Name = "label86";
-            this.label86.Size = new System.Drawing.Size(49, 30);
-            this.label86.TabIndex = 370;
-            this.label86.Text = "mV";
-            // 
-            // label_vol_data20
-            // 
-            this.label_vol_data20.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data20.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data20.Location = new System.Drawing.Point(605, 90);
-            this.label_vol_data20.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data20.Name = "label_vol_data20";
-            this.label_vol_data20.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data20.TabIndex = 369;
-            this.label_vol_data20.Text = "--";
-            // 
-            // label88
-            // 
-            this.label88.AutoSize = true;
-            this.label88.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label88.ForeColor = System.Drawing.Color.White;
-            this.label88.Location = new System.Drawing.Point(433, 90);
-            this.label88.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label88.Name = "label88";
-            this.label88.Size = new System.Drawing.Size(127, 30);
-            this.label88.TabIndex = 368;
-            this.label88.Text = "单体电压20";
-            // 
-            // label_vol_balance39
-            // 
-            this.label_vol_balance39.AutoSize = true;
-            this.label_vol_balance39.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance39.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance39.Location = new System.Drawing.Point(785, 742);
-            this.label_vol_balance39.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance39.Name = "label_vol_balance39";
-            this.label_vol_balance39.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance39.TabIndex = 351;
-            this.label_vol_balance39.Text = "◉";
-            // 
-            // label158
-            // 
-            this.label158.AutoSize = true;
-            this.label158.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label158.Location = new System.Drawing.Point(713, 742);
-            this.label158.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label158.Name = "label158";
-            this.label158.Size = new System.Drawing.Size(49, 30);
-            this.label158.TabIndex = 350;
-            this.label158.Text = "mV";
-            // 
-            // label_vol_data39
-            // 
-            this.label_vol_data39.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data39.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data39.Location = new System.Drawing.Point(605, 742);
-            this.label_vol_data39.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data39.Name = "label_vol_data39";
-            this.label_vol_data39.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data39.TabIndex = 349;
-            this.label_vol_data39.Text = "--";
-            // 
-            // label160
-            // 
-            this.label160.AutoSize = true;
-            this.label160.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label160.ForeColor = System.Drawing.Color.White;
-            this.label160.Location = new System.Drawing.Point(433, 742);
-            this.label160.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label160.Name = "label160";
-            this.label160.Size = new System.Drawing.Size(127, 30);
-            this.label160.TabIndex = 348;
-            this.label160.Text = "单体电压39";
-            // 
-            // label_vol_balance38
-            // 
-            this.label_vol_balance38.AutoSize = true;
-            this.label_vol_balance38.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance38.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance38.Location = new System.Drawing.Point(785, 708);
-            this.label_vol_balance38.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance38.Name = "label_vol_balance38";
-            this.label_vol_balance38.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance38.TabIndex = 347;
-            this.label_vol_balance38.Text = "◉";
-            // 
-            // label154
-            // 
-            this.label154.AutoSize = true;
-            this.label154.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label154.Location = new System.Drawing.Point(713, 708);
-            this.label154.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label154.Name = "label154";
-            this.label154.Size = new System.Drawing.Size(49, 30);
-            this.label154.TabIndex = 346;
-            this.label154.Text = "mV";
-            // 
-            // label_vol_data38
-            // 
-            this.label_vol_data38.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data38.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data38.Location = new System.Drawing.Point(605, 708);
-            this.label_vol_data38.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data38.Name = "label_vol_data38";
-            this.label_vol_data38.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data38.TabIndex = 345;
-            this.label_vol_data38.Text = "--";
-            // 
-            // label156
-            // 
-            this.label156.AutoSize = true;
-            this.label156.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label156.Location = new System.Drawing.Point(433, 708);
-            this.label156.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label156.Name = "label156";
-            this.label156.Size = new System.Drawing.Size(127, 30);
-            this.label156.TabIndex = 344;
-            this.label156.Text = "单体电压38";
-            // 
-            // label_vol_balance37
-            // 
-            this.label_vol_balance37.AutoSize = true;
-            this.label_vol_balance37.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance37.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance37.Location = new System.Drawing.Point(785, 673);
-            this.label_vol_balance37.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance37.Name = "label_vol_balance37";
-            this.label_vol_balance37.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance37.TabIndex = 343;
-            this.label_vol_balance37.Text = "◉";
-            // 
-            // label150
-            // 
-            this.label150.AutoSize = true;
-            this.label150.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label150.Location = new System.Drawing.Point(713, 673);
-            this.label150.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label150.Name = "label150";
-            this.label150.Size = new System.Drawing.Size(49, 30);
-            this.label150.TabIndex = 342;
-            this.label150.Text = "mV";
-            // 
-            // label_vol_data37
-            // 
-            this.label_vol_data37.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data37.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data37.Location = new System.Drawing.Point(605, 673);
-            this.label_vol_data37.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data37.Name = "label_vol_data37";
-            this.label_vol_data37.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data37.TabIndex = 341;
-            this.label_vol_data37.Text = "--";
-            // 
-            // label152
-            // 
-            this.label152.AutoSize = true;
-            this.label152.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label152.Location = new System.Drawing.Point(433, 673);
-            this.label152.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label152.Name = "label152";
-            this.label152.Size = new System.Drawing.Size(127, 30);
-            this.label152.TabIndex = 340;
-            this.label152.Text = "单体电压37";
-            // 
-            // label_vol_balance36
-            // 
-            this.label_vol_balance36.AutoSize = true;
-            this.label_vol_balance36.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance36.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance36.Location = new System.Drawing.Point(785, 639);
-            this.label_vol_balance36.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance36.Name = "label_vol_balance36";
-            this.label_vol_balance36.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance36.TabIndex = 339;
-            this.label_vol_balance36.Text = "◉";
-            // 
-            // label146
-            // 
-            this.label146.AutoSize = true;
-            this.label146.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label146.Location = new System.Drawing.Point(713, 639);
-            this.label146.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label146.Name = "label146";
-            this.label146.Size = new System.Drawing.Size(49, 30);
-            this.label146.TabIndex = 338;
-            this.label146.Text = "mV";
-            // 
-            // label_vol_data36
-            // 
-            this.label_vol_data36.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data36.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data36.Location = new System.Drawing.Point(605, 639);
-            this.label_vol_data36.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data36.Name = "label_vol_data36";
-            this.label_vol_data36.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data36.TabIndex = 337;
-            this.label_vol_data36.Text = "--";
-            // 
-            // label148
-            // 
-            this.label148.AutoSize = true;
-            this.label148.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label148.Location = new System.Drawing.Point(433, 639);
-            this.label148.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label148.Name = "label148";
-            this.label148.Size = new System.Drawing.Size(127, 30);
-            this.label148.TabIndex = 336;
-            this.label148.Text = "单体电压36";
-            // 
-            // label_vol_balance35
-            // 
-            this.label_vol_balance35.AutoSize = true;
-            this.label_vol_balance35.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance35.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance35.Location = new System.Drawing.Point(785, 605);
-            this.label_vol_balance35.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance35.Name = "label_vol_balance35";
-            this.label_vol_balance35.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance35.TabIndex = 335;
-            this.label_vol_balance35.Text = "◉";
-            // 
-            // label142
-            // 
-            this.label142.AutoSize = true;
-            this.label142.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label142.Location = new System.Drawing.Point(713, 605);
-            this.label142.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label142.Name = "label142";
-            this.label142.Size = new System.Drawing.Size(49, 30);
-            this.label142.TabIndex = 334;
-            this.label142.Text = "mV";
-            // 
-            // label_vol_data35
-            // 
-            this.label_vol_data35.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data35.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data35.Location = new System.Drawing.Point(605, 605);
-            this.label_vol_data35.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data35.Name = "label_vol_data35";
-            this.label_vol_data35.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data35.TabIndex = 333;
-            this.label_vol_data35.Text = "--";
-            // 
-            // label144
-            // 
-            this.label144.AutoSize = true;
-            this.label144.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label144.ForeColor = System.Drawing.Color.White;
-            this.label144.Location = new System.Drawing.Point(433, 605);
-            this.label144.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label144.Name = "label144";
-            this.label144.Size = new System.Drawing.Size(127, 30);
-            this.label144.TabIndex = 332;
-            this.label144.Text = "单体电压35";
-            // 
-            // label_vol_balance34
-            // 
-            this.label_vol_balance34.AutoSize = true;
-            this.label_vol_balance34.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance34.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance34.Location = new System.Drawing.Point(785, 570);
-            this.label_vol_balance34.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance34.Name = "label_vol_balance34";
-            this.label_vol_balance34.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance34.TabIndex = 331;
-            this.label_vol_balance34.Text = "◉";
-            // 
-            // label138
-            // 
-            this.label138.AutoSize = true;
-            this.label138.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label138.Location = new System.Drawing.Point(713, 570);
-            this.label138.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label138.Name = "label138";
-            this.label138.Size = new System.Drawing.Size(49, 30);
-            this.label138.TabIndex = 330;
-            this.label138.Text = "mV";
-            // 
-            // label_vol_data34
-            // 
-            this.label_vol_data34.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data34.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data34.Location = new System.Drawing.Point(605, 570);
-            this.label_vol_data34.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data34.Name = "label_vol_data34";
-            this.label_vol_data34.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data34.TabIndex = 329;
-            this.label_vol_data34.Text = "--";
-            // 
-            // label140
-            // 
-            this.label140.AutoSize = true;
-            this.label140.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label140.Location = new System.Drawing.Point(433, 570);
-            this.label140.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label140.Name = "label140";
-            this.label140.Size = new System.Drawing.Size(127, 30);
-            this.label140.TabIndex = 328;
-            this.label140.Text = "单体电压34";
-            // 
-            // label_vol_balance33
-            // 
-            this.label_vol_balance33.AutoSize = true;
-            this.label_vol_balance33.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance33.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance33.Location = new System.Drawing.Point(785, 536);
-            this.label_vol_balance33.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance33.Name = "label_vol_balance33";
-            this.label_vol_balance33.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance33.TabIndex = 327;
-            this.label_vol_balance33.Text = "◉";
-            // 
-            // label134
-            // 
-            this.label134.AutoSize = true;
-            this.label134.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label134.Location = new System.Drawing.Point(713, 536);
-            this.label134.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label134.Name = "label134";
-            this.label134.Size = new System.Drawing.Size(49, 30);
-            this.label134.TabIndex = 326;
-            this.label134.Text = "mV";
-            // 
-            // label_vol_data33
-            // 
-            this.label_vol_data33.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data33.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data33.Location = new System.Drawing.Point(605, 536);
-            this.label_vol_data33.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data33.Name = "label_vol_data33";
-            this.label_vol_data33.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data33.TabIndex = 325;
-            this.label_vol_data33.Text = "--";
-            // 
-            // label136
-            // 
-            this.label136.AutoSize = true;
-            this.label136.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label136.Location = new System.Drawing.Point(433, 536);
-            this.label136.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label136.Name = "label136";
-            this.label136.Size = new System.Drawing.Size(127, 30);
-            this.label136.TabIndex = 324;
-            this.label136.Text = "单体电压33";
-            // 
-            // label_vol_balance32
-            // 
-            this.label_vol_balance32.AutoSize = true;
-            this.label_vol_balance32.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance32.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance32.Location = new System.Drawing.Point(785, 502);
-            this.label_vol_balance32.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance32.Name = "label_vol_balance32";
-            this.label_vol_balance32.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance32.TabIndex = 323;
-            this.label_vol_balance32.Text = "◉";
-            // 
-            // label130
-            // 
-            this.label130.AutoSize = true;
-            this.label130.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label130.Location = new System.Drawing.Point(713, 502);
-            this.label130.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label130.Name = "label130";
-            this.label130.Size = new System.Drawing.Size(49, 30);
-            this.label130.TabIndex = 322;
-            this.label130.Text = "mV";
-            // 
-            // label_vol_data32
-            // 
-            this.label_vol_data32.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data32.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data32.Location = new System.Drawing.Point(605, 502);
-            this.label_vol_data32.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data32.Name = "label_vol_data32";
-            this.label_vol_data32.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data32.TabIndex = 321;
-            this.label_vol_data32.Text = "--";
-            // 
-            // label132
-            // 
-            this.label132.AutoSize = true;
-            this.label132.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label132.Location = new System.Drawing.Point(433, 502);
-            this.label132.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label132.Name = "label132";
-            this.label132.Size = new System.Drawing.Size(127, 30);
-            this.label132.TabIndex = 320;
-            this.label132.Text = "单体电压32";
-            // 
-            // label_vol_balance31
-            // 
-            this.label_vol_balance31.AutoSize = true;
-            this.label_vol_balance31.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance31.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance31.Location = new System.Drawing.Point(785, 467);
-            this.label_vol_balance31.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance31.Name = "label_vol_balance31";
-            this.label_vol_balance31.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance31.TabIndex = 319;
-            this.label_vol_balance31.Text = "◉";
-            // 
-            // label126
-            // 
-            this.label126.AutoSize = true;
-            this.label126.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label126.Location = new System.Drawing.Point(713, 467);
-            this.label126.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label126.Name = "label126";
-            this.label126.Size = new System.Drawing.Size(49, 30);
-            this.label126.TabIndex = 318;
-            this.label126.Text = "mV";
-            // 
-            // label_vol_data31
-            // 
-            this.label_vol_data31.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data31.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data31.Location = new System.Drawing.Point(605, 467);
-            this.label_vol_data31.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data31.Name = "label_vol_data31";
-            this.label_vol_data31.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data31.TabIndex = 317;
-            this.label_vol_data31.Text = "--";
-            // 
-            // label128
-            // 
-            this.label128.AutoSize = true;
-            this.label128.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label128.Location = new System.Drawing.Point(433, 467);
-            this.label128.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label128.Name = "label128";
-            this.label128.Size = new System.Drawing.Size(127, 30);
-            this.label128.TabIndex = 316;
-            this.label128.Text = "单体电压31";
-            // 
-            // label_vol_balance30
-            // 
-            this.label_vol_balance30.AutoSize = true;
-            this.label_vol_balance30.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance30.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance30.Location = new System.Drawing.Point(785, 433);
-            this.label_vol_balance30.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance30.Name = "label_vol_balance30";
-            this.label_vol_balance30.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance30.TabIndex = 315;
-            this.label_vol_balance30.Text = "◉";
-            // 
-            // label122
-            // 
-            this.label122.AutoSize = true;
-            this.label122.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label122.Location = new System.Drawing.Point(713, 433);
-            this.label122.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label122.Name = "label122";
-            this.label122.Size = new System.Drawing.Size(49, 30);
-            this.label122.TabIndex = 314;
-            this.label122.Text = "mV";
-            // 
-            // label_vol_data30
-            // 
-            this.label_vol_data30.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data30.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data30.Location = new System.Drawing.Point(605, 433);
-            this.label_vol_data30.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data30.Name = "label_vol_data30";
-            this.label_vol_data30.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data30.TabIndex = 313;
-            this.label_vol_data30.Text = "--";
-            // 
-            // label124
-            // 
-            this.label124.AutoSize = true;
-            this.label124.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label124.Location = new System.Drawing.Point(433, 433);
-            this.label124.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label124.Name = "label124";
-            this.label124.Size = new System.Drawing.Size(127, 30);
-            this.label124.TabIndex = 312;
-            this.label124.Text = "单体电压30";
-            // 
-            // label_vol_balance29
-            // 
-            this.label_vol_balance29.AutoSize = true;
-            this.label_vol_balance29.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance29.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance29.Location = new System.Drawing.Point(785, 399);
-            this.label_vol_balance29.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance29.Name = "label_vol_balance29";
-            this.label_vol_balance29.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance29.TabIndex = 311;
-            this.label_vol_balance29.Text = "◉";
-            // 
-            // label118
-            // 
-            this.label118.AutoSize = true;
-            this.label118.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label118.Location = new System.Drawing.Point(713, 399);
-            this.label118.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label118.Name = "label118";
-            this.label118.Size = new System.Drawing.Size(49, 30);
-            this.label118.TabIndex = 310;
-            this.label118.Text = "mV";
-            // 
-            // label_vol_data29
-            // 
-            this.label_vol_data29.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data29.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data29.Location = new System.Drawing.Point(605, 399);
-            this.label_vol_data29.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data29.Name = "label_vol_data29";
-            this.label_vol_data29.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data29.TabIndex = 309;
-            this.label_vol_data29.Text = "--";
-            // 
-            // label120
-            // 
-            this.label120.AutoSize = true;
-            this.label120.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label120.ForeColor = System.Drawing.Color.DeepSkyBlue;
-            this.label120.Location = new System.Drawing.Point(433, 399);
-            this.label120.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label120.Name = "label120";
-            this.label120.Size = new System.Drawing.Size(127, 30);
-            this.label120.TabIndex = 308;
-            this.label120.Text = "单体电压29";
-            // 
-            // label_vol_balance28
-            // 
-            this.label_vol_balance28.AutoSize = true;
-            this.label_vol_balance28.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance28.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance28.Location = new System.Drawing.Point(785, 364);
-            this.label_vol_balance28.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance28.Name = "label_vol_balance28";
-            this.label_vol_balance28.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance28.TabIndex = 307;
-            this.label_vol_balance28.Text = "◉";
-            // 
-            // label114
-            // 
-            this.label114.AutoSize = true;
-            this.label114.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label114.Location = new System.Drawing.Point(713, 364);
-            this.label114.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label114.Name = "label114";
-            this.label114.Size = new System.Drawing.Size(49, 30);
-            this.label114.TabIndex = 306;
-            this.label114.Text = "mV";
-            // 
-            // label_vol_data28
-            // 
-            this.label_vol_data28.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data28.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data28.Location = new System.Drawing.Point(605, 364);
-            this.label_vol_data28.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data28.Name = "label_vol_data28";
-            this.label_vol_data28.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data28.TabIndex = 305;
-            this.label_vol_data28.Text = "--";
-            // 
-            // label116
-            // 
-            this.label116.AutoSize = true;
-            this.label116.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label116.Location = new System.Drawing.Point(433, 364);
-            this.label116.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label116.Name = "label116";
-            this.label116.Size = new System.Drawing.Size(127, 30);
-            this.label116.TabIndex = 304;
-            this.label116.Text = "单体电压28";
-            // 
-            // label_vol_balance27
-            // 
-            this.label_vol_balance27.AutoSize = true;
-            this.label_vol_balance27.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance27.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance27.Location = new System.Drawing.Point(785, 330);
-            this.label_vol_balance27.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance27.Name = "label_vol_balance27";
-            this.label_vol_balance27.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance27.TabIndex = 303;
-            this.label_vol_balance27.Text = "◉";
-            // 
-            // label110
-            // 
-            this.label110.AutoSize = true;
-            this.label110.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label110.Location = new System.Drawing.Point(713, 330);
-            this.label110.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label110.Name = "label110";
-            this.label110.Size = new System.Drawing.Size(49, 30);
-            this.label110.TabIndex = 302;
-            this.label110.Text = "mV";
-            // 
-            // label_vol_data27
-            // 
-            this.label_vol_data27.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data27.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data27.Location = new System.Drawing.Point(605, 330);
-            this.label_vol_data27.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data27.Name = "label_vol_data27";
-            this.label_vol_data27.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data27.TabIndex = 301;
-            this.label_vol_data27.Text = "--";
-            // 
-            // label112
-            // 
-            this.label112.AutoSize = true;
-            this.label112.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label112.Location = new System.Drawing.Point(433, 330);
-            this.label112.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label112.Name = "label112";
-            this.label112.Size = new System.Drawing.Size(127, 30);
-            this.label112.TabIndex = 300;
-            this.label112.Text = "单体电压27";
-            // 
-            // label_vol_balance26
-            // 
-            this.label_vol_balance26.AutoSize = true;
-            this.label_vol_balance26.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance26.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance26.Location = new System.Drawing.Point(785, 296);
-            this.label_vol_balance26.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance26.Name = "label_vol_balance26";
-            this.label_vol_balance26.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance26.TabIndex = 299;
-            this.label_vol_balance26.Text = "◉";
-            // 
-            // label106
-            // 
-            this.label106.AutoSize = true;
-            this.label106.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label106.Location = new System.Drawing.Point(713, 296);
-            this.label106.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label106.Name = "label106";
-            this.label106.Size = new System.Drawing.Size(49, 30);
-            this.label106.TabIndex = 298;
-            this.label106.Text = "mV";
-            // 
-            // label_vol_data26
-            // 
-            this.label_vol_data26.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data26.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data26.Location = new System.Drawing.Point(605, 296);
-            this.label_vol_data26.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data26.Name = "label_vol_data26";
-            this.label_vol_data26.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data26.TabIndex = 297;
-            this.label_vol_data26.Text = "--";
-            // 
-            // label108
-            // 
-            this.label108.AutoSize = true;
-            this.label108.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label108.Location = new System.Drawing.Point(433, 296);
-            this.label108.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label108.Name = "label108";
-            this.label108.Size = new System.Drawing.Size(127, 30);
-            this.label108.TabIndex = 296;
-            this.label108.Text = "单体电压26";
-            // 
-            // label_vol_balance25
-            // 
-            this.label_vol_balance25.AutoSize = true;
-            this.label_vol_balance25.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance25.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance25.Location = new System.Drawing.Point(785, 261);
-            this.label_vol_balance25.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance25.Name = "label_vol_balance25";
-            this.label_vol_balance25.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance25.TabIndex = 295;
-            this.label_vol_balance25.Text = "◉";
-            // 
-            // label102
-            // 
-            this.label102.AutoSize = true;
-            this.label102.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label102.Location = new System.Drawing.Point(713, 261);
-            this.label102.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label102.Name = "label102";
-            this.label102.Size = new System.Drawing.Size(49, 30);
-            this.label102.TabIndex = 294;
-            this.label102.Text = "mV";
-            // 
-            // label_vol_data25
-            // 
-            this.label_vol_data25.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data25.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data25.Location = new System.Drawing.Point(605, 261);
-            this.label_vol_data25.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data25.Name = "label_vol_data25";
-            this.label_vol_data25.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data25.TabIndex = 293;
-            this.label_vol_data25.Text = "--";
-            // 
-            // label104
-            // 
-            this.label104.AutoSize = true;
-            this.label104.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label104.Location = new System.Drawing.Point(433, 261);
-            this.label104.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label104.Name = "label104";
-            this.label104.Size = new System.Drawing.Size(127, 30);
-            this.label104.TabIndex = 292;
-            this.label104.Text = "单体电压25";
-            // 
-            // label_vol_balance19
-            // 
-            this.label_vol_balance19.AutoSize = true;
-            this.label_vol_balance19.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance19.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance19.Location = new System.Drawing.Point(381, 737);
-            this.label_vol_balance19.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance19.Name = "label_vol_balance19";
-            this.label_vol_balance19.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance19.TabIndex = 275;
-            this.label_vol_balance19.Text = "◉";
-            // 
-            // label82
-            // 
-            this.label82.AutoSize = true;
-            this.label82.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label82.Location = new System.Drawing.Point(309, 737);
-            this.label82.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label82.Name = "label82";
-            this.label82.Size = new System.Drawing.Size(49, 30);
-            this.label82.TabIndex = 274;
-            this.label82.Text = "mV";
-            // 
-            // label_vol_data19
-            // 
-            this.label_vol_data19.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data19.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data19.Location = new System.Drawing.Point(201, 737);
-            this.label_vol_data19.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data19.Name = "label_vol_data19";
-            this.label_vol_data19.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data19.TabIndex = 273;
-            this.label_vol_data19.Text = "--";
-            // 
-            // label84
-            // 
-            this.label84.AutoSize = true;
-            this.label84.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label84.ForeColor = System.Drawing.Color.White;
-            this.label84.Location = new System.Drawing.Point(29, 737);
-            this.label84.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label84.Name = "label84";
-            this.label84.Size = new System.Drawing.Size(127, 30);
-            this.label84.TabIndex = 272;
-            this.label84.Text = "单体电压19";
-            // 
-            // label_vol_balance18
-            // 
-            this.label_vol_balance18.AutoSize = true;
-            this.label_vol_balance18.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance18.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance18.Location = new System.Drawing.Point(381, 703);
-            this.label_vol_balance18.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance18.Name = "label_vol_balance18";
-            this.label_vol_balance18.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance18.TabIndex = 271;
-            this.label_vol_balance18.Text = "◉";
-            // 
-            // label78
-            // 
-            this.label78.AutoSize = true;
-            this.label78.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label78.Location = new System.Drawing.Point(309, 703);
-            this.label78.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label78.Name = "label78";
-            this.label78.Size = new System.Drawing.Size(49, 30);
-            this.label78.TabIndex = 270;
-            this.label78.Text = "mV";
-            // 
-            // label_vol_data18
-            // 
-            this.label_vol_data18.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data18.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data18.Location = new System.Drawing.Point(201, 703);
-            this.label_vol_data18.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data18.Name = "label_vol_data18";
-            this.label_vol_data18.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data18.TabIndex = 269;
-            this.label_vol_data18.Text = "--";
-            // 
-            // label80
-            // 
-            this.label80.AutoSize = true;
-            this.label80.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label80.Location = new System.Drawing.Point(29, 703);
-            this.label80.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label80.Name = "label80";
-            this.label80.Size = new System.Drawing.Size(127, 30);
-            this.label80.TabIndex = 268;
-            this.label80.Text = "单体电压18";
-            // 
-            // label_vol_balance17
-            // 
-            this.label_vol_balance17.AutoSize = true;
-            this.label_vol_balance17.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance17.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance17.Location = new System.Drawing.Point(381, 669);
-            this.label_vol_balance17.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance17.Name = "label_vol_balance17";
-            this.label_vol_balance17.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance17.TabIndex = 267;
-            this.label_vol_balance17.Text = "◉";
-            // 
-            // label74
-            // 
-            this.label74.AutoSize = true;
-            this.label74.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label74.Location = new System.Drawing.Point(309, 669);
-            this.label74.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label74.Name = "label74";
-            this.label74.Size = new System.Drawing.Size(49, 30);
-            this.label74.TabIndex = 266;
-            this.label74.Text = "mV";
-            // 
-            // label_vol_data17
-            // 
-            this.label_vol_data17.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data17.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data17.Location = new System.Drawing.Point(201, 669);
-            this.label_vol_data17.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data17.Name = "label_vol_data17";
-            this.label_vol_data17.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data17.TabIndex = 265;
-            this.label_vol_data17.Text = "--";
-            // 
-            // label76
-            // 
-            this.label76.AutoSize = true;
-            this.label76.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label76.ForeColor = System.Drawing.Color.White;
-            this.label76.Location = new System.Drawing.Point(29, 669);
-            this.label76.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label76.Name = "label76";
-            this.label76.Size = new System.Drawing.Size(127, 30);
-            this.label76.TabIndex = 264;
-            this.label76.Text = "单体电压17";
-            // 
-            // label_vol_balance16
-            // 
-            this.label_vol_balance16.AutoSize = true;
-            this.label_vol_balance16.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance16.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance16.Location = new System.Drawing.Point(381, 634);
-            this.label_vol_balance16.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance16.Name = "label_vol_balance16";
-            this.label_vol_balance16.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance16.TabIndex = 263;
-            this.label_vol_balance16.Text = "◉";
-            // 
-            // label70
-            // 
-            this.label70.AutoSize = true;
-            this.label70.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label70.Location = new System.Drawing.Point(309, 634);
-            this.label70.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label70.Name = "label70";
-            this.label70.Size = new System.Drawing.Size(49, 30);
-            this.label70.TabIndex = 262;
-            this.label70.Text = "mV";
-            // 
-            // label_vol_data16
-            // 
-            this.label_vol_data16.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data16.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data16.Location = new System.Drawing.Point(201, 634);
-            this.label_vol_data16.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data16.Name = "label_vol_data16";
-            this.label_vol_data16.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data16.TabIndex = 261;
-            this.label_vol_data16.Text = "--";
-            // 
-            // label72
-            // 
-            this.label72.AutoSize = true;
-            this.label72.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label72.Location = new System.Drawing.Point(29, 634);
-            this.label72.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label72.Name = "label72";
-            this.label72.Size = new System.Drawing.Size(127, 30);
-            this.label72.TabIndex = 260;
-            this.label72.Text = "单体电压16";
-            // 
-            // label_vol_balance15
-            // 
-            this.label_vol_balance15.AutoSize = true;
-            this.label_vol_balance15.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance15.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance15.Location = new System.Drawing.Point(381, 600);
-            this.label_vol_balance15.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance15.Name = "label_vol_balance15";
-            this.label_vol_balance15.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance15.TabIndex = 259;
-            this.label_vol_balance15.Text = "◉";
-            // 
-            // label66
-            // 
-            this.label66.AutoSize = true;
-            this.label66.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label66.Location = new System.Drawing.Point(309, 600);
-            this.label66.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label66.Name = "label66";
-            this.label66.Size = new System.Drawing.Size(49, 30);
-            this.label66.TabIndex = 258;
-            this.label66.Text = "mV";
-            // 
-            // label_vol_data15
-            // 
-            this.label_vol_data15.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data15.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data15.Location = new System.Drawing.Point(201, 600);
-            this.label_vol_data15.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data15.Name = "label_vol_data15";
-            this.label_vol_data15.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data15.TabIndex = 257;
-            this.label_vol_data15.Text = "--";
-            // 
-            // label68
-            // 
-            this.label68.AutoSize = true;
-            this.label68.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label68.Location = new System.Drawing.Point(29, 600);
-            this.label68.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label68.Name = "label68";
-            this.label68.Size = new System.Drawing.Size(127, 30);
-            this.label68.TabIndex = 256;
-            this.label68.Text = "单体电压15";
-            // 
-            // label_vol_balance14
-            // 
-            this.label_vol_balance14.AutoSize = true;
-            this.label_vol_balance14.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance14.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance14.Location = new System.Drawing.Point(381, 566);
-            this.label_vol_balance14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance14.Name = "label_vol_balance14";
-            this.label_vol_balance14.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance14.TabIndex = 255;
-            this.label_vol_balance14.Text = "◉";
-            // 
-            // label62
-            // 
-            this.label62.AutoSize = true;
-            this.label62.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label62.Location = new System.Drawing.Point(309, 566);
-            this.label62.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label62.Name = "label62";
-            this.label62.Size = new System.Drawing.Size(49, 30);
-            this.label62.TabIndex = 254;
-            this.label62.Text = "mV";
-            // 
-            // label_vol_data14
-            // 
-            this.label_vol_data14.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data14.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data14.Location = new System.Drawing.Point(201, 566);
-            this.label_vol_data14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data14.Name = "label_vol_data14";
-            this.label_vol_data14.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data14.TabIndex = 253;
-            this.label_vol_data14.Text = "--";
-            // 
-            // label64
-            // 
-            this.label64.AutoSize = true;
-            this.label64.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label64.Location = new System.Drawing.Point(29, 566);
-            this.label64.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label64.Name = "label64";
-            this.label64.Size = new System.Drawing.Size(127, 30);
-            this.label64.TabIndex = 252;
-            this.label64.Text = "单体电压14";
-            // 
-            // label_vol_balance13
-            // 
-            this.label_vol_balance13.AutoSize = true;
-            this.label_vol_balance13.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance13.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance13.Location = new System.Drawing.Point(381, 532);
-            this.label_vol_balance13.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance13.Name = "label_vol_balance13";
-            this.label_vol_balance13.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance13.TabIndex = 251;
-            this.label_vol_balance13.Text = "◉";
-            // 
-            // label58
-            // 
-            this.label58.AutoSize = true;
-            this.label58.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label58.Location = new System.Drawing.Point(309, 532);
-            this.label58.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label58.Name = "label58";
-            this.label58.Size = new System.Drawing.Size(49, 30);
-            this.label58.TabIndex = 250;
-            this.label58.Text = "mV";
-            // 
-            // label_vol_data13
-            // 
-            this.label_vol_data13.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data13.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data13.Location = new System.Drawing.Point(201, 532);
-            this.label_vol_data13.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data13.Name = "label_vol_data13";
-            this.label_vol_data13.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data13.TabIndex = 249;
-            this.label_vol_data13.Text = "--";
-            // 
-            // label60
-            // 
-            this.label60.AutoSize = true;
-            this.label60.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label60.Location = new System.Drawing.Point(29, 532);
-            this.label60.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label60.Name = "label60";
-            this.label60.Size = new System.Drawing.Size(127, 30);
-            this.label60.TabIndex = 248;
-            this.label60.Text = "单体电压13";
-            // 
-            // label_vol_balance12
-            // 
-            this.label_vol_balance12.AutoSize = true;
-            this.label_vol_balance12.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance12.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance12.Location = new System.Drawing.Point(381, 497);
-            this.label_vol_balance12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance12.Name = "label_vol_balance12";
-            this.label_vol_balance12.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance12.TabIndex = 247;
-            this.label_vol_balance12.Text = "◉";
-            // 
-            // label54
-            // 
-            this.label54.AutoSize = true;
-            this.label54.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label54.Location = new System.Drawing.Point(309, 497);
-            this.label54.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label54.Name = "label54";
-            this.label54.Size = new System.Drawing.Size(49, 30);
-            this.label54.TabIndex = 246;
-            this.label54.Text = "mV";
-            // 
-            // label_vol_data12
-            // 
-            this.label_vol_data12.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data12.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data12.Location = new System.Drawing.Point(201, 497);
-            this.label_vol_data12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data12.Name = "label_vol_data12";
-            this.label_vol_data12.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data12.TabIndex = 245;
-            this.label_vol_data12.Text = "--";
-            // 
-            // label56
-            // 
-            this.label56.AutoSize = true;
-            this.label56.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label56.Location = new System.Drawing.Point(29, 497);
-            this.label56.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label56.Name = "label56";
-            this.label56.Size = new System.Drawing.Size(127, 30);
-            this.label56.TabIndex = 244;
-            this.label56.Text = "单体电压12";
-            // 
-            // label_vol_balance11
-            // 
-            this.label_vol_balance11.AutoSize = true;
-            this.label_vol_balance11.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance11.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance11.Location = new System.Drawing.Point(381, 463);
-            this.label_vol_balance11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance11.Name = "label_vol_balance11";
-            this.label_vol_balance11.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance11.TabIndex = 243;
-            this.label_vol_balance11.Text = "◉";
-            // 
-            // label50
-            // 
-            this.label50.AutoSize = true;
-            this.label50.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label50.Location = new System.Drawing.Point(309, 463);
-            this.label50.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label50.Name = "label50";
-            this.label50.Size = new System.Drawing.Size(49, 30);
-            this.label50.TabIndex = 242;
-            this.label50.Text = "mV";
-            // 
-            // label_vol_data11
-            // 
-            this.label_vol_data11.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data11.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data11.Location = new System.Drawing.Point(201, 463);
-            this.label_vol_data11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data11.Name = "label_vol_data11";
-            this.label_vol_data11.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data11.TabIndex = 241;
-            this.label_vol_data11.Text = "--";
-            // 
-            // label52
-            // 
-            this.label52.AutoSize = true;
-            this.label52.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label52.Location = new System.Drawing.Point(29, 463);
-            this.label52.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label52.Name = "label52";
-            this.label52.Size = new System.Drawing.Size(127, 30);
-            this.label52.TabIndex = 240;
-            this.label52.Text = "单体电压11";
-            // 
-            // label_vol_balance10
-            // 
-            this.label_vol_balance10.AutoSize = true;
-            this.label_vol_balance10.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance10.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance10.Location = new System.Drawing.Point(381, 429);
-            this.label_vol_balance10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance10.Name = "label_vol_balance10";
-            this.label_vol_balance10.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance10.TabIndex = 239;
-            this.label_vol_balance10.Text = "◉";
-            // 
-            // label46
-            // 
-            this.label46.AutoSize = true;
-            this.label46.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label46.Location = new System.Drawing.Point(309, 429);
-            this.label46.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label46.Name = "label46";
-            this.label46.Size = new System.Drawing.Size(49, 30);
-            this.label46.TabIndex = 238;
-            this.label46.Text = "mV";
-            // 
-            // label_vol_data10
-            // 
-            this.label_vol_data10.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data10.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data10.Location = new System.Drawing.Point(201, 429);
-            this.label_vol_data10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data10.Name = "label_vol_data10";
-            this.label_vol_data10.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data10.TabIndex = 237;
-            this.label_vol_data10.Text = "--";
-            // 
-            // label48
-            // 
-            this.label48.AutoSize = true;
-            this.label48.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label48.Location = new System.Drawing.Point(29, 429);
-            this.label48.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label48.Name = "label48";
-            this.label48.Size = new System.Drawing.Size(127, 30);
-            this.label48.TabIndex = 236;
-            this.label48.Text = "单体电压10";
-            // 
-            // label_vol_balance9
-            // 
-            this.label_vol_balance9.AutoSize = true;
-            this.label_vol_balance9.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance9.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance9.Location = new System.Drawing.Point(381, 394);
-            this.label_vol_balance9.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance9.Name = "label_vol_balance9";
-            this.label_vol_balance9.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance9.TabIndex = 235;
-            this.label_vol_balance9.Text = "◉";
-            // 
-            // label42
-            // 
-            this.label42.AutoSize = true;
-            this.label42.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label42.Location = new System.Drawing.Point(309, 394);
-            this.label42.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label42.Name = "label42";
-            this.label42.Size = new System.Drawing.Size(49, 30);
-            this.label42.TabIndex = 234;
-            this.label42.Text = "mV";
-            // 
-            // label_vol_data9
-            // 
-            this.label_vol_data9.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data9.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data9.Location = new System.Drawing.Point(201, 394);
-            this.label_vol_data9.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data9.Name = "label_vol_data9";
-            this.label_vol_data9.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data9.TabIndex = 233;
-            this.label_vol_data9.Text = "--";
-            // 
-            // label44
-            // 
-            this.label44.AutoSize = true;
-            this.label44.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label44.ForeColor = System.Drawing.Color.DeepSkyBlue;
-            this.label44.Location = new System.Drawing.Point(29, 394);
-            this.label44.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label44.Name = "label44";
-            this.label44.Size = new System.Drawing.Size(114, 30);
-            this.label44.TabIndex = 232;
-            this.label44.Text = "单体电压9";
-            // 
-            // label_vol_balance8
-            // 
-            this.label_vol_balance8.AutoSize = true;
-            this.label_vol_balance8.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance8.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance8.Location = new System.Drawing.Point(381, 360);
-            this.label_vol_balance8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance8.Name = "label_vol_balance8";
-            this.label_vol_balance8.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance8.TabIndex = 231;
-            this.label_vol_balance8.Text = "◉";
-            // 
-            // label38
-            // 
-            this.label38.AutoSize = true;
-            this.label38.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label38.Location = new System.Drawing.Point(309, 360);
-            this.label38.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label38.Name = "label38";
-            this.label38.Size = new System.Drawing.Size(49, 30);
-            this.label38.TabIndex = 230;
-            this.label38.Text = "mV";
-            // 
-            // label_vol_data8
-            // 
-            this.label_vol_data8.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data8.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data8.Location = new System.Drawing.Point(201, 360);
-            this.label_vol_data8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data8.Name = "label_vol_data8";
-            this.label_vol_data8.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data8.TabIndex = 229;
-            this.label_vol_data8.Text = "--";
-            // 
-            // label40
-            // 
-            this.label40.AutoSize = true;
-            this.label40.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label40.Location = new System.Drawing.Point(29, 360);
-            this.label40.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label40.Name = "label40";
-            this.label40.Size = new System.Drawing.Size(114, 30);
-            this.label40.TabIndex = 228;
-            this.label40.Text = "单体电压8";
-            // 
-            // label_vol_balance7
-            // 
-            this.label_vol_balance7.AutoSize = true;
-            this.label_vol_balance7.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance7.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance7.Location = new System.Drawing.Point(381, 326);
-            this.label_vol_balance7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance7.Name = "label_vol_balance7";
-            this.label_vol_balance7.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance7.TabIndex = 227;
-            this.label_vol_balance7.Text = "◉";
-            // 
-            // label34
-            // 
-            this.label34.AutoSize = true;
-            this.label34.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label34.Location = new System.Drawing.Point(309, 326);
-            this.label34.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label34.Name = "label34";
-            this.label34.Size = new System.Drawing.Size(49, 30);
-            this.label34.TabIndex = 226;
-            this.label34.Text = "mV";
-            // 
-            // label_vol_data7
-            // 
-            this.label_vol_data7.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data7.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data7.Location = new System.Drawing.Point(201, 326);
-            this.label_vol_data7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data7.Name = "label_vol_data7";
-            this.label_vol_data7.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data7.TabIndex = 225;
-            this.label_vol_data7.Text = "--";
-            // 
-            // label36
-            // 
-            this.label36.AutoSize = true;
-            this.label36.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label36.Location = new System.Drawing.Point(29, 326);
-            this.label36.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label36.Name = "label36";
-            this.label36.Size = new System.Drawing.Size(114, 30);
-            this.label36.TabIndex = 224;
-            this.label36.Text = "单体电压7";
-            // 
-            // label_vol_balance6
-            // 
-            this.label_vol_balance6.AutoSize = true;
-            this.label_vol_balance6.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance6.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance6.Location = new System.Drawing.Point(381, 291);
-            this.label_vol_balance6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance6.Name = "label_vol_balance6";
-            this.label_vol_balance6.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance6.TabIndex = 223;
-            this.label_vol_balance6.Text = "◉";
-            // 
-            // label30
-            // 
-            this.label30.AutoSize = true;
-            this.label30.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label30.Location = new System.Drawing.Point(309, 291);
-            this.label30.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label30.Name = "label30";
-            this.label30.Size = new System.Drawing.Size(49, 30);
-            this.label30.TabIndex = 222;
-            this.label30.Text = "mV";
-            // 
-            // label_vol_data6
-            // 
-            this.label_vol_data6.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data6.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data6.Location = new System.Drawing.Point(201, 291);
-            this.label_vol_data6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data6.Name = "label_vol_data6";
-            this.label_vol_data6.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data6.TabIndex = 221;
-            this.label_vol_data6.Text = "--";
-            // 
-            // label32
-            // 
-            this.label32.AutoSize = true;
-            this.label32.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label32.Location = new System.Drawing.Point(29, 291);
-            this.label32.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label32.Name = "label32";
-            this.label32.Size = new System.Drawing.Size(114, 30);
-            this.label32.TabIndex = 220;
-            this.label32.Text = "单体电压6";
-            // 
-            // label_vol_balance5
-            // 
-            this.label_vol_balance5.AutoSize = true;
-            this.label_vol_balance5.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance5.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance5.Location = new System.Drawing.Point(381, 257);
-            this.label_vol_balance5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance5.Name = "label_vol_balance5";
-            this.label_vol_balance5.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance5.TabIndex = 219;
-            this.label_vol_balance5.Text = "◉";
-            // 
-            // label26
-            // 
-            this.label26.AutoSize = true;
-            this.label26.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label26.Location = new System.Drawing.Point(309, 257);
-            this.label26.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label26.Name = "label26";
-            this.label26.Size = new System.Drawing.Size(49, 30);
-            this.label26.TabIndex = 218;
-            this.label26.Text = "mV";
-            // 
-            // label_vol_data5
-            // 
-            this.label_vol_data5.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data5.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data5.Location = new System.Drawing.Point(201, 257);
-            this.label_vol_data5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data5.Name = "label_vol_data5";
-            this.label_vol_data5.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data5.TabIndex = 217;
-            this.label_vol_data5.Text = "--";
-            // 
-            // label28
-            // 
-            this.label28.AutoSize = true;
-            this.label28.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label28.Location = new System.Drawing.Point(29, 257);
-            this.label28.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label28.Name = "label28";
-            this.label28.Size = new System.Drawing.Size(114, 30);
-            this.label28.TabIndex = 216;
-            this.label28.Text = "单体电压5";
-            // 
-            // label_vol_balance4
-            // 
-            this.label_vol_balance4.AutoSize = true;
-            this.label_vol_balance4.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance4.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance4.Location = new System.Drawing.Point(381, 223);
-            this.label_vol_balance4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance4.Name = "label_vol_balance4";
-            this.label_vol_balance4.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance4.TabIndex = 215;
-            this.label_vol_balance4.Text = "◉";
-            // 
-            // label22
-            // 
-            this.label22.AutoSize = true;
-            this.label22.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label22.Location = new System.Drawing.Point(309, 223);
-            this.label22.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label22.Name = "label22";
-            this.label22.Size = new System.Drawing.Size(49, 30);
-            this.label22.TabIndex = 214;
-            this.label22.Text = "mV";
-            // 
-            // label_vol_data4
-            // 
-            this.label_vol_data4.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data4.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data4.Location = new System.Drawing.Point(201, 223);
-            this.label_vol_data4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data4.Name = "label_vol_data4";
-            this.label_vol_data4.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data4.TabIndex = 213;
-            this.label_vol_data4.Text = "--";
-            // 
-            // label24
-            // 
-            this.label24.AutoSize = true;
-            this.label24.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label24.Location = new System.Drawing.Point(29, 223);
-            this.label24.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label24.Name = "label24";
-            this.label24.Size = new System.Drawing.Size(114, 30);
-            this.label24.TabIndex = 212;
-            this.label24.Text = "单体电压4";
-            // 
-            // label_vol_balance3
-            // 
-            this.label_vol_balance3.AutoSize = true;
-            this.label_vol_balance3.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance3.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance3.Location = new System.Drawing.Point(381, 188);
-            this.label_vol_balance3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance3.Name = "label_vol_balance3";
-            this.label_vol_balance3.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance3.TabIndex = 211;
-            this.label_vol_balance3.Text = "◉";
-            // 
-            // label18
-            // 
-            this.label18.AutoSize = true;
-            this.label18.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label18.Location = new System.Drawing.Point(309, 188);
-            this.label18.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(49, 30);
-            this.label18.TabIndex = 210;
-            this.label18.Text = "mV";
-            // 
-            // label_vol_data3
-            // 
-            this.label_vol_data3.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data3.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data3.Location = new System.Drawing.Point(201, 188);
-            this.label_vol_data3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data3.Name = "label_vol_data3";
-            this.label_vol_data3.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data3.TabIndex = 209;
-            this.label_vol_data3.Text = "--";
-            // 
-            // label20
-            // 
-            this.label20.AutoSize = true;
-            this.label20.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label20.Location = new System.Drawing.Point(29, 188);
-            this.label20.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(114, 30);
-            this.label20.TabIndex = 208;
-            this.label20.Text = "单体电压3";
-            // 
-            // label_vol_balance2
-            // 
-            this.label_vol_balance2.AutoSize = true;
-            this.label_vol_balance2.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance2.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance2.Location = new System.Drawing.Point(381, 154);
-            this.label_vol_balance2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance2.Name = "label_vol_balance2";
-            this.label_vol_balance2.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance2.TabIndex = 207;
-            this.label_vol_balance2.Text = "◉";
-            // 
-            // label14
-            // 
-            this.label14.AutoSize = true;
-            this.label14.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.Location = new System.Drawing.Point(309, 154);
-            this.label14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(49, 30);
-            this.label14.TabIndex = 206;
-            this.label14.Text = "mV";
-            // 
-            // label_vol_data2
-            // 
-            this.label_vol_data2.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data2.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data2.Location = new System.Drawing.Point(201, 154);
-            this.label_vol_data2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data2.Name = "label_vol_data2";
-            this.label_vol_data2.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data2.TabIndex = 205;
-            this.label_vol_data2.Text = "--";
-            // 
-            // label16
-            // 
-            this.label16.AutoSize = true;
-            this.label16.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label16.Location = new System.Drawing.Point(29, 154);
-            this.label16.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(114, 30);
-            this.label16.TabIndex = 204;
-            this.label16.Text = "单体电压2";
-            // 
-            // label_vol_balance1
-            // 
-            this.label_vol_balance1.AutoSize = true;
-            this.label_vol_balance1.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance1.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance1.Location = new System.Drawing.Point(381, 120);
-            this.label_vol_balance1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance1.Name = "label_vol_balance1";
-            this.label_vol_balance1.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance1.TabIndex = 203;
-            this.label_vol_balance1.Text = "◉";
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(309, 120);
-            this.label10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(49, 30);
-            this.label10.TabIndex = 202;
-            this.label10.Text = "mV";
-            // 
-            // label_vol_data1
-            // 
-            this.label_vol_data1.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data1.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data1.Location = new System.Drawing.Point(201, 120);
-            this.label_vol_data1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data1.Name = "label_vol_data1";
-            this.label_vol_data1.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data1.TabIndex = 201;
-            this.label_vol_data1.Text = "--";
-            // 
-            // label12
-            // 
-            this.label12.AutoSize = true;
-            this.label12.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.Location = new System.Drawing.Point(29, 120);
-            this.label12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(114, 30);
-            this.label12.TabIndex = 200;
-            this.label12.Text = "单体电压1";
-            // 
-            // label_vol_balance24
-            // 
-            this.label_vol_balance24.AutoSize = true;
-            this.label_vol_balance24.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance24.Location = new System.Drawing.Point(785, 227);
-            this.label_vol_balance24.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance24.Name = "label_vol_balance24";
-            this.label_vol_balance24.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance24.TabIndex = 199;
-            this.label_vol_balance24.Text = "◉";
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(713, 227);
-            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(49, 30);
-            this.label7.TabIndex = 198;
-            this.label7.Text = "mV";
-            // 
-            // label_vol_data24
-            // 
-            this.label_vol_data24.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data24.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data24.Location = new System.Drawing.Point(605, 227);
-            this.label_vol_data24.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data24.Name = "label_vol_data24";
-            this.label_vol_data24.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data24.TabIndex = 197;
-            this.label_vol_data24.Text = "--";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.White;
-            this.label5.Location = new System.Drawing.Point(433, 227);
-            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(127, 30);
-            this.label5.TabIndex = 196;
-            this.label5.Text = "单体电压24";
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(29, 85);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(114, 30);
+            this.label1.TabIndex = 192;
+            this.label1.Text = "单体电压0";
+            // 
+            // label_vol_data0
+            // 
+            this.label_vol_data0.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data0.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data0.Location = new System.Drawing.Point(201, 85);
+            this.label_vol_data0.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data0.Name = "label_vol_data0";
+            this.label_vol_data0.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data0.TabIndex = 193;
+            this.label_vol_data0.Text = "--";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(309, 85);
+            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(49, 30);
+            this.label3.TabIndex = 194;
+            this.label3.Text = "mV";
             // 
             // label_vol_balance0
             // 
@@ -6554,1297 +5099,2752 @@ namespace BMS_E_UpperComputer
             this.label_vol_balance0.TabIndex = 195;
             this.label_vol_balance0.Text = "◉";
             // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(309, 85);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(49, 30);
-            this.label3.TabIndex = 194;
-            this.label3.Text = "mV";
-            // 
-            // label_vol_data0
-            // 
-            this.label_vol_data0.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label_vol_data0.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data0.Location = new System.Drawing.Point(201, 85);
-            this.label_vol_data0.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data0.Name = "label_vol_data0";
-            this.label_vol_data0.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data0.TabIndex = 193;
-            this.label_vol_data0.Text = "--";
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(29, 85);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(114, 30);
-            this.label1.TabIndex = 192;
-            this.label1.Text = "单体电压0";
-            // 
-            // cell_vol96_143
-            // 
-            this.cell_vol96_143.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
-            this.cell_vol96_143.Controls.Add(this.label21);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance139);
-            this.cell_vol96_143.Controls.Add(this.label35);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data139);
-            this.cell_vol96_143.Controls.Add(this.label39);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance138);
-            this.cell_vol96_143.Controls.Add(this.label43);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data138);
-            this.cell_vol96_143.Controls.Add(this.label47);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance137);
-            this.cell_vol96_143.Controls.Add(this.label51);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data137);
-            this.cell_vol96_143.Controls.Add(this.label55);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance136);
-            this.cell_vol96_143.Controls.Add(this.label59);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data136);
-            this.cell_vol96_143.Controls.Add(this.label63);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance135);
-            this.cell_vol96_143.Controls.Add(this.label67);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data135);
-            this.cell_vol96_143.Controls.Add(this.label71);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance134);
-            this.cell_vol96_143.Controls.Add(this.label75);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data134);
-            this.cell_vol96_143.Controls.Add(this.label79);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance133);
-            this.cell_vol96_143.Controls.Add(this.label83);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data133);
-            this.cell_vol96_143.Controls.Add(this.label87);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance132);
-            this.cell_vol96_143.Controls.Add(this.label91);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data132);
-            this.cell_vol96_143.Controls.Add(this.label95);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance131);
-            this.cell_vol96_143.Controls.Add(this.label99);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data131);
-            this.cell_vol96_143.Controls.Add(this.label103);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance130);
-            this.cell_vol96_143.Controls.Add(this.label107);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data130);
-            this.cell_vol96_143.Controls.Add(this.label111);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance129);
-            this.cell_vol96_143.Controls.Add(this.label115);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data129);
-            this.cell_vol96_143.Controls.Add(this.label119);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance128);
-            this.cell_vol96_143.Controls.Add(this.label123);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data128);
-            this.cell_vol96_143.Controls.Add(this.label127);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance127);
-            this.cell_vol96_143.Controls.Add(this.label131);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data127);
-            this.cell_vol96_143.Controls.Add(this.label135);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance126);
-            this.cell_vol96_143.Controls.Add(this.label139);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data126);
-            this.cell_vol96_143.Controls.Add(this.label143);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance125);
-            this.cell_vol96_143.Controls.Add(this.label147);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data125);
-            this.cell_vol96_143.Controls.Add(this.label151);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance124);
-            this.cell_vol96_143.Controls.Add(this.label155);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data124);
-            this.cell_vol96_143.Controls.Add(this.label159);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance123);
-            this.cell_vol96_143.Controls.Add(this.label163);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data123);
-            this.cell_vol96_143.Controls.Add(this.label167);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance122);
-            this.cell_vol96_143.Controls.Add(this.label171);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data122);
-            this.cell_vol96_143.Controls.Add(this.label175);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance121);
-            this.cell_vol96_143.Controls.Add(this.label179);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data121);
-            this.cell_vol96_143.Controls.Add(this.label183);
-            this.cell_vol96_143.Controls.Add(this.label_vol_balance120);
-            this.cell_vol96_143.Controls.Add(this.label371);
-            this.cell_vol96_143.Controls.Add(this.label_vol_data120);
-            this.cell_vol96_143.Controls.Add(this.label375);
-            this.cell_vol96_143.Location = new System.Drawing.Point(4, 44);
-            this.cell_vol96_143.Margin = new System.Windows.Forms.Padding(4);
-            this.cell_vol96_143.Name = "cell_vol96_143";
-            this.cell_vol96_143.Size = new System.Drawing.Size(1213, 789);
-            this.cell_vol96_143.TabIndex = 3;
-            this.cell_vol96_143.Text = "cell_vol120~139";
-            // 
-            // label21
-            // 
-            this.label21.AutoSize = true;
-            this.label21.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.label21.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label21.ForeColor = System.Drawing.Color.White;
-            this.label21.Location = new System.Drawing.Point(34, 26);
-            this.label21.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label21.Name = "label21";
-            this.label21.Size = new System.Drawing.Size(103, 43);
-            this.label21.TabIndex = 565;
-            this.label21.Text = "模组7";
-            // 
-            // label_vol_balance139
-            // 
-            this.label_vol_balance139.AutoSize = true;
-            this.label_vol_balance139.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance139.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance139.Location = new System.Drawing.Point(390, 723);
-            this.label_vol_balance139.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance139.Name = "label_vol_balance139";
-            this.label_vol_balance139.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance139.TabIndex = 559;
-            this.label_vol_balance139.Text = "◉";
-            // 
-            // label35
-            // 
-            this.label35.AutoSize = true;
-            this.label35.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label35.ForeColor = System.Drawing.Color.White;
-            this.label35.Location = new System.Drawing.Point(316, 722);
-            this.label35.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label35.Name = "label35";
-            this.label35.Size = new System.Drawing.Size(49, 30);
-            this.label35.TabIndex = 558;
-            this.label35.Text = "mV";
-            // 
-            // label_vol_data139
-            // 
-            this.label_vol_data139.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data139.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data139.Location = new System.Drawing.Point(216, 722);
-            this.label_vol_data139.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data139.Name = "label_vol_data139";
-            this.label_vol_data139.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data139.TabIndex = 557;
-            this.label_vol_data139.Text = "--";
-            // 
-            // label39
-            // 
-            this.label39.AutoSize = true;
-            this.label39.Font = new System.Drawing.Font("微软雅黑", 11.14286F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label39.ForeColor = System.Drawing.Color.White;
-            this.label39.Location = new System.Drawing.Point(36, 722);
-            this.label39.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label39.Name = "label39";
-            this.label39.Size = new System.Drawing.Size(144, 30);
-            this.label39.TabIndex = 556;
-            this.label39.Text = "单体电压139";
-            // 
-            // label_vol_balance138
-            // 
-            this.label_vol_balance138.AutoSize = true;
-            this.label_vol_balance138.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance138.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance138.Location = new System.Drawing.Point(390, 690);
-            this.label_vol_balance138.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance138.Name = "label_vol_balance138";
-            this.label_vol_balance138.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance138.TabIndex = 555;
-            this.label_vol_balance138.Text = "◉";
-            // 
-            // label43
-            // 
-            this.label43.AutoSize = true;
-            this.label43.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label43.ForeColor = System.Drawing.Color.White;
-            this.label43.Location = new System.Drawing.Point(316, 688);
-            this.label43.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label43.Name = "label43";
-            this.label43.Size = new System.Drawing.Size(49, 30);
-            this.label43.TabIndex = 554;
-            this.label43.Text = "mV";
-            // 
-            // label_vol_data138
-            // 
-            this.label_vol_data138.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data138.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data138.Location = new System.Drawing.Point(216, 688);
-            this.label_vol_data138.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data138.Name = "label_vol_data138";
-            this.label_vol_data138.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data138.TabIndex = 553;
-            this.label_vol_data138.Text = "--";
-            // 
-            // label47
-            // 
-            this.label47.AutoSize = true;
-            this.label47.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label47.ForeColor = System.Drawing.Color.White;
-            this.label47.Location = new System.Drawing.Point(38, 688);
-            this.label47.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label47.Name = "label47";
-            this.label47.Size = new System.Drawing.Size(140, 30);
-            this.label47.TabIndex = 552;
-            this.label47.Text = "单体电压138";
-            // 
-            // label_vol_balance137
-            // 
-            this.label_vol_balance137.AutoSize = true;
-            this.label_vol_balance137.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance137.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance137.Location = new System.Drawing.Point(390, 656);
-            this.label_vol_balance137.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance137.Name = "label_vol_balance137";
-            this.label_vol_balance137.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance137.TabIndex = 551;
-            this.label_vol_balance137.Text = "◉";
-            // 
-            // label51
-            // 
-            this.label51.AutoSize = true;
-            this.label51.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label51.ForeColor = System.Drawing.Color.White;
-            this.label51.Location = new System.Drawing.Point(316, 655);
-            this.label51.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label51.Name = "label51";
-            this.label51.Size = new System.Drawing.Size(49, 30);
-            this.label51.TabIndex = 550;
-            this.label51.Text = "mV";
-            // 
-            // label_vol_data137
-            // 
-            this.label_vol_data137.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data137.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data137.Location = new System.Drawing.Point(216, 655);
-            this.label_vol_data137.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data137.Name = "label_vol_data137";
-            this.label_vol_data137.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data137.TabIndex = 549;
-            this.label_vol_data137.Text = "--";
-            // 
-            // label55
-            // 
-            this.label55.AutoSize = true;
-            this.label55.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label55.ForeColor = System.Drawing.Color.White;
-            this.label55.Location = new System.Drawing.Point(38, 655);
-            this.label55.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label55.Name = "label55";
-            this.label55.Size = new System.Drawing.Size(140, 30);
-            this.label55.TabIndex = 548;
-            this.label55.Text = "单体电压137";
-            // 
-            // label_vol_balance136
-            // 
-            this.label_vol_balance136.AutoSize = true;
-            this.label_vol_balance136.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance136.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance136.Location = new System.Drawing.Point(390, 623);
-            this.label_vol_balance136.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance136.Name = "label_vol_balance136";
-            this.label_vol_balance136.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance136.TabIndex = 547;
-            this.label_vol_balance136.Text = "◉";
-            // 
-            // label59
-            // 
-            this.label59.AutoSize = true;
-            this.label59.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label59.ForeColor = System.Drawing.Color.White;
-            this.label59.Location = new System.Drawing.Point(316, 621);
-            this.label59.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label59.Name = "label59";
-            this.label59.Size = new System.Drawing.Size(49, 30);
-            this.label59.TabIndex = 546;
-            this.label59.Text = "mV";
-            // 
-            // label_vol_data136
-            // 
-            this.label_vol_data136.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data136.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data136.Location = new System.Drawing.Point(216, 621);
-            this.label_vol_data136.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data136.Name = "label_vol_data136";
-            this.label_vol_data136.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data136.TabIndex = 545;
-            this.label_vol_data136.Text = "--";
-            // 
-            // label63
-            // 
-            this.label63.AutoSize = true;
-            this.label63.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label63.ForeColor = System.Drawing.Color.White;
-            this.label63.Location = new System.Drawing.Point(38, 621);
-            this.label63.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label63.Name = "label63";
-            this.label63.Size = new System.Drawing.Size(140, 30);
-            this.label63.TabIndex = 544;
-            this.label63.Text = "单体电压136";
-            // 
-            // label_vol_balance135
-            // 
-            this.label_vol_balance135.AutoSize = true;
-            this.label_vol_balance135.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance135.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance135.Location = new System.Drawing.Point(390, 590);
-            this.label_vol_balance135.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance135.Name = "label_vol_balance135";
-            this.label_vol_balance135.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance135.TabIndex = 543;
-            this.label_vol_balance135.Text = "◉";
-            // 
-            // label67
-            // 
-            this.label67.AutoSize = true;
-            this.label67.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label67.ForeColor = System.Drawing.Color.White;
-            this.label67.Location = new System.Drawing.Point(316, 588);
-            this.label67.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label67.Name = "label67";
-            this.label67.Size = new System.Drawing.Size(49, 30);
-            this.label67.TabIndex = 542;
-            this.label67.Text = "mV";
-            // 
-            // label_vol_data135
-            // 
-            this.label_vol_data135.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data135.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data135.Location = new System.Drawing.Point(216, 588);
-            this.label_vol_data135.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data135.Name = "label_vol_data135";
-            this.label_vol_data135.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data135.TabIndex = 541;
-            this.label_vol_data135.Text = "--";
-            // 
-            // label71
-            // 
-            this.label71.AutoSize = true;
-            this.label71.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label71.ForeColor = System.Drawing.Color.White;
-            this.label71.Location = new System.Drawing.Point(38, 588);
-            this.label71.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label71.Name = "label71";
-            this.label71.Size = new System.Drawing.Size(140, 30);
-            this.label71.TabIndex = 540;
-            this.label71.Text = "单体电压135";
-            // 
-            // label_vol_balance134
-            // 
-            this.label_vol_balance134.AutoSize = true;
-            this.label_vol_balance134.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance134.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance134.Location = new System.Drawing.Point(390, 556);
-            this.label_vol_balance134.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance134.Name = "label_vol_balance134";
-            this.label_vol_balance134.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance134.TabIndex = 539;
-            this.label_vol_balance134.Text = "◉";
-            // 
-            // label75
-            // 
-            this.label75.AutoSize = true;
-            this.label75.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label75.ForeColor = System.Drawing.Color.White;
-            this.label75.Location = new System.Drawing.Point(316, 554);
-            this.label75.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label75.Name = "label75";
-            this.label75.Size = new System.Drawing.Size(49, 30);
-            this.label75.TabIndex = 538;
-            this.label75.Text = "mV";
-            // 
-            // label_vol_data134
-            // 
-            this.label_vol_data134.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data134.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data134.Location = new System.Drawing.Point(216, 554);
-            this.label_vol_data134.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data134.Name = "label_vol_data134";
-            this.label_vol_data134.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data134.TabIndex = 537;
-            this.label_vol_data134.Text = "--";
-            // 
-            // label79
-            // 
-            this.label79.AutoSize = true;
-            this.label79.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label79.ForeColor = System.Drawing.Color.White;
-            this.label79.Location = new System.Drawing.Point(38, 554);
-            this.label79.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label79.Name = "label79";
-            this.label79.Size = new System.Drawing.Size(140, 30);
-            this.label79.TabIndex = 536;
-            this.label79.Text = "单体电压134";
-            // 
-            // label_vol_balance133
-            // 
-            this.label_vol_balance133.AutoSize = true;
-            this.label_vol_balance133.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance133.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance133.Location = new System.Drawing.Point(390, 523);
-            this.label_vol_balance133.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance133.Name = "label_vol_balance133";
-            this.label_vol_balance133.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance133.TabIndex = 535;
-            this.label_vol_balance133.Text = "◉";
-            // 
-            // label83
-            // 
-            this.label83.AutoSize = true;
-            this.label83.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label83.ForeColor = System.Drawing.Color.White;
-            this.label83.Location = new System.Drawing.Point(316, 521);
-            this.label83.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label83.Name = "label83";
-            this.label83.Size = new System.Drawing.Size(49, 30);
-            this.label83.TabIndex = 534;
-            this.label83.Text = "mV";
-            // 
-            // label_vol_data133
-            // 
-            this.label_vol_data133.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data133.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data133.Location = new System.Drawing.Point(216, 521);
-            this.label_vol_data133.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data133.Name = "label_vol_data133";
-            this.label_vol_data133.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data133.TabIndex = 533;
-            this.label_vol_data133.Text = "--";
-            // 
-            // label87
-            // 
-            this.label87.AutoSize = true;
-            this.label87.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label87.ForeColor = System.Drawing.Color.White;
-            this.label87.Location = new System.Drawing.Point(38, 521);
-            this.label87.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label87.Name = "label87";
-            this.label87.Size = new System.Drawing.Size(140, 30);
-            this.label87.TabIndex = 532;
-            this.label87.Text = "单体电压133";
-            // 
-            // label_vol_balance132
-            // 
-            this.label_vol_balance132.AutoSize = true;
-            this.label_vol_balance132.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance132.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance132.Location = new System.Drawing.Point(390, 489);
-            this.label_vol_balance132.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance132.Name = "label_vol_balance132";
-            this.label_vol_balance132.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance132.TabIndex = 531;
-            this.label_vol_balance132.Text = "◉";
-            // 
-            // label91
-            // 
-            this.label91.AutoSize = true;
-            this.label91.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label91.ForeColor = System.Drawing.Color.White;
-            this.label91.Location = new System.Drawing.Point(316, 488);
-            this.label91.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label91.Name = "label91";
-            this.label91.Size = new System.Drawing.Size(49, 30);
-            this.label91.TabIndex = 530;
-            this.label91.Text = "mV";
-            // 
-            // label_vol_data132
-            // 
-            this.label_vol_data132.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data132.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data132.Location = new System.Drawing.Point(216, 488);
-            this.label_vol_data132.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data132.Name = "label_vol_data132";
-            this.label_vol_data132.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data132.TabIndex = 529;
-            this.label_vol_data132.Text = "--";
-            // 
-            // label95
-            // 
-            this.label95.AutoSize = true;
-            this.label95.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label95.ForeColor = System.Drawing.Color.White;
-            this.label95.Location = new System.Drawing.Point(38, 488);
-            this.label95.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label95.Name = "label95";
-            this.label95.Size = new System.Drawing.Size(140, 30);
-            this.label95.TabIndex = 528;
-            this.label95.Text = "单体电压132";
-            // 
-            // label_vol_balance131
-            // 
-            this.label_vol_balance131.AutoSize = true;
-            this.label_vol_balance131.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance131.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance131.Location = new System.Drawing.Point(390, 456);
-            this.label_vol_balance131.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance131.Name = "label_vol_balance131";
-            this.label_vol_balance131.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance131.TabIndex = 527;
-            this.label_vol_balance131.Text = "◉";
-            // 
-            // label99
-            // 
-            this.label99.AutoSize = true;
-            this.label99.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label99.ForeColor = System.Drawing.Color.White;
-            this.label99.Location = new System.Drawing.Point(316, 454);
-            this.label99.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label99.Name = "label99";
-            this.label99.Size = new System.Drawing.Size(49, 30);
-            this.label99.TabIndex = 526;
-            this.label99.Text = "mV";
-            // 
-            // label_vol_data131
-            // 
-            this.label_vol_data131.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data131.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data131.Location = new System.Drawing.Point(216, 454);
-            this.label_vol_data131.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data131.Name = "label_vol_data131";
-            this.label_vol_data131.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data131.TabIndex = 525;
-            this.label_vol_data131.Text = "--";
-            // 
-            // label103
-            // 
-            this.label103.AutoSize = true;
-            this.label103.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label103.ForeColor = System.Drawing.Color.White;
-            this.label103.Location = new System.Drawing.Point(38, 454);
-            this.label103.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label103.Name = "label103";
-            this.label103.Size = new System.Drawing.Size(140, 30);
-            this.label103.TabIndex = 524;
-            this.label103.Text = "单体电压131";
-            // 
-            // label_vol_balance130
-            // 
-            this.label_vol_balance130.AutoSize = true;
-            this.label_vol_balance130.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance130.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance130.Location = new System.Drawing.Point(390, 422);
-            this.label_vol_balance130.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance130.Name = "label_vol_balance130";
-            this.label_vol_balance130.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance130.TabIndex = 523;
-            this.label_vol_balance130.Text = "◉";
-            // 
-            // label107
-            // 
-            this.label107.AutoSize = true;
-            this.label107.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label107.ForeColor = System.Drawing.Color.White;
-            this.label107.Location = new System.Drawing.Point(316, 421);
-            this.label107.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label107.Name = "label107";
-            this.label107.Size = new System.Drawing.Size(49, 30);
-            this.label107.TabIndex = 522;
-            this.label107.Text = "mV";
-            // 
-            // label_vol_data130
-            // 
-            this.label_vol_data130.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data130.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data130.Location = new System.Drawing.Point(216, 421);
-            this.label_vol_data130.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data130.Name = "label_vol_data130";
-            this.label_vol_data130.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data130.TabIndex = 521;
-            this.label_vol_data130.Text = "--";
-            // 
-            // label111
-            // 
-            this.label111.AutoSize = true;
-            this.label111.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label111.ForeColor = System.Drawing.Color.White;
-            this.label111.Location = new System.Drawing.Point(38, 421);
-            this.label111.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label111.Name = "label111";
-            this.label111.Size = new System.Drawing.Size(140, 30);
-            this.label111.TabIndex = 520;
-            this.label111.Text = "单体电压130";
-            // 
-            // label_vol_balance129
-            // 
-            this.label_vol_balance129.AutoSize = true;
-            this.label_vol_balance129.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance129.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance129.Location = new System.Drawing.Point(390, 389);
-            this.label_vol_balance129.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance129.Name = "label_vol_balance129";
-            this.label_vol_balance129.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance129.TabIndex = 519;
-            this.label_vol_balance129.Text = "◉";
-            // 
-            // label115
-            // 
-            this.label115.AutoSize = true;
-            this.label115.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label115.ForeColor = System.Drawing.Color.White;
-            this.label115.Location = new System.Drawing.Point(316, 387);
-            this.label115.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label115.Name = "label115";
-            this.label115.Size = new System.Drawing.Size(49, 30);
-            this.label115.TabIndex = 518;
-            this.label115.Text = "mV";
-            // 
-            // label_vol_data129
-            // 
-            this.label_vol_data129.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data129.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data129.Location = new System.Drawing.Point(216, 387);
-            this.label_vol_data129.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data129.Name = "label_vol_data129";
-            this.label_vol_data129.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data129.TabIndex = 517;
-            this.label_vol_data129.Text = "--";
-            // 
-            // label119
-            // 
-            this.label119.AutoSize = true;
-            this.label119.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label119.ForeColor = System.Drawing.Color.DeepSkyBlue;
-            this.label119.Location = new System.Drawing.Point(38, 387);
-            this.label119.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label119.Name = "label119";
-            this.label119.Size = new System.Drawing.Size(140, 30);
-            this.label119.TabIndex = 516;
-            this.label119.Text = "单体电压129";
-            // 
-            // label_vol_balance128
-            // 
-            this.label_vol_balance128.AutoSize = true;
-            this.label_vol_balance128.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance128.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance128.Location = new System.Drawing.Point(390, 356);
-            this.label_vol_balance128.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance128.Name = "label_vol_balance128";
-            this.label_vol_balance128.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance128.TabIndex = 515;
-            this.label_vol_balance128.Text = "◉";
-            // 
-            // label123
-            // 
-            this.label123.AutoSize = true;
-            this.label123.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label123.ForeColor = System.Drawing.Color.White;
-            this.label123.Location = new System.Drawing.Point(316, 354);
-            this.label123.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label123.Name = "label123";
-            this.label123.Size = new System.Drawing.Size(49, 30);
-            this.label123.TabIndex = 514;
-            this.label123.Text = "mV";
-            // 
-            // label_vol_data128
-            // 
-            this.label_vol_data128.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data128.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data128.Location = new System.Drawing.Point(216, 354);
-            this.label_vol_data128.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data128.Name = "label_vol_data128";
-            this.label_vol_data128.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data128.TabIndex = 513;
-            this.label_vol_data128.Text = "--";
-            // 
-            // label127
-            // 
-            this.label127.AutoSize = true;
-            this.label127.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label127.ForeColor = System.Drawing.Color.White;
-            this.label127.Location = new System.Drawing.Point(38, 354);
-            this.label127.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label127.Name = "label127";
-            this.label127.Size = new System.Drawing.Size(140, 30);
-            this.label127.TabIndex = 512;
-            this.label127.Text = "单体电压128";
-            // 
-            // label_vol_balance127
-            // 
-            this.label_vol_balance127.AutoSize = true;
-            this.label_vol_balance127.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance127.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance127.Location = new System.Drawing.Point(390, 322);
-            this.label_vol_balance127.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance127.Name = "label_vol_balance127";
-            this.label_vol_balance127.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance127.TabIndex = 511;
-            this.label_vol_balance127.Text = "◉";
-            // 
-            // label131
-            // 
-            this.label131.AutoSize = true;
-            this.label131.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label131.ForeColor = System.Drawing.Color.White;
-            this.label131.Location = new System.Drawing.Point(316, 320);
-            this.label131.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label131.Name = "label131";
-            this.label131.Size = new System.Drawing.Size(49, 30);
-            this.label131.TabIndex = 510;
-            this.label131.Text = "mV";
-            // 
-            // label_vol_data127
-            // 
-            this.label_vol_data127.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data127.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data127.Location = new System.Drawing.Point(216, 320);
-            this.label_vol_data127.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data127.Name = "label_vol_data127";
-            this.label_vol_data127.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data127.TabIndex = 509;
-            this.label_vol_data127.Text = "--";
-            // 
-            // label135
-            // 
-            this.label135.AutoSize = true;
-            this.label135.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label135.ForeColor = System.Drawing.Color.White;
-            this.label135.Location = new System.Drawing.Point(38, 320);
-            this.label135.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label135.Name = "label135";
-            this.label135.Size = new System.Drawing.Size(140, 30);
-            this.label135.TabIndex = 508;
-            this.label135.Text = "单体电压127";
-            // 
-            // label_vol_balance126
-            // 
-            this.label_vol_balance126.AutoSize = true;
-            this.label_vol_balance126.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance126.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance126.Location = new System.Drawing.Point(390, 289);
-            this.label_vol_balance126.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance126.Name = "label_vol_balance126";
-            this.label_vol_balance126.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance126.TabIndex = 507;
-            this.label_vol_balance126.Text = "◉";
-            // 
-            // label139
-            // 
-            this.label139.AutoSize = true;
-            this.label139.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label139.ForeColor = System.Drawing.Color.White;
-            this.label139.Location = new System.Drawing.Point(316, 287);
-            this.label139.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label139.Name = "label139";
-            this.label139.Size = new System.Drawing.Size(49, 30);
-            this.label139.TabIndex = 506;
-            this.label139.Text = "mV";
-            // 
-            // label_vol_data126
-            // 
-            this.label_vol_data126.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data126.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data126.Location = new System.Drawing.Point(216, 287);
-            this.label_vol_data126.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data126.Name = "label_vol_data126";
-            this.label_vol_data126.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data126.TabIndex = 505;
-            this.label_vol_data126.Text = "--";
-            // 
-            // label143
-            // 
-            this.label143.AutoSize = true;
-            this.label143.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label143.ForeColor = System.Drawing.Color.White;
-            this.label143.Location = new System.Drawing.Point(38, 287);
-            this.label143.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label143.Name = "label143";
-            this.label143.Size = new System.Drawing.Size(140, 30);
-            this.label143.TabIndex = 504;
-            this.label143.Text = "单体电压126";
-            // 
-            // label_vol_balance125
-            // 
-            this.label_vol_balance125.AutoSize = true;
-            this.label_vol_balance125.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance125.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance125.Location = new System.Drawing.Point(390, 255);
-            this.label_vol_balance125.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance125.Name = "label_vol_balance125";
-            this.label_vol_balance125.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance125.TabIndex = 503;
-            this.label_vol_balance125.Text = "◉";
-            // 
-            // label147
-            // 
-            this.label147.AutoSize = true;
-            this.label147.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label147.ForeColor = System.Drawing.Color.White;
-            this.label147.Location = new System.Drawing.Point(316, 253);
-            this.label147.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label147.Name = "label147";
-            this.label147.Size = new System.Drawing.Size(49, 30);
-            this.label147.TabIndex = 502;
-            this.label147.Text = "mV";
-            // 
-            // label_vol_data125
-            // 
-            this.label_vol_data125.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data125.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data125.Location = new System.Drawing.Point(216, 253);
-            this.label_vol_data125.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data125.Name = "label_vol_data125";
-            this.label_vol_data125.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data125.TabIndex = 501;
-            this.label_vol_data125.Text = "--";
-            // 
-            // label151
-            // 
-            this.label151.AutoSize = true;
-            this.label151.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label151.ForeColor = System.Drawing.Color.White;
-            this.label151.Location = new System.Drawing.Point(38, 253);
-            this.label151.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label151.Name = "label151";
-            this.label151.Size = new System.Drawing.Size(140, 30);
-            this.label151.TabIndex = 500;
-            this.label151.Text = "单体电压125";
-            // 
-            // label_vol_balance124
-            // 
-            this.label_vol_balance124.AutoSize = true;
-            this.label_vol_balance124.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance124.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance124.Location = new System.Drawing.Point(390, 222);
-            this.label_vol_balance124.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance124.Name = "label_vol_balance124";
-            this.label_vol_balance124.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance124.TabIndex = 499;
-            this.label_vol_balance124.Text = "◉";
-            // 
-            // label155
-            // 
-            this.label155.AutoSize = true;
-            this.label155.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label155.ForeColor = System.Drawing.Color.White;
-            this.label155.Location = new System.Drawing.Point(316, 220);
-            this.label155.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label155.Name = "label155";
-            this.label155.Size = new System.Drawing.Size(49, 30);
-            this.label155.TabIndex = 498;
-            this.label155.Text = "mV";
-            // 
-            // label_vol_data124
-            // 
-            this.label_vol_data124.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data124.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data124.Location = new System.Drawing.Point(216, 220);
-            this.label_vol_data124.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data124.Name = "label_vol_data124";
-            this.label_vol_data124.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data124.TabIndex = 497;
-            this.label_vol_data124.Text = "--";
-            // 
-            // label159
-            // 
-            this.label159.AutoSize = true;
-            this.label159.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label159.ForeColor = System.Drawing.Color.White;
-            this.label159.Location = new System.Drawing.Point(38, 220);
-            this.label159.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label159.Name = "label159";
-            this.label159.Size = new System.Drawing.Size(140, 30);
-            this.label159.TabIndex = 496;
-            this.label159.Text = "单体电压124";
-            // 
-            // label_vol_balance123
-            // 
-            this.label_vol_balance123.AutoSize = true;
-            this.label_vol_balance123.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance123.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance123.Location = new System.Drawing.Point(390, 188);
-            this.label_vol_balance123.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance123.Name = "label_vol_balance123";
-            this.label_vol_balance123.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance123.TabIndex = 495;
-            this.label_vol_balance123.Text = "◉";
-            // 
-            // label163
-            // 
-            this.label163.AutoSize = true;
-            this.label163.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label163.ForeColor = System.Drawing.Color.White;
-            this.label163.Location = new System.Drawing.Point(316, 187);
-            this.label163.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label163.Name = "label163";
-            this.label163.Size = new System.Drawing.Size(49, 30);
-            this.label163.TabIndex = 494;
-            this.label163.Text = "mV";
-            // 
-            // label_vol_data123
-            // 
-            this.label_vol_data123.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data123.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data123.Location = new System.Drawing.Point(216, 187);
-            this.label_vol_data123.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data123.Name = "label_vol_data123";
-            this.label_vol_data123.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data123.TabIndex = 493;
-            this.label_vol_data123.Text = "--";
-            // 
-            // label167
-            // 
-            this.label167.AutoSize = true;
-            this.label167.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label167.ForeColor = System.Drawing.Color.White;
-            this.label167.Location = new System.Drawing.Point(38, 187);
-            this.label167.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label167.Name = "label167";
-            this.label167.Size = new System.Drawing.Size(140, 30);
-            this.label167.TabIndex = 492;
-            this.label167.Text = "单体电压123";
-            // 
-            // label_vol_balance122
-            // 
-            this.label_vol_balance122.AutoSize = true;
-            this.label_vol_balance122.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance122.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance122.Location = new System.Drawing.Point(390, 155);
-            this.label_vol_balance122.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance122.Name = "label_vol_balance122";
-            this.label_vol_balance122.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance122.TabIndex = 491;
-            this.label_vol_balance122.Text = "◉";
-            // 
-            // label171
-            // 
-            this.label171.AutoSize = true;
-            this.label171.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label171.ForeColor = System.Drawing.Color.White;
-            this.label171.Location = new System.Drawing.Point(316, 153);
-            this.label171.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label171.Name = "label171";
-            this.label171.Size = new System.Drawing.Size(49, 30);
-            this.label171.TabIndex = 490;
-            this.label171.Text = "mV";
-            // 
-            // label_vol_data122
-            // 
-            this.label_vol_data122.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data122.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data122.Location = new System.Drawing.Point(216, 153);
-            this.label_vol_data122.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data122.Name = "label_vol_data122";
-            this.label_vol_data122.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data122.TabIndex = 489;
-            this.label_vol_data122.Text = "--";
-            // 
-            // label175
-            // 
-            this.label175.AutoSize = true;
-            this.label175.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label175.ForeColor = System.Drawing.Color.White;
-            this.label175.Location = new System.Drawing.Point(38, 153);
-            this.label175.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label175.Name = "label175";
-            this.label175.Size = new System.Drawing.Size(140, 30);
-            this.label175.TabIndex = 488;
-            this.label175.Text = "单体电压122";
-            // 
-            // label_vol_balance121
-            // 
-            this.label_vol_balance121.AutoSize = true;
-            this.label_vol_balance121.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance121.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance121.Location = new System.Drawing.Point(390, 121);
-            this.label_vol_balance121.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance121.Name = "label_vol_balance121";
-            this.label_vol_balance121.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance121.TabIndex = 487;
-            this.label_vol_balance121.Text = "◉";
-            // 
-            // label179
-            // 
-            this.label179.AutoSize = true;
-            this.label179.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label179.ForeColor = System.Drawing.Color.White;
-            this.label179.Location = new System.Drawing.Point(316, 120);
-            this.label179.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label179.Name = "label179";
-            this.label179.Size = new System.Drawing.Size(49, 30);
-            this.label179.TabIndex = 486;
-            this.label179.Text = "mV";
-            // 
-            // label_vol_data121
-            // 
-            this.label_vol_data121.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data121.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data121.Location = new System.Drawing.Point(216, 120);
-            this.label_vol_data121.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data121.Name = "label_vol_data121";
-            this.label_vol_data121.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data121.TabIndex = 485;
-            this.label_vol_data121.Text = "--";
-            // 
-            // label183
-            // 
-            this.label183.AutoSize = true;
-            this.label183.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label183.ForeColor = System.Drawing.Color.White;
-            this.label183.Location = new System.Drawing.Point(38, 120);
-            this.label183.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label183.Name = "label183";
-            this.label183.Size = new System.Drawing.Size(140, 30);
-            this.label183.TabIndex = 484;
-            this.label183.Text = "单体电压121";
-            // 
-            // label_vol_balance120
-            // 
-            this.label_vol_balance120.AutoSize = true;
-            this.label_vol_balance120.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance120.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance120.Location = new System.Drawing.Point(390, 88);
-            this.label_vol_balance120.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance120.Name = "label_vol_balance120";
-            this.label_vol_balance120.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance120.TabIndex = 391;
-            this.label_vol_balance120.Text = "◉";
-            // 
-            // label371
-            // 
-            this.label371.AutoSize = true;
-            this.label371.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label371.ForeColor = System.Drawing.Color.White;
-            this.label371.Location = new System.Drawing.Point(316, 86);
-            this.label371.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label371.Name = "label371";
-            this.label371.Size = new System.Drawing.Size(49, 30);
-            this.label371.TabIndex = 390;
-            this.label371.Text = "mV";
-            // 
-            // label_vol_data120
-            // 
-            this.label_vol_data120.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data120.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data120.Location = new System.Drawing.Point(216, 86);
-            this.label_vol_data120.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data120.Name = "label_vol_data120";
-            this.label_vol_data120.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data120.TabIndex = 389;
-            this.label_vol_data120.Text = "--";
-            // 
-            // label375
-            // 
-            this.label375.AutoSize = true;
-            this.label375.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label375.ForeColor = System.Drawing.Color.White;
-            this.label375.Location = new System.Drawing.Point(38, 86);
-            this.label375.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label375.Name = "label375";
-            this.label375.Size = new System.Drawing.Size(140, 30);
-            this.label375.TabIndex = 388;
-            this.label375.Text = "单体电压120";
-            // 
-            // tabPage1
-            // 
-            this.tabPage1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
-            this.tabPage1.Controls.Add(this.label_vol_balance143);
-            this.tabPage1.Controls.Add(this.label4);
-            this.tabPage1.Controls.Add(this.label_vol_data143);
-            this.tabPage1.Controls.Add(this.label8);
-            this.tabPage1.Controls.Add(this.label_vol_balance142);
-            this.tabPage1.Controls.Add(this.label11);
-            this.tabPage1.Controls.Add(this.label_vol_data142);
-            this.tabPage1.Controls.Add(this.label15);
-            this.tabPage1.Controls.Add(this.label_vol_balance141);
-            this.tabPage1.Controls.Add(this.label19);
-            this.tabPage1.Controls.Add(this.label_vol_data141);
-            this.tabPage1.Controls.Add(this.label23);
-            this.tabPage1.Controls.Add(this.label_vol_balance140);
-            this.tabPage1.Controls.Add(this.label27);
-            this.tabPage1.Controls.Add(this.label_vol_data140);
-            this.tabPage1.Controls.Add(this.label31);
-            this.tabPage1.Location = new System.Drawing.Point(4, 44);
-            this.tabPage1.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.tabPage1.Name = "tabPage1";
-            this.tabPage1.Padding = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.tabPage1.Size = new System.Drawing.Size(1213, 789);
-            this.tabPage1.TabIndex = 4;
-            this.tabPage1.Text = "standby";
-            // 
-            // label_vol_balance143
-            // 
-            this.label_vol_balance143.AutoSize = true;
-            this.label_vol_balance143.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance143.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance143.Location = new System.Drawing.Point(466, 156);
-            this.label_vol_balance143.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance143.Name = "label_vol_balance143";
-            this.label_vol_balance143.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance143.TabIndex = 591;
-            this.label_vol_balance143.Text = "◉";
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(326, 156);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(49, 30);
-            this.label4.TabIndex = 590;
-            this.label4.Text = "mV";
-            // 
-            // label_vol_data143
-            // 
-            this.label_vol_data143.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data143.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data143.Location = new System.Drawing.Point(226, 156);
-            this.label_vol_data143.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data143.Name = "label_vol_data143";
-            this.label_vol_data143.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data143.TabIndex = 589;
-            this.label_vol_data143.Text = "--";
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label8.ForeColor = System.Drawing.Color.White;
-            this.label8.Location = new System.Drawing.Point(46, 156);
-            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(140, 30);
-            this.label8.TabIndex = 588;
-            this.label8.Text = "单体电压143";
-            // 
-            // label_vol_balance142
-            // 
-            this.label_vol_balance142.AutoSize = true;
-            this.label_vol_balance142.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance142.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance142.Location = new System.Drawing.Point(466, 125);
-            this.label_vol_balance142.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance142.Name = "label_vol_balance142";
-            this.label_vol_balance142.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance142.TabIndex = 587;
-            this.label_vol_balance142.Text = "◉";
-            // 
-            // label11
-            // 
-            this.label11.AutoSize = true;
-            this.label11.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.ForeColor = System.Drawing.Color.White;
-            this.label11.Location = new System.Drawing.Point(326, 125);
-            this.label11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(49, 30);
-            this.label11.TabIndex = 586;
-            this.label11.Text = "mV";
-            // 
-            // label_vol_data142
-            // 
-            this.label_vol_data142.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data142.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data142.Location = new System.Drawing.Point(226, 125);
-            this.label_vol_data142.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data142.Name = "label_vol_data142";
-            this.label_vol_data142.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data142.TabIndex = 585;
-            this.label_vol_data142.Text = "--";
-            // 
-            // label15
-            // 
-            this.label15.AutoSize = true;
-            this.label15.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label15.ForeColor = System.Drawing.Color.White;
-            this.label15.Location = new System.Drawing.Point(46, 125);
-            this.label15.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(140, 30);
-            this.label15.TabIndex = 584;
-            this.label15.Text = "单体电压142";
-            // 
-            // label_vol_balance141
-            // 
-            this.label_vol_balance141.AutoSize = true;
-            this.label_vol_balance141.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance141.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance141.Location = new System.Drawing.Point(466, 95);
-            this.label_vol_balance141.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance141.Name = "label_vol_balance141";
-            this.label_vol_balance141.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance141.TabIndex = 583;
-            this.label_vol_balance141.Text = "◉";
-            // 
-            // label19
-            // 
-            this.label19.AutoSize = true;
-            this.label19.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label19.ForeColor = System.Drawing.Color.White;
-            this.label19.Location = new System.Drawing.Point(326, 95);
-            this.label19.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(49, 30);
-            this.label19.TabIndex = 582;
-            this.label19.Text = "mV";
-            // 
-            // label_vol_data141
-            // 
-            this.label_vol_data141.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data141.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data141.Location = new System.Drawing.Point(226, 95);
-            this.label_vol_data141.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data141.Name = "label_vol_data141";
-            this.label_vol_data141.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data141.TabIndex = 581;
-            this.label_vol_data141.Text = "--";
-            // 
-            // label23
-            // 
-            this.label23.AutoSize = true;
-            this.label23.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label23.ForeColor = System.Drawing.Color.White;
-            this.label23.Location = new System.Drawing.Point(46, 95);
-            this.label23.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label23.Name = "label23";
-            this.label23.Size = new System.Drawing.Size(140, 30);
-            this.label23.TabIndex = 580;
-            this.label23.Text = "单体电压141";
-            // 
-            // label_vol_balance140
-            // 
-            this.label_vol_balance140.AutoSize = true;
-            this.label_vol_balance140.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_balance140.ForeColor = System.Drawing.Color.White;
-            this.label_vol_balance140.Location = new System.Drawing.Point(466, 63);
-            this.label_vol_balance140.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_balance140.Name = "label_vol_balance140";
-            this.label_vol_balance140.Size = new System.Drawing.Size(32, 30);
-            this.label_vol_balance140.TabIndex = 579;
-            this.label_vol_balance140.Text = "◉";
-            // 
-            // label27
-            // 
-            this.label27.AutoSize = true;
-            this.label27.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label27.ForeColor = System.Drawing.Color.White;
-            this.label27.Location = new System.Drawing.Point(326, 63);
-            this.label27.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label27.Name = "label27";
-            this.label27.Size = new System.Drawing.Size(49, 30);
-            this.label27.TabIndex = 578;
-            this.label27.Text = "mV";
-            // 
-            // label_vol_data140
-            // 
-            this.label_vol_data140.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label_vol_data140.ForeColor = System.Drawing.Color.White;
-            this.label_vol_data140.Location = new System.Drawing.Point(226, 63);
-            this.label_vol_data140.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label_vol_data140.Name = "label_vol_data140";
-            this.label_vol_data140.Size = new System.Drawing.Size(75, 31);
-            this.label_vol_data140.TabIndex = 577;
-            this.label_vol_data140.Text = "--";
-            // 
-            // label31
-            // 
-            this.label31.AutoSize = true;
-            this.label31.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.label31.ForeColor = System.Drawing.Color.White;
-            this.label31.Location = new System.Drawing.Point(46, 63);
-            this.label31.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label31.Name = "label31";
-            this.label31.Size = new System.Drawing.Size(140, 30);
-            this.label31.TabIndex = 576;
-            this.label31.Text = "单体电压140";
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.White;
+            this.label5.Location = new System.Drawing.Point(433, 227);
+            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(127, 30);
+            this.label5.TabIndex = 196;
+            this.label5.Text = "单体电压24";
+            // 
+            // label_vol_data24
+            // 
+            this.label_vol_data24.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data24.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data24.Location = new System.Drawing.Point(605, 227);
+            this.label_vol_data24.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data24.Name = "label_vol_data24";
+            this.label_vol_data24.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data24.TabIndex = 197;
+            this.label_vol_data24.Text = "--";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(713, 227);
+            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(49, 30);
+            this.label7.TabIndex = 198;
+            this.label7.Text = "mV";
+            // 
+            // label_vol_balance24
+            // 
+            this.label_vol_balance24.AutoSize = true;
+            this.label_vol_balance24.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance24.Location = new System.Drawing.Point(785, 227);
+            this.label_vol_balance24.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance24.Name = "label_vol_balance24";
+            this.label_vol_balance24.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance24.TabIndex = 199;
+            this.label_vol_balance24.Text = "◉";
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label12.Location = new System.Drawing.Point(29, 120);
+            this.label12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(114, 30);
+            this.label12.TabIndex = 200;
+            this.label12.Text = "单体电压1";
+            // 
+            // label_vol_data1
+            // 
+            this.label_vol_data1.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data1.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data1.Location = new System.Drawing.Point(201, 120);
+            this.label_vol_data1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data1.Name = "label_vol_data1";
+            this.label_vol_data1.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data1.TabIndex = 201;
+            this.label_vol_data1.Text = "--";
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label10.Location = new System.Drawing.Point(309, 120);
+            this.label10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(49, 30);
+            this.label10.TabIndex = 202;
+            this.label10.Text = "mV";
+            // 
+            // label_vol_balance1
+            // 
+            this.label_vol_balance1.AutoSize = true;
+            this.label_vol_balance1.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance1.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance1.Location = new System.Drawing.Point(381, 120);
+            this.label_vol_balance1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance1.Name = "label_vol_balance1";
+            this.label_vol_balance1.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance1.TabIndex = 203;
+            this.label_vol_balance1.Text = "◉";
+            // 
+            // label16
+            // 
+            this.label16.AutoSize = true;
+            this.label16.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label16.Location = new System.Drawing.Point(29, 154);
+            this.label16.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label16.Name = "label16";
+            this.label16.Size = new System.Drawing.Size(114, 30);
+            this.label16.TabIndex = 204;
+            this.label16.Text = "单体电压2";
+            // 
+            // label_vol_data2
+            // 
+            this.label_vol_data2.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data2.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data2.Location = new System.Drawing.Point(201, 154);
+            this.label_vol_data2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data2.Name = "label_vol_data2";
+            this.label_vol_data2.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data2.TabIndex = 205;
+            this.label_vol_data2.Text = "--";
+            // 
+            // label14
+            // 
+            this.label14.AutoSize = true;
+            this.label14.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label14.Location = new System.Drawing.Point(309, 154);
+            this.label14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label14.Name = "label14";
+            this.label14.Size = new System.Drawing.Size(49, 30);
+            this.label14.TabIndex = 206;
+            this.label14.Text = "mV";
+            // 
+            // label_vol_balance2
+            // 
+            this.label_vol_balance2.AutoSize = true;
+            this.label_vol_balance2.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance2.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance2.Location = new System.Drawing.Point(381, 154);
+            this.label_vol_balance2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance2.Name = "label_vol_balance2";
+            this.label_vol_balance2.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance2.TabIndex = 207;
+            this.label_vol_balance2.Text = "◉";
+            // 
+            // label20
+            // 
+            this.label20.AutoSize = true;
+            this.label20.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label20.Location = new System.Drawing.Point(29, 188);
+            this.label20.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label20.Name = "label20";
+            this.label20.Size = new System.Drawing.Size(114, 30);
+            this.label20.TabIndex = 208;
+            this.label20.Text = "单体电压3";
+            // 
+            // label_vol_data3
+            // 
+            this.label_vol_data3.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data3.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data3.Location = new System.Drawing.Point(201, 188);
+            this.label_vol_data3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data3.Name = "label_vol_data3";
+            this.label_vol_data3.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data3.TabIndex = 209;
+            this.label_vol_data3.Text = "--";
+            // 
+            // label18
+            // 
+            this.label18.AutoSize = true;
+            this.label18.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label18.Location = new System.Drawing.Point(309, 188);
+            this.label18.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label18.Name = "label18";
+            this.label18.Size = new System.Drawing.Size(49, 30);
+            this.label18.TabIndex = 210;
+            this.label18.Text = "mV";
+            // 
+            // label_vol_balance3
+            // 
+            this.label_vol_balance3.AutoSize = true;
+            this.label_vol_balance3.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance3.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance3.Location = new System.Drawing.Point(381, 188);
+            this.label_vol_balance3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance3.Name = "label_vol_balance3";
+            this.label_vol_balance3.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance3.TabIndex = 211;
+            this.label_vol_balance3.Text = "◉";
+            // 
+            // label24
+            // 
+            this.label24.AutoSize = true;
+            this.label24.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label24.Location = new System.Drawing.Point(29, 223);
+            this.label24.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label24.Name = "label24";
+            this.label24.Size = new System.Drawing.Size(114, 30);
+            this.label24.TabIndex = 212;
+            this.label24.Text = "单体电压4";
+            // 
+            // label_vol_data4
+            // 
+            this.label_vol_data4.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data4.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data4.Location = new System.Drawing.Point(201, 223);
+            this.label_vol_data4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data4.Name = "label_vol_data4";
+            this.label_vol_data4.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data4.TabIndex = 213;
+            this.label_vol_data4.Text = "--";
+            // 
+            // label22
+            // 
+            this.label22.AutoSize = true;
+            this.label22.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label22.Location = new System.Drawing.Point(309, 223);
+            this.label22.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label22.Name = "label22";
+            this.label22.Size = new System.Drawing.Size(49, 30);
+            this.label22.TabIndex = 214;
+            this.label22.Text = "mV";
+            // 
+            // label_vol_balance4
+            // 
+            this.label_vol_balance4.AutoSize = true;
+            this.label_vol_balance4.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance4.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance4.Location = new System.Drawing.Point(381, 223);
+            this.label_vol_balance4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance4.Name = "label_vol_balance4";
+            this.label_vol_balance4.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance4.TabIndex = 215;
+            this.label_vol_balance4.Text = "◉";
+            // 
+            // label28
+            // 
+            this.label28.AutoSize = true;
+            this.label28.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label28.Location = new System.Drawing.Point(29, 257);
+            this.label28.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label28.Name = "label28";
+            this.label28.Size = new System.Drawing.Size(114, 30);
+            this.label28.TabIndex = 216;
+            this.label28.Text = "单体电压5";
+            // 
+            // label_vol_data5
+            // 
+            this.label_vol_data5.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data5.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data5.Location = new System.Drawing.Point(201, 257);
+            this.label_vol_data5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data5.Name = "label_vol_data5";
+            this.label_vol_data5.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data5.TabIndex = 217;
+            this.label_vol_data5.Text = "--";
+            // 
+            // label26
+            // 
+            this.label26.AutoSize = true;
+            this.label26.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label26.Location = new System.Drawing.Point(309, 257);
+            this.label26.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label26.Name = "label26";
+            this.label26.Size = new System.Drawing.Size(49, 30);
+            this.label26.TabIndex = 218;
+            this.label26.Text = "mV";
+            // 
+            // label_vol_balance5
+            // 
+            this.label_vol_balance5.AutoSize = true;
+            this.label_vol_balance5.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance5.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance5.Location = new System.Drawing.Point(381, 257);
+            this.label_vol_balance5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance5.Name = "label_vol_balance5";
+            this.label_vol_balance5.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance5.TabIndex = 219;
+            this.label_vol_balance5.Text = "◉";
+            // 
+            // label32
+            // 
+            this.label32.AutoSize = true;
+            this.label32.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label32.Location = new System.Drawing.Point(29, 291);
+            this.label32.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label32.Name = "label32";
+            this.label32.Size = new System.Drawing.Size(114, 30);
+            this.label32.TabIndex = 220;
+            this.label32.Text = "单体电压6";
+            // 
+            // label_vol_data6
+            // 
+            this.label_vol_data6.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data6.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data6.Location = new System.Drawing.Point(201, 291);
+            this.label_vol_data6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data6.Name = "label_vol_data6";
+            this.label_vol_data6.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data6.TabIndex = 221;
+            this.label_vol_data6.Text = "--";
+            // 
+            // label30
+            // 
+            this.label30.AutoSize = true;
+            this.label30.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label30.Location = new System.Drawing.Point(309, 291);
+            this.label30.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label30.Name = "label30";
+            this.label30.Size = new System.Drawing.Size(49, 30);
+            this.label30.TabIndex = 222;
+            this.label30.Text = "mV";
+            // 
+            // label_vol_balance6
+            // 
+            this.label_vol_balance6.AutoSize = true;
+            this.label_vol_balance6.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance6.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance6.Location = new System.Drawing.Point(381, 291);
+            this.label_vol_balance6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance6.Name = "label_vol_balance6";
+            this.label_vol_balance6.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance6.TabIndex = 223;
+            this.label_vol_balance6.Text = "◉";
+            // 
+            // label36
+            // 
+            this.label36.AutoSize = true;
+            this.label36.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label36.Location = new System.Drawing.Point(29, 326);
+            this.label36.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label36.Name = "label36";
+            this.label36.Size = new System.Drawing.Size(114, 30);
+            this.label36.TabIndex = 224;
+            this.label36.Text = "单体电压7";
+            // 
+            // label_vol_data7
+            // 
+            this.label_vol_data7.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data7.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data7.Location = new System.Drawing.Point(201, 326);
+            this.label_vol_data7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data7.Name = "label_vol_data7";
+            this.label_vol_data7.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data7.TabIndex = 225;
+            this.label_vol_data7.Text = "--";
+            // 
+            // label34
+            // 
+            this.label34.AutoSize = true;
+            this.label34.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label34.Location = new System.Drawing.Point(309, 326);
+            this.label34.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label34.Name = "label34";
+            this.label34.Size = new System.Drawing.Size(49, 30);
+            this.label34.TabIndex = 226;
+            this.label34.Text = "mV";
+            // 
+            // label_vol_balance7
+            // 
+            this.label_vol_balance7.AutoSize = true;
+            this.label_vol_balance7.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance7.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance7.Location = new System.Drawing.Point(381, 326);
+            this.label_vol_balance7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance7.Name = "label_vol_balance7";
+            this.label_vol_balance7.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance7.TabIndex = 227;
+            this.label_vol_balance7.Text = "◉";
+            // 
+            // label40
+            // 
+            this.label40.AutoSize = true;
+            this.label40.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label40.Location = new System.Drawing.Point(29, 360);
+            this.label40.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label40.Name = "label40";
+            this.label40.Size = new System.Drawing.Size(114, 30);
+            this.label40.TabIndex = 228;
+            this.label40.Text = "单体电压8";
+            // 
+            // label_vol_data8
+            // 
+            this.label_vol_data8.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data8.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data8.Location = new System.Drawing.Point(201, 360);
+            this.label_vol_data8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data8.Name = "label_vol_data8";
+            this.label_vol_data8.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data8.TabIndex = 229;
+            this.label_vol_data8.Text = "--";
+            // 
+            // label38
+            // 
+            this.label38.AutoSize = true;
+            this.label38.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label38.Location = new System.Drawing.Point(309, 360);
+            this.label38.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label38.Name = "label38";
+            this.label38.Size = new System.Drawing.Size(49, 30);
+            this.label38.TabIndex = 230;
+            this.label38.Text = "mV";
+            // 
+            // label_vol_balance8
+            // 
+            this.label_vol_balance8.AutoSize = true;
+            this.label_vol_balance8.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance8.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance8.Location = new System.Drawing.Point(381, 360);
+            this.label_vol_balance8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance8.Name = "label_vol_balance8";
+            this.label_vol_balance8.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance8.TabIndex = 231;
+            this.label_vol_balance8.Text = "◉";
+            // 
+            // label44
+            // 
+            this.label44.AutoSize = true;
+            this.label44.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label44.ForeColor = System.Drawing.Color.DeepSkyBlue;
+            this.label44.Location = new System.Drawing.Point(29, 394);
+            this.label44.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label44.Name = "label44";
+            this.label44.Size = new System.Drawing.Size(114, 30);
+            this.label44.TabIndex = 232;
+            this.label44.Text = "单体电压9";
+            // 
+            // label_vol_data9
+            // 
+            this.label_vol_data9.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data9.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data9.Location = new System.Drawing.Point(201, 394);
+            this.label_vol_data9.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data9.Name = "label_vol_data9";
+            this.label_vol_data9.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data9.TabIndex = 233;
+            this.label_vol_data9.Text = "--";
+            // 
+            // label42
+            // 
+            this.label42.AutoSize = true;
+            this.label42.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label42.Location = new System.Drawing.Point(309, 394);
+            this.label42.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label42.Name = "label42";
+            this.label42.Size = new System.Drawing.Size(49, 30);
+            this.label42.TabIndex = 234;
+            this.label42.Text = "mV";
+            // 
+            // label_vol_balance9
+            // 
+            this.label_vol_balance9.AutoSize = true;
+            this.label_vol_balance9.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance9.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance9.Location = new System.Drawing.Point(381, 394);
+            this.label_vol_balance9.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance9.Name = "label_vol_balance9";
+            this.label_vol_balance9.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance9.TabIndex = 235;
+            this.label_vol_balance9.Text = "◉";
+            // 
+            // label48
+            // 
+            this.label48.AutoSize = true;
+            this.label48.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label48.Location = new System.Drawing.Point(29, 429);
+            this.label48.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label48.Name = "label48";
+            this.label48.Size = new System.Drawing.Size(127, 30);
+            this.label48.TabIndex = 236;
+            this.label48.Text = "单体电压10";
+            // 
+            // label_vol_data10
+            // 
+            this.label_vol_data10.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data10.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data10.Location = new System.Drawing.Point(201, 429);
+            this.label_vol_data10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data10.Name = "label_vol_data10";
+            this.label_vol_data10.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data10.TabIndex = 237;
+            this.label_vol_data10.Text = "--";
+            // 
+            // label46
+            // 
+            this.label46.AutoSize = true;
+            this.label46.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label46.Location = new System.Drawing.Point(309, 429);
+            this.label46.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label46.Name = "label46";
+            this.label46.Size = new System.Drawing.Size(49, 30);
+            this.label46.TabIndex = 238;
+            this.label46.Text = "mV";
+            // 
+            // label_vol_balance10
+            // 
+            this.label_vol_balance10.AutoSize = true;
+            this.label_vol_balance10.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance10.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance10.Location = new System.Drawing.Point(381, 429);
+            this.label_vol_balance10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance10.Name = "label_vol_balance10";
+            this.label_vol_balance10.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance10.TabIndex = 239;
+            this.label_vol_balance10.Text = "◉";
+            // 
+            // label52
+            // 
+            this.label52.AutoSize = true;
+            this.label52.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label52.Location = new System.Drawing.Point(29, 463);
+            this.label52.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label52.Name = "label52";
+            this.label52.Size = new System.Drawing.Size(127, 30);
+            this.label52.TabIndex = 240;
+            this.label52.Text = "单体电压11";
+            // 
+            // label_vol_data11
+            // 
+            this.label_vol_data11.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data11.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data11.Location = new System.Drawing.Point(201, 463);
+            this.label_vol_data11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data11.Name = "label_vol_data11";
+            this.label_vol_data11.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data11.TabIndex = 241;
+            this.label_vol_data11.Text = "--";
+            // 
+            // label50
+            // 
+            this.label50.AutoSize = true;
+            this.label50.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label50.Location = new System.Drawing.Point(309, 463);
+            this.label50.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label50.Name = "label50";
+            this.label50.Size = new System.Drawing.Size(49, 30);
+            this.label50.TabIndex = 242;
+            this.label50.Text = "mV";
+            // 
+            // label_vol_balance11
+            // 
+            this.label_vol_balance11.AutoSize = true;
+            this.label_vol_balance11.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance11.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance11.Location = new System.Drawing.Point(381, 463);
+            this.label_vol_balance11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance11.Name = "label_vol_balance11";
+            this.label_vol_balance11.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance11.TabIndex = 243;
+            this.label_vol_balance11.Text = "◉";
+            // 
+            // label56
+            // 
+            this.label56.AutoSize = true;
+            this.label56.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label56.Location = new System.Drawing.Point(29, 497);
+            this.label56.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label56.Name = "label56";
+            this.label56.Size = new System.Drawing.Size(127, 30);
+            this.label56.TabIndex = 244;
+            this.label56.Text = "单体电压12";
+            // 
+            // label_vol_data12
+            // 
+            this.label_vol_data12.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data12.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data12.Location = new System.Drawing.Point(201, 497);
+            this.label_vol_data12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data12.Name = "label_vol_data12";
+            this.label_vol_data12.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data12.TabIndex = 245;
+            this.label_vol_data12.Text = "--";
+            // 
+            // label54
+            // 
+            this.label54.AutoSize = true;
+            this.label54.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label54.Location = new System.Drawing.Point(309, 497);
+            this.label54.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label54.Name = "label54";
+            this.label54.Size = new System.Drawing.Size(49, 30);
+            this.label54.TabIndex = 246;
+            this.label54.Text = "mV";
+            // 
+            // label_vol_balance12
+            // 
+            this.label_vol_balance12.AutoSize = true;
+            this.label_vol_balance12.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance12.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance12.Location = new System.Drawing.Point(381, 497);
+            this.label_vol_balance12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance12.Name = "label_vol_balance12";
+            this.label_vol_balance12.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance12.TabIndex = 247;
+            this.label_vol_balance12.Text = "◉";
+            // 
+            // label60
+            // 
+            this.label60.AutoSize = true;
+            this.label60.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label60.Location = new System.Drawing.Point(29, 532);
+            this.label60.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label60.Name = "label60";
+            this.label60.Size = new System.Drawing.Size(127, 30);
+            this.label60.TabIndex = 248;
+            this.label60.Text = "单体电压13";
+            // 
+            // label_vol_data13
+            // 
+            this.label_vol_data13.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data13.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data13.Location = new System.Drawing.Point(201, 532);
+            this.label_vol_data13.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data13.Name = "label_vol_data13";
+            this.label_vol_data13.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data13.TabIndex = 249;
+            this.label_vol_data13.Text = "--";
+            // 
+            // label58
+            // 
+            this.label58.AutoSize = true;
+            this.label58.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label58.Location = new System.Drawing.Point(309, 532);
+            this.label58.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label58.Name = "label58";
+            this.label58.Size = new System.Drawing.Size(49, 30);
+            this.label58.TabIndex = 250;
+            this.label58.Text = "mV";
+            // 
+            // label_vol_balance13
+            // 
+            this.label_vol_balance13.AutoSize = true;
+            this.label_vol_balance13.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance13.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance13.Location = new System.Drawing.Point(381, 532);
+            this.label_vol_balance13.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance13.Name = "label_vol_balance13";
+            this.label_vol_balance13.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance13.TabIndex = 251;
+            this.label_vol_balance13.Text = "◉";
+            // 
+            // label64
+            // 
+            this.label64.AutoSize = true;
+            this.label64.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label64.Location = new System.Drawing.Point(29, 566);
+            this.label64.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label64.Name = "label64";
+            this.label64.Size = new System.Drawing.Size(127, 30);
+            this.label64.TabIndex = 252;
+            this.label64.Text = "单体电压14";
+            // 
+            // label_vol_data14
+            // 
+            this.label_vol_data14.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data14.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data14.Location = new System.Drawing.Point(201, 566);
+            this.label_vol_data14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data14.Name = "label_vol_data14";
+            this.label_vol_data14.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data14.TabIndex = 253;
+            this.label_vol_data14.Text = "--";
+            // 
+            // label62
+            // 
+            this.label62.AutoSize = true;
+            this.label62.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label62.Location = new System.Drawing.Point(309, 566);
+            this.label62.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label62.Name = "label62";
+            this.label62.Size = new System.Drawing.Size(49, 30);
+            this.label62.TabIndex = 254;
+            this.label62.Text = "mV";
+            // 
+            // label_vol_balance14
+            // 
+            this.label_vol_balance14.AutoSize = true;
+            this.label_vol_balance14.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance14.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance14.Location = new System.Drawing.Point(381, 566);
+            this.label_vol_balance14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance14.Name = "label_vol_balance14";
+            this.label_vol_balance14.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance14.TabIndex = 255;
+            this.label_vol_balance14.Text = "◉";
+            // 
+            // label68
+            // 
+            this.label68.AutoSize = true;
+            this.label68.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label68.Location = new System.Drawing.Point(29, 600);
+            this.label68.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label68.Name = "label68";
+            this.label68.Size = new System.Drawing.Size(127, 30);
+            this.label68.TabIndex = 256;
+            this.label68.Text = "单体电压15";
+            // 
+            // label_vol_data15
+            // 
+            this.label_vol_data15.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data15.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data15.Location = new System.Drawing.Point(201, 600);
+            this.label_vol_data15.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data15.Name = "label_vol_data15";
+            this.label_vol_data15.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data15.TabIndex = 257;
+            this.label_vol_data15.Text = "--";
+            // 
+            // label66
+            // 
+            this.label66.AutoSize = true;
+            this.label66.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label66.Location = new System.Drawing.Point(309, 600);
+            this.label66.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label66.Name = "label66";
+            this.label66.Size = new System.Drawing.Size(49, 30);
+            this.label66.TabIndex = 258;
+            this.label66.Text = "mV";
+            // 
+            // label_vol_balance15
+            // 
+            this.label_vol_balance15.AutoSize = true;
+            this.label_vol_balance15.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance15.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance15.Location = new System.Drawing.Point(381, 600);
+            this.label_vol_balance15.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance15.Name = "label_vol_balance15";
+            this.label_vol_balance15.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance15.TabIndex = 259;
+            this.label_vol_balance15.Text = "◉";
+            // 
+            // label72
+            // 
+            this.label72.AutoSize = true;
+            this.label72.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label72.Location = new System.Drawing.Point(29, 634);
+            this.label72.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label72.Name = "label72";
+            this.label72.Size = new System.Drawing.Size(127, 30);
+            this.label72.TabIndex = 260;
+            this.label72.Text = "单体电压16";
+            // 
+            // label_vol_data16
+            // 
+            this.label_vol_data16.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data16.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data16.Location = new System.Drawing.Point(201, 634);
+            this.label_vol_data16.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data16.Name = "label_vol_data16";
+            this.label_vol_data16.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data16.TabIndex = 261;
+            this.label_vol_data16.Text = "--";
+            // 
+            // label70
+            // 
+            this.label70.AutoSize = true;
+            this.label70.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label70.Location = new System.Drawing.Point(309, 634);
+            this.label70.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label70.Name = "label70";
+            this.label70.Size = new System.Drawing.Size(49, 30);
+            this.label70.TabIndex = 262;
+            this.label70.Text = "mV";
+            // 
+            // label_vol_balance16
+            // 
+            this.label_vol_balance16.AutoSize = true;
+            this.label_vol_balance16.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance16.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance16.Location = new System.Drawing.Point(381, 634);
+            this.label_vol_balance16.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance16.Name = "label_vol_balance16";
+            this.label_vol_balance16.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance16.TabIndex = 263;
+            this.label_vol_balance16.Text = "◉";
+            // 
+            // label76
+            // 
+            this.label76.AutoSize = true;
+            this.label76.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label76.ForeColor = System.Drawing.Color.White;
+            this.label76.Location = new System.Drawing.Point(29, 669);
+            this.label76.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label76.Name = "label76";
+            this.label76.Size = new System.Drawing.Size(127, 30);
+            this.label76.TabIndex = 264;
+            this.label76.Text = "单体电压17";
+            // 
+            // label_vol_data17
+            // 
+            this.label_vol_data17.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data17.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data17.Location = new System.Drawing.Point(201, 669);
+            this.label_vol_data17.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data17.Name = "label_vol_data17";
+            this.label_vol_data17.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data17.TabIndex = 265;
+            this.label_vol_data17.Text = "--";
+            // 
+            // label74
+            // 
+            this.label74.AutoSize = true;
+            this.label74.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label74.Location = new System.Drawing.Point(309, 669);
+            this.label74.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label74.Name = "label74";
+            this.label74.Size = new System.Drawing.Size(49, 30);
+            this.label74.TabIndex = 266;
+            this.label74.Text = "mV";
+            // 
+            // label_vol_balance17
+            // 
+            this.label_vol_balance17.AutoSize = true;
+            this.label_vol_balance17.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance17.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance17.Location = new System.Drawing.Point(381, 669);
+            this.label_vol_balance17.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance17.Name = "label_vol_balance17";
+            this.label_vol_balance17.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance17.TabIndex = 267;
+            this.label_vol_balance17.Text = "◉";
+            // 
+            // label80
+            // 
+            this.label80.AutoSize = true;
+            this.label80.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label80.Location = new System.Drawing.Point(29, 703);
+            this.label80.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label80.Name = "label80";
+            this.label80.Size = new System.Drawing.Size(127, 30);
+            this.label80.TabIndex = 268;
+            this.label80.Text = "单体电压18";
+            // 
+            // label_vol_data18
+            // 
+            this.label_vol_data18.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data18.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data18.Location = new System.Drawing.Point(201, 703);
+            this.label_vol_data18.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data18.Name = "label_vol_data18";
+            this.label_vol_data18.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data18.TabIndex = 269;
+            this.label_vol_data18.Text = "--";
+            // 
+            // label78
+            // 
+            this.label78.AutoSize = true;
+            this.label78.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label78.Location = new System.Drawing.Point(309, 703);
+            this.label78.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label78.Name = "label78";
+            this.label78.Size = new System.Drawing.Size(49, 30);
+            this.label78.TabIndex = 270;
+            this.label78.Text = "mV";
+            // 
+            // label_vol_balance18
+            // 
+            this.label_vol_balance18.AutoSize = true;
+            this.label_vol_balance18.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance18.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance18.Location = new System.Drawing.Point(381, 703);
+            this.label_vol_balance18.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance18.Name = "label_vol_balance18";
+            this.label_vol_balance18.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance18.TabIndex = 271;
+            this.label_vol_balance18.Text = "◉";
+            // 
+            // label84
+            // 
+            this.label84.AutoSize = true;
+            this.label84.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label84.ForeColor = System.Drawing.Color.White;
+            this.label84.Location = new System.Drawing.Point(29, 737);
+            this.label84.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label84.Name = "label84";
+            this.label84.Size = new System.Drawing.Size(127, 30);
+            this.label84.TabIndex = 272;
+            this.label84.Text = "单体电压19";
+            // 
+            // label_vol_data19
+            // 
+            this.label_vol_data19.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data19.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data19.Location = new System.Drawing.Point(201, 737);
+            this.label_vol_data19.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data19.Name = "label_vol_data19";
+            this.label_vol_data19.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data19.TabIndex = 273;
+            this.label_vol_data19.Text = "--";
+            // 
+            // label82
+            // 
+            this.label82.AutoSize = true;
+            this.label82.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label82.Location = new System.Drawing.Point(309, 737);
+            this.label82.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label82.Name = "label82";
+            this.label82.Size = new System.Drawing.Size(49, 30);
+            this.label82.TabIndex = 274;
+            this.label82.Text = "mV";
+            // 
+            // label_vol_balance19
+            // 
+            this.label_vol_balance19.AutoSize = true;
+            this.label_vol_balance19.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance19.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance19.Location = new System.Drawing.Point(381, 737);
+            this.label_vol_balance19.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance19.Name = "label_vol_balance19";
+            this.label_vol_balance19.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance19.TabIndex = 275;
+            this.label_vol_balance19.Text = "◉";
+            // 
+            // label104
+            // 
+            this.label104.AutoSize = true;
+            this.label104.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label104.Location = new System.Drawing.Point(433, 261);
+            this.label104.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label104.Name = "label104";
+            this.label104.Size = new System.Drawing.Size(127, 30);
+            this.label104.TabIndex = 292;
+            this.label104.Text = "单体电压25";
+            // 
+            // label_vol_data25
+            // 
+            this.label_vol_data25.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data25.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data25.Location = new System.Drawing.Point(605, 261);
+            this.label_vol_data25.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data25.Name = "label_vol_data25";
+            this.label_vol_data25.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data25.TabIndex = 293;
+            this.label_vol_data25.Text = "--";
+            // 
+            // label102
+            // 
+            this.label102.AutoSize = true;
+            this.label102.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label102.Location = new System.Drawing.Point(713, 261);
+            this.label102.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label102.Name = "label102";
+            this.label102.Size = new System.Drawing.Size(49, 30);
+            this.label102.TabIndex = 294;
+            this.label102.Text = "mV";
+            // 
+            // label_vol_balance25
+            // 
+            this.label_vol_balance25.AutoSize = true;
+            this.label_vol_balance25.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance25.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance25.Location = new System.Drawing.Point(785, 261);
+            this.label_vol_balance25.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance25.Name = "label_vol_balance25";
+            this.label_vol_balance25.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance25.TabIndex = 295;
+            this.label_vol_balance25.Text = "◉";
+            // 
+            // label108
+            // 
+            this.label108.AutoSize = true;
+            this.label108.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label108.Location = new System.Drawing.Point(433, 296);
+            this.label108.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label108.Name = "label108";
+            this.label108.Size = new System.Drawing.Size(127, 30);
+            this.label108.TabIndex = 296;
+            this.label108.Text = "单体电压26";
+            // 
+            // label_vol_data26
+            // 
+            this.label_vol_data26.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data26.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data26.Location = new System.Drawing.Point(605, 296);
+            this.label_vol_data26.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data26.Name = "label_vol_data26";
+            this.label_vol_data26.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data26.TabIndex = 297;
+            this.label_vol_data26.Text = "--";
+            // 
+            // label106
+            // 
+            this.label106.AutoSize = true;
+            this.label106.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label106.Location = new System.Drawing.Point(713, 296);
+            this.label106.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label106.Name = "label106";
+            this.label106.Size = new System.Drawing.Size(49, 30);
+            this.label106.TabIndex = 298;
+            this.label106.Text = "mV";
+            // 
+            // label_vol_balance26
+            // 
+            this.label_vol_balance26.AutoSize = true;
+            this.label_vol_balance26.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance26.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance26.Location = new System.Drawing.Point(785, 296);
+            this.label_vol_balance26.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance26.Name = "label_vol_balance26";
+            this.label_vol_balance26.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance26.TabIndex = 299;
+            this.label_vol_balance26.Text = "◉";
+            // 
+            // label112
+            // 
+            this.label112.AutoSize = true;
+            this.label112.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label112.Location = new System.Drawing.Point(433, 330);
+            this.label112.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label112.Name = "label112";
+            this.label112.Size = new System.Drawing.Size(127, 30);
+            this.label112.TabIndex = 300;
+            this.label112.Text = "单体电压27";
+            // 
+            // label_vol_data27
+            // 
+            this.label_vol_data27.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data27.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data27.Location = new System.Drawing.Point(605, 330);
+            this.label_vol_data27.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data27.Name = "label_vol_data27";
+            this.label_vol_data27.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data27.TabIndex = 301;
+            this.label_vol_data27.Text = "--";
+            // 
+            // label110
+            // 
+            this.label110.AutoSize = true;
+            this.label110.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label110.Location = new System.Drawing.Point(713, 330);
+            this.label110.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label110.Name = "label110";
+            this.label110.Size = new System.Drawing.Size(49, 30);
+            this.label110.TabIndex = 302;
+            this.label110.Text = "mV";
+            // 
+            // label_vol_balance27
+            // 
+            this.label_vol_balance27.AutoSize = true;
+            this.label_vol_balance27.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance27.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance27.Location = new System.Drawing.Point(785, 330);
+            this.label_vol_balance27.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance27.Name = "label_vol_balance27";
+            this.label_vol_balance27.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance27.TabIndex = 303;
+            this.label_vol_balance27.Text = "◉";
+            // 
+            // label116
+            // 
+            this.label116.AutoSize = true;
+            this.label116.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label116.Location = new System.Drawing.Point(433, 364);
+            this.label116.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label116.Name = "label116";
+            this.label116.Size = new System.Drawing.Size(127, 30);
+            this.label116.TabIndex = 304;
+            this.label116.Text = "单体电压28";
+            // 
+            // label_vol_data28
+            // 
+            this.label_vol_data28.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data28.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data28.Location = new System.Drawing.Point(605, 364);
+            this.label_vol_data28.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data28.Name = "label_vol_data28";
+            this.label_vol_data28.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data28.TabIndex = 305;
+            this.label_vol_data28.Text = "--";
+            // 
+            // label114
+            // 
+            this.label114.AutoSize = true;
+            this.label114.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label114.Location = new System.Drawing.Point(713, 364);
+            this.label114.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label114.Name = "label114";
+            this.label114.Size = new System.Drawing.Size(49, 30);
+            this.label114.TabIndex = 306;
+            this.label114.Text = "mV";
+            // 
+            // label_vol_balance28
+            // 
+            this.label_vol_balance28.AutoSize = true;
+            this.label_vol_balance28.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance28.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance28.Location = new System.Drawing.Point(785, 364);
+            this.label_vol_balance28.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance28.Name = "label_vol_balance28";
+            this.label_vol_balance28.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance28.TabIndex = 307;
+            this.label_vol_balance28.Text = "◉";
+            // 
+            // label120
+            // 
+            this.label120.AutoSize = true;
+            this.label120.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label120.ForeColor = System.Drawing.Color.DeepSkyBlue;
+            this.label120.Location = new System.Drawing.Point(433, 399);
+            this.label120.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label120.Name = "label120";
+            this.label120.Size = new System.Drawing.Size(127, 30);
+            this.label120.TabIndex = 308;
+            this.label120.Text = "单体电压29";
+            // 
+            // label_vol_data29
+            // 
+            this.label_vol_data29.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data29.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data29.Location = new System.Drawing.Point(605, 399);
+            this.label_vol_data29.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data29.Name = "label_vol_data29";
+            this.label_vol_data29.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data29.TabIndex = 309;
+            this.label_vol_data29.Text = "--";
+            // 
+            // label118
+            // 
+            this.label118.AutoSize = true;
+            this.label118.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label118.Location = new System.Drawing.Point(713, 399);
+            this.label118.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label118.Name = "label118";
+            this.label118.Size = new System.Drawing.Size(49, 30);
+            this.label118.TabIndex = 310;
+            this.label118.Text = "mV";
+            // 
+            // label_vol_balance29
+            // 
+            this.label_vol_balance29.AutoSize = true;
+            this.label_vol_balance29.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance29.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance29.Location = new System.Drawing.Point(785, 399);
+            this.label_vol_balance29.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance29.Name = "label_vol_balance29";
+            this.label_vol_balance29.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance29.TabIndex = 311;
+            this.label_vol_balance29.Text = "◉";
+            // 
+            // label124
+            // 
+            this.label124.AutoSize = true;
+            this.label124.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label124.Location = new System.Drawing.Point(433, 433);
+            this.label124.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label124.Name = "label124";
+            this.label124.Size = new System.Drawing.Size(127, 30);
+            this.label124.TabIndex = 312;
+            this.label124.Text = "单体电压30";
+            // 
+            // label_vol_data30
+            // 
+            this.label_vol_data30.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data30.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data30.Location = new System.Drawing.Point(605, 433);
+            this.label_vol_data30.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data30.Name = "label_vol_data30";
+            this.label_vol_data30.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data30.TabIndex = 313;
+            this.label_vol_data30.Text = "--";
+            // 
+            // label122
+            // 
+            this.label122.AutoSize = true;
+            this.label122.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label122.Location = new System.Drawing.Point(713, 433);
+            this.label122.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label122.Name = "label122";
+            this.label122.Size = new System.Drawing.Size(49, 30);
+            this.label122.TabIndex = 314;
+            this.label122.Text = "mV";
+            // 
+            // label_vol_balance30
+            // 
+            this.label_vol_balance30.AutoSize = true;
+            this.label_vol_balance30.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance30.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance30.Location = new System.Drawing.Point(785, 433);
+            this.label_vol_balance30.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance30.Name = "label_vol_balance30";
+            this.label_vol_balance30.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance30.TabIndex = 315;
+            this.label_vol_balance30.Text = "◉";
+            // 
+            // label128
+            // 
+            this.label128.AutoSize = true;
+            this.label128.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label128.Location = new System.Drawing.Point(433, 467);
+            this.label128.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label128.Name = "label128";
+            this.label128.Size = new System.Drawing.Size(127, 30);
+            this.label128.TabIndex = 316;
+            this.label128.Text = "单体电压31";
+            // 
+            // label_vol_data31
+            // 
+            this.label_vol_data31.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data31.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data31.Location = new System.Drawing.Point(605, 467);
+            this.label_vol_data31.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data31.Name = "label_vol_data31";
+            this.label_vol_data31.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data31.TabIndex = 317;
+            this.label_vol_data31.Text = "--";
+            // 
+            // label126
+            // 
+            this.label126.AutoSize = true;
+            this.label126.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label126.Location = new System.Drawing.Point(713, 467);
+            this.label126.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label126.Name = "label126";
+            this.label126.Size = new System.Drawing.Size(49, 30);
+            this.label126.TabIndex = 318;
+            this.label126.Text = "mV";
+            // 
+            // label_vol_balance31
+            // 
+            this.label_vol_balance31.AutoSize = true;
+            this.label_vol_balance31.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance31.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance31.Location = new System.Drawing.Point(785, 467);
+            this.label_vol_balance31.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance31.Name = "label_vol_balance31";
+            this.label_vol_balance31.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance31.TabIndex = 319;
+            this.label_vol_balance31.Text = "◉";
+            // 
+            // label132
+            // 
+            this.label132.AutoSize = true;
+            this.label132.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label132.Location = new System.Drawing.Point(433, 502);
+            this.label132.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label132.Name = "label132";
+            this.label132.Size = new System.Drawing.Size(127, 30);
+            this.label132.TabIndex = 320;
+            this.label132.Text = "单体电压32";
+            // 
+            // label_vol_data32
+            // 
+            this.label_vol_data32.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data32.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data32.Location = new System.Drawing.Point(605, 502);
+            this.label_vol_data32.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data32.Name = "label_vol_data32";
+            this.label_vol_data32.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data32.TabIndex = 321;
+            this.label_vol_data32.Text = "--";
+            // 
+            // label130
+            // 
+            this.label130.AutoSize = true;
+            this.label130.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label130.Location = new System.Drawing.Point(713, 502);
+            this.label130.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label130.Name = "label130";
+            this.label130.Size = new System.Drawing.Size(49, 30);
+            this.label130.TabIndex = 322;
+            this.label130.Text = "mV";
+            // 
+            // label_vol_balance32
+            // 
+            this.label_vol_balance32.AutoSize = true;
+            this.label_vol_balance32.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance32.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance32.Location = new System.Drawing.Point(785, 502);
+            this.label_vol_balance32.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance32.Name = "label_vol_balance32";
+            this.label_vol_balance32.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance32.TabIndex = 323;
+            this.label_vol_balance32.Text = "◉";
+            // 
+            // label136
+            // 
+            this.label136.AutoSize = true;
+            this.label136.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label136.Location = new System.Drawing.Point(433, 536);
+            this.label136.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label136.Name = "label136";
+            this.label136.Size = new System.Drawing.Size(127, 30);
+            this.label136.TabIndex = 324;
+            this.label136.Text = "单体电压33";
+            // 
+            // label_vol_data33
+            // 
+            this.label_vol_data33.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data33.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data33.Location = new System.Drawing.Point(605, 536);
+            this.label_vol_data33.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data33.Name = "label_vol_data33";
+            this.label_vol_data33.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data33.TabIndex = 325;
+            this.label_vol_data33.Text = "--";
+            // 
+            // label134
+            // 
+            this.label134.AutoSize = true;
+            this.label134.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label134.Location = new System.Drawing.Point(713, 536);
+            this.label134.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label134.Name = "label134";
+            this.label134.Size = new System.Drawing.Size(49, 30);
+            this.label134.TabIndex = 326;
+            this.label134.Text = "mV";
+            // 
+            // label_vol_balance33
+            // 
+            this.label_vol_balance33.AutoSize = true;
+            this.label_vol_balance33.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance33.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance33.Location = new System.Drawing.Point(785, 536);
+            this.label_vol_balance33.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance33.Name = "label_vol_balance33";
+            this.label_vol_balance33.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance33.TabIndex = 327;
+            this.label_vol_balance33.Text = "◉";
+            // 
+            // label140
+            // 
+            this.label140.AutoSize = true;
+            this.label140.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label140.Location = new System.Drawing.Point(433, 570);
+            this.label140.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label140.Name = "label140";
+            this.label140.Size = new System.Drawing.Size(127, 30);
+            this.label140.TabIndex = 328;
+            this.label140.Text = "单体电压34";
+            // 
+            // label_vol_data34
+            // 
+            this.label_vol_data34.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data34.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data34.Location = new System.Drawing.Point(605, 570);
+            this.label_vol_data34.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data34.Name = "label_vol_data34";
+            this.label_vol_data34.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data34.TabIndex = 329;
+            this.label_vol_data34.Text = "--";
+            // 
+            // label138
+            // 
+            this.label138.AutoSize = true;
+            this.label138.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label138.Location = new System.Drawing.Point(713, 570);
+            this.label138.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label138.Name = "label138";
+            this.label138.Size = new System.Drawing.Size(49, 30);
+            this.label138.TabIndex = 330;
+            this.label138.Text = "mV";
+            // 
+            // label_vol_balance34
+            // 
+            this.label_vol_balance34.AutoSize = true;
+            this.label_vol_balance34.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance34.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance34.Location = new System.Drawing.Point(785, 570);
+            this.label_vol_balance34.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance34.Name = "label_vol_balance34";
+            this.label_vol_balance34.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance34.TabIndex = 331;
+            this.label_vol_balance34.Text = "◉";
+            // 
+            // label144
+            // 
+            this.label144.AutoSize = true;
+            this.label144.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label144.ForeColor = System.Drawing.Color.White;
+            this.label144.Location = new System.Drawing.Point(433, 605);
+            this.label144.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label144.Name = "label144";
+            this.label144.Size = new System.Drawing.Size(127, 30);
+            this.label144.TabIndex = 332;
+            this.label144.Text = "单体电压35";
+            // 
+            // label_vol_data35
+            // 
+            this.label_vol_data35.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data35.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data35.Location = new System.Drawing.Point(605, 605);
+            this.label_vol_data35.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data35.Name = "label_vol_data35";
+            this.label_vol_data35.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data35.TabIndex = 333;
+            this.label_vol_data35.Text = "--";
+            // 
+            // label142
+            // 
+            this.label142.AutoSize = true;
+            this.label142.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label142.Location = new System.Drawing.Point(713, 605);
+            this.label142.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label142.Name = "label142";
+            this.label142.Size = new System.Drawing.Size(49, 30);
+            this.label142.TabIndex = 334;
+            this.label142.Text = "mV";
+            // 
+            // label_vol_balance35
+            // 
+            this.label_vol_balance35.AutoSize = true;
+            this.label_vol_balance35.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance35.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance35.Location = new System.Drawing.Point(785, 605);
+            this.label_vol_balance35.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance35.Name = "label_vol_balance35";
+            this.label_vol_balance35.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance35.TabIndex = 335;
+            this.label_vol_balance35.Text = "◉";
+            // 
+            // label148
+            // 
+            this.label148.AutoSize = true;
+            this.label148.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label148.Location = new System.Drawing.Point(433, 639);
+            this.label148.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label148.Name = "label148";
+            this.label148.Size = new System.Drawing.Size(127, 30);
+            this.label148.TabIndex = 336;
+            this.label148.Text = "单体电压36";
+            // 
+            // label_vol_data36
+            // 
+            this.label_vol_data36.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data36.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data36.Location = new System.Drawing.Point(605, 639);
+            this.label_vol_data36.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data36.Name = "label_vol_data36";
+            this.label_vol_data36.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data36.TabIndex = 337;
+            this.label_vol_data36.Text = "--";
+            // 
+            // label146
+            // 
+            this.label146.AutoSize = true;
+            this.label146.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label146.Location = new System.Drawing.Point(713, 639);
+            this.label146.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label146.Name = "label146";
+            this.label146.Size = new System.Drawing.Size(49, 30);
+            this.label146.TabIndex = 338;
+            this.label146.Text = "mV";
+            // 
+            // label_vol_balance36
+            // 
+            this.label_vol_balance36.AutoSize = true;
+            this.label_vol_balance36.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance36.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance36.Location = new System.Drawing.Point(785, 639);
+            this.label_vol_balance36.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance36.Name = "label_vol_balance36";
+            this.label_vol_balance36.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance36.TabIndex = 339;
+            this.label_vol_balance36.Text = "◉";
+            // 
+            // label152
+            // 
+            this.label152.AutoSize = true;
+            this.label152.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label152.Location = new System.Drawing.Point(433, 673);
+            this.label152.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label152.Name = "label152";
+            this.label152.Size = new System.Drawing.Size(127, 30);
+            this.label152.TabIndex = 340;
+            this.label152.Text = "单体电压37";
+            // 
+            // label_vol_data37
+            // 
+            this.label_vol_data37.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data37.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data37.Location = new System.Drawing.Point(605, 673);
+            this.label_vol_data37.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data37.Name = "label_vol_data37";
+            this.label_vol_data37.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data37.TabIndex = 341;
+            this.label_vol_data37.Text = "--";
+            // 
+            // label150
+            // 
+            this.label150.AutoSize = true;
+            this.label150.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label150.Location = new System.Drawing.Point(713, 673);
+            this.label150.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label150.Name = "label150";
+            this.label150.Size = new System.Drawing.Size(49, 30);
+            this.label150.TabIndex = 342;
+            this.label150.Text = "mV";
+            // 
+            // label_vol_balance37
+            // 
+            this.label_vol_balance37.AutoSize = true;
+            this.label_vol_balance37.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance37.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance37.Location = new System.Drawing.Point(785, 673);
+            this.label_vol_balance37.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance37.Name = "label_vol_balance37";
+            this.label_vol_balance37.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance37.TabIndex = 343;
+            this.label_vol_balance37.Text = "◉";
+            // 
+            // label156
+            // 
+            this.label156.AutoSize = true;
+            this.label156.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label156.Location = new System.Drawing.Point(433, 708);
+            this.label156.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label156.Name = "label156";
+            this.label156.Size = new System.Drawing.Size(127, 30);
+            this.label156.TabIndex = 344;
+            this.label156.Text = "单体电压38";
+            // 
+            // label_vol_data38
+            // 
+            this.label_vol_data38.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data38.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data38.Location = new System.Drawing.Point(605, 708);
+            this.label_vol_data38.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data38.Name = "label_vol_data38";
+            this.label_vol_data38.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data38.TabIndex = 345;
+            this.label_vol_data38.Text = "--";
+            // 
+            // label154
+            // 
+            this.label154.AutoSize = true;
+            this.label154.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label154.Location = new System.Drawing.Point(713, 708);
+            this.label154.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label154.Name = "label154";
+            this.label154.Size = new System.Drawing.Size(49, 30);
+            this.label154.TabIndex = 346;
+            this.label154.Text = "mV";
+            // 
+            // label_vol_balance38
+            // 
+            this.label_vol_balance38.AutoSize = true;
+            this.label_vol_balance38.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance38.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance38.Location = new System.Drawing.Point(785, 708);
+            this.label_vol_balance38.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance38.Name = "label_vol_balance38";
+            this.label_vol_balance38.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance38.TabIndex = 347;
+            this.label_vol_balance38.Text = "◉";
+            // 
+            // label160
+            // 
+            this.label160.AutoSize = true;
+            this.label160.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label160.ForeColor = System.Drawing.Color.White;
+            this.label160.Location = new System.Drawing.Point(433, 742);
+            this.label160.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label160.Name = "label160";
+            this.label160.Size = new System.Drawing.Size(127, 30);
+            this.label160.TabIndex = 348;
+            this.label160.Text = "单体电压39";
+            // 
+            // label_vol_data39
+            // 
+            this.label_vol_data39.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data39.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data39.Location = new System.Drawing.Point(605, 742);
+            this.label_vol_data39.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data39.Name = "label_vol_data39";
+            this.label_vol_data39.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data39.TabIndex = 349;
+            this.label_vol_data39.Text = "--";
+            // 
+            // label158
+            // 
+            this.label158.AutoSize = true;
+            this.label158.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label158.Location = new System.Drawing.Point(713, 742);
+            this.label158.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label158.Name = "label158";
+            this.label158.Size = new System.Drawing.Size(49, 30);
+            this.label158.TabIndex = 350;
+            this.label158.Text = "mV";
+            // 
+            // label_vol_balance39
+            // 
+            this.label_vol_balance39.AutoSize = true;
+            this.label_vol_balance39.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance39.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance39.Location = new System.Drawing.Point(785, 742);
+            this.label_vol_balance39.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance39.Name = "label_vol_balance39";
+            this.label_vol_balance39.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance39.TabIndex = 351;
+            this.label_vol_balance39.Text = "◉";
+            // 
+            // label88
+            // 
+            this.label88.AutoSize = true;
+            this.label88.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label88.ForeColor = System.Drawing.Color.White;
+            this.label88.Location = new System.Drawing.Point(433, 90);
+            this.label88.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label88.Name = "label88";
+            this.label88.Size = new System.Drawing.Size(127, 30);
+            this.label88.TabIndex = 368;
+            this.label88.Text = "单体电压20";
+            // 
+            // label_vol_data20
+            // 
+            this.label_vol_data20.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data20.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data20.Location = new System.Drawing.Point(605, 90);
+            this.label_vol_data20.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data20.Name = "label_vol_data20";
+            this.label_vol_data20.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data20.TabIndex = 369;
+            this.label_vol_data20.Text = "--";
+            // 
+            // label86
+            // 
+            this.label86.AutoSize = true;
+            this.label86.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label86.ForeColor = System.Drawing.Color.White;
+            this.label86.Location = new System.Drawing.Point(713, 90);
+            this.label86.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label86.Name = "label86";
+            this.label86.Size = new System.Drawing.Size(49, 30);
+            this.label86.TabIndex = 370;
+            this.label86.Text = "mV";
+            // 
+            // label_vol_balance20
+            // 
+            this.label_vol_balance20.AutoSize = true;
+            this.label_vol_balance20.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance20.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance20.Location = new System.Drawing.Point(785, 90);
+            this.label_vol_balance20.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance20.Name = "label_vol_balance20";
+            this.label_vol_balance20.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance20.TabIndex = 371;
+            this.label_vol_balance20.Text = "◉";
+            // 
+            // label92
+            // 
+            this.label92.AutoSize = true;
+            this.label92.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label92.ForeColor = System.Drawing.Color.White;
+            this.label92.Location = new System.Drawing.Point(433, 124);
+            this.label92.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label92.Name = "label92";
+            this.label92.Size = new System.Drawing.Size(127, 30);
+            this.label92.TabIndex = 372;
+            this.label92.Text = "单体电压21";
+            // 
+            // label_vol_data21
+            // 
+            this.label_vol_data21.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data21.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data21.Location = new System.Drawing.Point(605, 124);
+            this.label_vol_data21.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data21.Name = "label_vol_data21";
+            this.label_vol_data21.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data21.TabIndex = 373;
+            this.label_vol_data21.Text = "--";
+            // 
+            // label90
+            // 
+            this.label90.AutoSize = true;
+            this.label90.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label90.ForeColor = System.Drawing.Color.White;
+            this.label90.Location = new System.Drawing.Point(713, 124);
+            this.label90.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label90.Name = "label90";
+            this.label90.Size = new System.Drawing.Size(49, 30);
+            this.label90.TabIndex = 374;
+            this.label90.Text = "mV";
+            // 
+            // label_vol_balance21
+            // 
+            this.label_vol_balance21.AutoSize = true;
+            this.label_vol_balance21.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance21.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance21.Location = new System.Drawing.Point(785, 124);
+            this.label_vol_balance21.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance21.Name = "label_vol_balance21";
+            this.label_vol_balance21.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance21.TabIndex = 375;
+            this.label_vol_balance21.Text = "◉";
+            // 
+            // label96
+            // 
+            this.label96.AutoSize = true;
+            this.label96.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label96.ForeColor = System.Drawing.Color.White;
+            this.label96.Location = new System.Drawing.Point(433, 158);
+            this.label96.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label96.Name = "label96";
+            this.label96.Size = new System.Drawing.Size(127, 30);
+            this.label96.TabIndex = 376;
+            this.label96.Text = "单体电压22";
+            // 
+            // label_vol_data22
+            // 
+            this.label_vol_data22.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data22.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data22.Location = new System.Drawing.Point(605, 158);
+            this.label_vol_data22.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data22.Name = "label_vol_data22";
+            this.label_vol_data22.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data22.TabIndex = 377;
+            this.label_vol_data22.Text = "--";
+            // 
+            // label94
+            // 
+            this.label94.AutoSize = true;
+            this.label94.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label94.ForeColor = System.Drawing.Color.White;
+            this.label94.Location = new System.Drawing.Point(713, 158);
+            this.label94.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label94.Name = "label94";
+            this.label94.Size = new System.Drawing.Size(49, 30);
+            this.label94.TabIndex = 378;
+            this.label94.Text = "mV";
+            // 
+            // label_vol_balance22
+            // 
+            this.label_vol_balance22.AutoSize = true;
+            this.label_vol_balance22.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance22.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance22.Location = new System.Drawing.Point(785, 158);
+            this.label_vol_balance22.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance22.Name = "label_vol_balance22";
+            this.label_vol_balance22.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance22.TabIndex = 379;
+            this.label_vol_balance22.Text = "◉";
+            // 
+            // label100
+            // 
+            this.label100.AutoSize = true;
+            this.label100.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label100.ForeColor = System.Drawing.Color.White;
+            this.label100.Location = new System.Drawing.Point(433, 193);
+            this.label100.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label100.Name = "label100";
+            this.label100.Size = new System.Drawing.Size(127, 30);
+            this.label100.TabIndex = 380;
+            this.label100.Text = "单体电压23";
+            // 
+            // label_vol_data23
+            // 
+            this.label_vol_data23.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data23.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data23.Location = new System.Drawing.Point(605, 193);
+            this.label_vol_data23.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data23.Name = "label_vol_data23";
+            this.label_vol_data23.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data23.TabIndex = 381;
+            this.label_vol_data23.Text = "--";
+            // 
+            // label98
+            // 
+            this.label98.AutoSize = true;
+            this.label98.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label98.ForeColor = System.Drawing.Color.White;
+            this.label98.Location = new System.Drawing.Point(713, 193);
+            this.label98.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label98.Name = "label98";
+            this.label98.Size = new System.Drawing.Size(49, 30);
+            this.label98.TabIndex = 382;
+            this.label98.Text = "mV";
+            // 
+            // label_vol_balance23
+            // 
+            this.label_vol_balance23.AutoSize = true;
+            this.label_vol_balance23.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label_vol_balance23.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance23.Location = new System.Drawing.Point(785, 193);
+            this.label_vol_balance23.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance23.Name = "label_vol_balance23";
+            this.label_vol_balance23.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance23.TabIndex = 383;
+            this.label_vol_balance23.Text = "◉";
+            // 
+            // label164
+            // 
+            this.label164.AutoSize = true;
+            this.label164.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label164.ForeColor = System.Drawing.Color.White;
+            this.label164.Location = new System.Drawing.Point(821, 85);
+            this.label164.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label164.Name = "label164";
+            this.label164.Size = new System.Drawing.Size(127, 30);
+            this.label164.TabIndex = 416;
+            this.label164.Text = "单体电压40";
+            // 
+            // label_vol_data40
+            // 
+            this.label_vol_data40.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data40.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data40.Location = new System.Drawing.Point(998, 85);
+            this.label_vol_data40.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data40.Name = "label_vol_data40";
+            this.label_vol_data40.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data40.TabIndex = 417;
+            this.label_vol_data40.Text = "--";
+            // 
+            // label162
+            // 
+            this.label162.AutoSize = true;
+            this.label162.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label162.ForeColor = System.Drawing.Color.White;
+            this.label162.Location = new System.Drawing.Point(1102, 85);
+            this.label162.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label162.Name = "label162";
+            this.label162.Size = new System.Drawing.Size(49, 30);
+            this.label162.TabIndex = 418;
+            this.label162.Text = "mV";
+            // 
+            // label_vol_balance40
+            // 
+            this.label_vol_balance40.AutoSize = true;
+            this.label_vol_balance40.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance40.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance40.Location = new System.Drawing.Point(1172, 85);
+            this.label_vol_balance40.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance40.Name = "label_vol_balance40";
+            this.label_vol_balance40.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance40.TabIndex = 419;
+            this.label_vol_balance40.Text = "◉";
+            // 
+            // label168
+            // 
+            this.label168.AutoSize = true;
+            this.label168.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label168.ForeColor = System.Drawing.Color.White;
+            this.label168.Location = new System.Drawing.Point(821, 121);
+            this.label168.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label168.Name = "label168";
+            this.label168.Size = new System.Drawing.Size(127, 30);
+            this.label168.TabIndex = 420;
+            this.label168.Text = "单体电压41";
+            // 
+            // label_vol_data41
+            // 
+            this.label_vol_data41.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data41.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data41.Location = new System.Drawing.Point(998, 120);
+            this.label_vol_data41.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data41.Name = "label_vol_data41";
+            this.label_vol_data41.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data41.TabIndex = 421;
+            this.label_vol_data41.Text = "--";
+            // 
+            // label166
+            // 
+            this.label166.AutoSize = true;
+            this.label166.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label166.ForeColor = System.Drawing.Color.White;
+            this.label166.Location = new System.Drawing.Point(1102, 120);
+            this.label166.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label166.Name = "label166";
+            this.label166.Size = new System.Drawing.Size(49, 30);
+            this.label166.TabIndex = 422;
+            this.label166.Text = "mV";
+            // 
+            // label_vol_balance41
+            // 
+            this.label_vol_balance41.AutoSize = true;
+            this.label_vol_balance41.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance41.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance41.Location = new System.Drawing.Point(1172, 120);
+            this.label_vol_balance41.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance41.Name = "label_vol_balance41";
+            this.label_vol_balance41.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance41.TabIndex = 423;
+            this.label_vol_balance41.Text = "◉";
+            // 
+            // label172
+            // 
+            this.label172.AutoSize = true;
+            this.label172.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label172.ForeColor = System.Drawing.Color.White;
+            this.label172.Location = new System.Drawing.Point(821, 158);
+            this.label172.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label172.Name = "label172";
+            this.label172.Size = new System.Drawing.Size(127, 30);
+            this.label172.TabIndex = 424;
+            this.label172.Text = "单体电压42";
+            // 
+            // label_vol_data42
+            // 
+            this.label_vol_data42.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data42.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data42.Location = new System.Drawing.Point(998, 154);
+            this.label_vol_data42.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data42.Name = "label_vol_data42";
+            this.label_vol_data42.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data42.TabIndex = 425;
+            this.label_vol_data42.Text = "--";
+            // 
+            // label170
+            // 
+            this.label170.AutoSize = true;
+            this.label170.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label170.ForeColor = System.Drawing.Color.White;
+            this.label170.Location = new System.Drawing.Point(1102, 154);
+            this.label170.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label170.Name = "label170";
+            this.label170.Size = new System.Drawing.Size(49, 30);
+            this.label170.TabIndex = 426;
+            this.label170.Text = "mV";
+            // 
+            // label_vol_balance42
+            // 
+            this.label_vol_balance42.AutoSize = true;
+            this.label_vol_balance42.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance42.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance42.Location = new System.Drawing.Point(1172, 154);
+            this.label_vol_balance42.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance42.Name = "label_vol_balance42";
+            this.label_vol_balance42.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance42.TabIndex = 427;
+            this.label_vol_balance42.Text = "◉";
+            // 
+            // label176
+            // 
+            this.label176.AutoSize = true;
+            this.label176.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label176.ForeColor = System.Drawing.Color.White;
+            this.label176.Location = new System.Drawing.Point(821, 194);
+            this.label176.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label176.Name = "label176";
+            this.label176.Size = new System.Drawing.Size(127, 30);
+            this.label176.TabIndex = 428;
+            this.label176.Text = "单体电压43";
+            // 
+            // label_vol_data43
+            // 
+            this.label_vol_data43.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data43.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data43.Location = new System.Drawing.Point(998, 188);
+            this.label_vol_data43.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data43.Name = "label_vol_data43";
+            this.label_vol_data43.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data43.TabIndex = 429;
+            this.label_vol_data43.Text = "--";
+            // 
+            // label174
+            // 
+            this.label174.AutoSize = true;
+            this.label174.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label174.ForeColor = System.Drawing.Color.White;
+            this.label174.Location = new System.Drawing.Point(1102, 188);
+            this.label174.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label174.Name = "label174";
+            this.label174.Size = new System.Drawing.Size(49, 30);
+            this.label174.TabIndex = 430;
+            this.label174.Text = "mV";
+            // 
+            // label_vol_balance43
+            // 
+            this.label_vol_balance43.AutoSize = true;
+            this.label_vol_balance43.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance43.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance43.Location = new System.Drawing.Point(1172, 188);
+            this.label_vol_balance43.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance43.Name = "label_vol_balance43";
+            this.label_vol_balance43.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance43.TabIndex = 431;
+            this.label_vol_balance43.Text = "◉";
+            // 
+            // label180
+            // 
+            this.label180.AutoSize = true;
+            this.label180.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label180.ForeColor = System.Drawing.Color.White;
+            this.label180.Location = new System.Drawing.Point(821, 230);
+            this.label180.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label180.Name = "label180";
+            this.label180.Size = new System.Drawing.Size(127, 30);
+            this.label180.TabIndex = 432;
+            this.label180.Text = "单体电压44";
+            // 
+            // label_vol_data44
+            // 
+            this.label_vol_data44.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data44.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data44.Location = new System.Drawing.Point(998, 223);
+            this.label_vol_data44.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data44.Name = "label_vol_data44";
+            this.label_vol_data44.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data44.TabIndex = 433;
+            this.label_vol_data44.Text = "--";
+            // 
+            // label178
+            // 
+            this.label178.AutoSize = true;
+            this.label178.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label178.ForeColor = System.Drawing.Color.White;
+            this.label178.Location = new System.Drawing.Point(1102, 223);
+            this.label178.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label178.Name = "label178";
+            this.label178.Size = new System.Drawing.Size(49, 30);
+            this.label178.TabIndex = 434;
+            this.label178.Text = "mV";
+            // 
+            // label_vol_balance44
+            // 
+            this.label_vol_balance44.AutoSize = true;
+            this.label_vol_balance44.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance44.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance44.Location = new System.Drawing.Point(1172, 223);
+            this.label_vol_balance44.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance44.Name = "label_vol_balance44";
+            this.label_vol_balance44.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance44.TabIndex = 435;
+            this.label_vol_balance44.Text = "◉";
+            // 
+            // label184
+            // 
+            this.label184.AutoSize = true;
+            this.label184.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label184.ForeColor = System.Drawing.Color.White;
+            this.label184.Location = new System.Drawing.Point(821, 266);
+            this.label184.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label184.Name = "label184";
+            this.label184.Size = new System.Drawing.Size(127, 30);
+            this.label184.TabIndex = 436;
+            this.label184.Text = "单体电压45";
+            // 
+            // label_vol_data45
+            // 
+            this.label_vol_data45.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data45.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data45.Location = new System.Drawing.Point(998, 257);
+            this.label_vol_data45.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data45.Name = "label_vol_data45";
+            this.label_vol_data45.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data45.TabIndex = 437;
+            this.label_vol_data45.Text = "--";
+            // 
+            // label182
+            // 
+            this.label182.AutoSize = true;
+            this.label182.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label182.ForeColor = System.Drawing.Color.White;
+            this.label182.Location = new System.Drawing.Point(1102, 257);
+            this.label182.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label182.Name = "label182";
+            this.label182.Size = new System.Drawing.Size(49, 30);
+            this.label182.TabIndex = 438;
+            this.label182.Text = "mV";
+            // 
+            // label_vol_balance45
+            // 
+            this.label_vol_balance45.AutoSize = true;
+            this.label_vol_balance45.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance45.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance45.Location = new System.Drawing.Point(1172, 257);
+            this.label_vol_balance45.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance45.Name = "label_vol_balance45";
+            this.label_vol_balance45.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance45.TabIndex = 439;
+            this.label_vol_balance45.Text = "◉";
+            // 
+            // label188
+            // 
+            this.label188.AutoSize = true;
+            this.label188.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label188.ForeColor = System.Drawing.Color.White;
+            this.label188.Location = new System.Drawing.Point(821, 302);
+            this.label188.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label188.Name = "label188";
+            this.label188.Size = new System.Drawing.Size(127, 30);
+            this.label188.TabIndex = 440;
+            this.label188.Text = "单体电压46";
+            // 
+            // label_vol_data46
+            // 
+            this.label_vol_data46.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data46.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data46.Location = new System.Drawing.Point(998, 291);
+            this.label_vol_data46.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data46.Name = "label_vol_data46";
+            this.label_vol_data46.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data46.TabIndex = 441;
+            this.label_vol_data46.Text = "--";
+            // 
+            // label186
+            // 
+            this.label186.AutoSize = true;
+            this.label186.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label186.ForeColor = System.Drawing.Color.White;
+            this.label186.Location = new System.Drawing.Point(1102, 291);
+            this.label186.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label186.Name = "label186";
+            this.label186.Size = new System.Drawing.Size(49, 30);
+            this.label186.TabIndex = 442;
+            this.label186.Text = "mV";
+            // 
+            // label_vol_balance46
+            // 
+            this.label_vol_balance46.AutoSize = true;
+            this.label_vol_balance46.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance46.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance46.Location = new System.Drawing.Point(1172, 291);
+            this.label_vol_balance46.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance46.Name = "label_vol_balance46";
+            this.label_vol_balance46.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance46.TabIndex = 443;
+            this.label_vol_balance46.Text = "◉";
+            // 
+            // label192
+            // 
+            this.label192.AutoSize = true;
+            this.label192.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label192.ForeColor = System.Drawing.Color.White;
+            this.label192.Location = new System.Drawing.Point(821, 338);
+            this.label192.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label192.Name = "label192";
+            this.label192.Size = new System.Drawing.Size(127, 30);
+            this.label192.TabIndex = 444;
+            this.label192.Text = "单体电压47";
+            // 
+            // label_vol_data47
+            // 
+            this.label_vol_data47.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data47.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data47.Location = new System.Drawing.Point(998, 326);
+            this.label_vol_data47.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data47.Name = "label_vol_data47";
+            this.label_vol_data47.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data47.TabIndex = 445;
+            this.label_vol_data47.Text = "--";
+            // 
+            // label190
+            // 
+            this.label190.AutoSize = true;
+            this.label190.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label190.ForeColor = System.Drawing.Color.White;
+            this.label190.Location = new System.Drawing.Point(1102, 326);
+            this.label190.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label190.Name = "label190";
+            this.label190.Size = new System.Drawing.Size(49, 30);
+            this.label190.TabIndex = 446;
+            this.label190.Text = "mV";
+            // 
+            // label_vol_balance47
+            // 
+            this.label_vol_balance47.AutoSize = true;
+            this.label_vol_balance47.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance47.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance47.Location = new System.Drawing.Point(1172, 326);
+            this.label_vol_balance47.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance47.Name = "label_vol_balance47";
+            this.label_vol_balance47.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance47.TabIndex = 447;
+            this.label_vol_balance47.Text = "◉";
+            // 
+            // label384
+            // 
+            this.label384.AutoSize = true;
+            this.label384.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label384.ForeColor = System.Drawing.Color.White;
+            this.label384.Location = new System.Drawing.Point(822, 374);
+            this.label384.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label384.Name = "label384";
+            this.label384.Size = new System.Drawing.Size(127, 30);
+            this.label384.TabIndex = 448;
+            this.label384.Text = "单体电压48";
+            // 
+            // label_vol_data48
+            // 
+            this.label_vol_data48.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data48.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data48.Location = new System.Drawing.Point(998, 360);
+            this.label_vol_data48.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data48.Name = "label_vol_data48";
+            this.label_vol_data48.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data48.TabIndex = 449;
+            this.label_vol_data48.Text = "--";
+            // 
+            // label382
+            // 
+            this.label382.AutoSize = true;
+            this.label382.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label382.Location = new System.Drawing.Point(1102, 360);
+            this.label382.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label382.Name = "label382";
+            this.label382.Size = new System.Drawing.Size(49, 30);
+            this.label382.TabIndex = 450;
+            this.label382.Text = "mV";
+            // 
+            // label_vol_balance48
+            // 
+            this.label_vol_balance48.AutoSize = true;
+            this.label_vol_balance48.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance48.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance48.Location = new System.Drawing.Point(1172, 360);
+            this.label_vol_balance48.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance48.Name = "label_vol_balance48";
+            this.label_vol_balance48.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance48.TabIndex = 451;
+            this.label_vol_balance48.Text = "◉";
+            // 
+            // label376
+            // 
+            this.label376.AutoSize = true;
+            this.label376.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label376.ForeColor = System.Drawing.Color.DeepSkyBlue;
+            this.label376.Location = new System.Drawing.Point(822, 407);
+            this.label376.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label376.Name = "label376";
+            this.label376.Size = new System.Drawing.Size(127, 30);
+            this.label376.TabIndex = 452;
+            this.label376.Text = "单体电压49";
+            // 
+            // label_vol_data49
+            // 
+            this.label_vol_data49.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data49.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data49.Location = new System.Drawing.Point(998, 394);
+            this.label_vol_data49.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data49.Name = "label_vol_data49";
+            this.label_vol_data49.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data49.TabIndex = 453;
+            this.label_vol_data49.Text = "--";
+            // 
+            // label374
+            // 
+            this.label374.AutoSize = true;
+            this.label374.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label374.Location = new System.Drawing.Point(1102, 394);
+            this.label374.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label374.Name = "label374";
+            this.label374.Size = new System.Drawing.Size(49, 30);
+            this.label374.TabIndex = 454;
+            this.label374.Text = "mV";
+            // 
+            // label_vol_balance49
+            // 
+            this.label_vol_balance49.AutoSize = true;
+            this.label_vol_balance49.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance49.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance49.Location = new System.Drawing.Point(1172, 394);
+            this.label_vol_balance49.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance49.Name = "label_vol_balance49";
+            this.label_vol_balance49.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance49.TabIndex = 455;
+            this.label_vol_balance49.Text = "◉";
+            // 
+            // label372
+            // 
+            this.label372.AutoSize = true;
+            this.label372.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label372.ForeColor = System.Drawing.Color.White;
+            this.label372.Location = new System.Drawing.Point(822, 441);
+            this.label372.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label372.Name = "label372";
+            this.label372.Size = new System.Drawing.Size(127, 30);
+            this.label372.TabIndex = 456;
+            this.label372.Text = "单体电压50";
+            // 
+            // label_vol_data50
+            // 
+            this.label_vol_data50.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data50.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data50.Location = new System.Drawing.Point(998, 429);
+            this.label_vol_data50.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data50.Name = "label_vol_data50";
+            this.label_vol_data50.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data50.TabIndex = 457;
+            this.label_vol_data50.Text = "--";
+            // 
+            // label370
+            // 
+            this.label370.AutoSize = true;
+            this.label370.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label370.Location = new System.Drawing.Point(1102, 429);
+            this.label370.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label370.Name = "label370";
+            this.label370.Size = new System.Drawing.Size(49, 30);
+            this.label370.TabIndex = 458;
+            this.label370.Text = "mV";
+            // 
+            // label_vol_balance50
+            // 
+            this.label_vol_balance50.AutoSize = true;
+            this.label_vol_balance50.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance50.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance50.Location = new System.Drawing.Point(1172, 429);
+            this.label_vol_balance50.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance50.Name = "label_vol_balance50";
+            this.label_vol_balance50.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance50.TabIndex = 459;
+            this.label_vol_balance50.Text = "◉";
+            // 
+            // label368
+            // 
+            this.label368.AutoSize = true;
+            this.label368.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label368.ForeColor = System.Drawing.Color.White;
+            this.label368.Location = new System.Drawing.Point(822, 474);
+            this.label368.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label368.Name = "label368";
+            this.label368.Size = new System.Drawing.Size(127, 30);
+            this.label368.TabIndex = 460;
+            this.label368.Text = "单体电压51";
+            // 
+            // label_vol_data51
+            // 
+            this.label_vol_data51.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data51.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data51.Location = new System.Drawing.Point(998, 463);
+            this.label_vol_data51.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data51.Name = "label_vol_data51";
+            this.label_vol_data51.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data51.TabIndex = 461;
+            this.label_vol_data51.Text = "--";
+            // 
+            // label366
+            // 
+            this.label366.AutoSize = true;
+            this.label366.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label366.Location = new System.Drawing.Point(1102, 463);
+            this.label366.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label366.Name = "label366";
+            this.label366.Size = new System.Drawing.Size(49, 30);
+            this.label366.TabIndex = 462;
+            this.label366.Text = "mV";
+            // 
+            // label_vol_balance51
+            // 
+            this.label_vol_balance51.AutoSize = true;
+            this.label_vol_balance51.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance51.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance51.Location = new System.Drawing.Point(1172, 463);
+            this.label_vol_balance51.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance51.Name = "label_vol_balance51";
+            this.label_vol_balance51.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance51.TabIndex = 463;
+            this.label_vol_balance51.Text = "◉";
+            // 
+            // label364
+            // 
+            this.label364.AutoSize = true;
+            this.label364.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label364.ForeColor = System.Drawing.Color.White;
+            this.label364.Location = new System.Drawing.Point(822, 508);
+            this.label364.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label364.Name = "label364";
+            this.label364.Size = new System.Drawing.Size(127, 30);
+            this.label364.TabIndex = 464;
+            this.label364.Text = "单体电压52";
+            // 
+            // label_vol_data52
+            // 
+            this.label_vol_data52.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data52.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data52.Location = new System.Drawing.Point(998, 497);
+            this.label_vol_data52.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data52.Name = "label_vol_data52";
+            this.label_vol_data52.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data52.TabIndex = 465;
+            this.label_vol_data52.Text = "--";
+            // 
+            // label362
+            // 
+            this.label362.AutoSize = true;
+            this.label362.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label362.Location = new System.Drawing.Point(1102, 497);
+            this.label362.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label362.Name = "label362";
+            this.label362.Size = new System.Drawing.Size(49, 30);
+            this.label362.TabIndex = 466;
+            this.label362.Text = "mV";
+            // 
+            // label_vol_balance52
+            // 
+            this.label_vol_balance52.AutoSize = true;
+            this.label_vol_balance52.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance52.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance52.Location = new System.Drawing.Point(1172, 497);
+            this.label_vol_balance52.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance52.Name = "label_vol_balance52";
+            this.label_vol_balance52.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance52.TabIndex = 467;
+            this.label_vol_balance52.Text = "◉";
+            // 
+            // label360
+            // 
+            this.label360.AutoSize = true;
+            this.label360.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label360.ForeColor = System.Drawing.Color.White;
+            this.label360.Location = new System.Drawing.Point(822, 541);
+            this.label360.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label360.Name = "label360";
+            this.label360.Size = new System.Drawing.Size(127, 30);
+            this.label360.TabIndex = 468;
+            this.label360.Text = "单体电压53";
+            // 
+            // label_vol_data53
+            // 
+            this.label_vol_data53.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data53.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data53.Location = new System.Drawing.Point(998, 532);
+            this.label_vol_data53.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data53.Name = "label_vol_data53";
+            this.label_vol_data53.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data53.TabIndex = 469;
+            this.label_vol_data53.Text = "--";
+            // 
+            // label358
+            // 
+            this.label358.AutoSize = true;
+            this.label358.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label358.Location = new System.Drawing.Point(1102, 532);
+            this.label358.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label358.Name = "label358";
+            this.label358.Size = new System.Drawing.Size(49, 30);
+            this.label358.TabIndex = 470;
+            this.label358.Text = "mV";
+            // 
+            // label_vol_balance53
+            // 
+            this.label_vol_balance53.AutoSize = true;
+            this.label_vol_balance53.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance53.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance53.Location = new System.Drawing.Point(1172, 532);
+            this.label_vol_balance53.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance53.Name = "label_vol_balance53";
+            this.label_vol_balance53.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance53.TabIndex = 471;
+            this.label_vol_balance53.Text = "◉";
+            // 
+            // label356
+            // 
+            this.label356.AutoSize = true;
+            this.label356.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label356.ForeColor = System.Drawing.Color.White;
+            this.label356.Location = new System.Drawing.Point(822, 575);
+            this.label356.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label356.Name = "label356";
+            this.label356.Size = new System.Drawing.Size(127, 30);
+            this.label356.TabIndex = 472;
+            this.label356.Text = "单体电压54";
+            // 
+            // label_vol_data54
+            // 
+            this.label_vol_data54.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data54.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data54.Location = new System.Drawing.Point(998, 566);
+            this.label_vol_data54.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data54.Name = "label_vol_data54";
+            this.label_vol_data54.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data54.TabIndex = 473;
+            this.label_vol_data54.Text = "--";
+            // 
+            // label354
+            // 
+            this.label354.AutoSize = true;
+            this.label354.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label354.Location = new System.Drawing.Point(1102, 566);
+            this.label354.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label354.Name = "label354";
+            this.label354.Size = new System.Drawing.Size(49, 30);
+            this.label354.TabIndex = 474;
+            this.label354.Text = "mV";
+            // 
+            // label_vol_balance54
+            // 
+            this.label_vol_balance54.AutoSize = true;
+            this.label_vol_balance54.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance54.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance54.Location = new System.Drawing.Point(1172, 566);
+            this.label_vol_balance54.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance54.Name = "label_vol_balance54";
+            this.label_vol_balance54.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance54.TabIndex = 475;
+            this.label_vol_balance54.Text = "◉";
+            // 
+            // label352
+            // 
+            this.label352.AutoSize = true;
+            this.label352.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label352.ForeColor = System.Drawing.Color.White;
+            this.label352.Location = new System.Drawing.Point(822, 608);
+            this.label352.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label352.Name = "label352";
+            this.label352.Size = new System.Drawing.Size(127, 30);
+            this.label352.TabIndex = 476;
+            this.label352.Text = "单体电压55";
+            // 
+            // label_vol_data55
+            // 
+            this.label_vol_data55.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data55.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data55.Location = new System.Drawing.Point(998, 600);
+            this.label_vol_data55.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data55.Name = "label_vol_data55";
+            this.label_vol_data55.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data55.TabIndex = 477;
+            this.label_vol_data55.Text = "--";
+            // 
+            // label350
+            // 
+            this.label350.AutoSize = true;
+            this.label350.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label350.Location = new System.Drawing.Point(1102, 600);
+            this.label350.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label350.Name = "label350";
+            this.label350.Size = new System.Drawing.Size(49, 30);
+            this.label350.TabIndex = 478;
+            this.label350.Text = "mV";
+            // 
+            // label_vol_balance55
+            // 
+            this.label_vol_balance55.AutoSize = true;
+            this.label_vol_balance55.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance55.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance55.Location = new System.Drawing.Point(1172, 600);
+            this.label_vol_balance55.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance55.Name = "label_vol_balance55";
+            this.label_vol_balance55.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance55.TabIndex = 479;
+            this.label_vol_balance55.Text = "◉";
+            // 
+            // label348
+            // 
+            this.label348.AutoSize = true;
+            this.label348.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label348.ForeColor = System.Drawing.Color.White;
+            this.label348.Location = new System.Drawing.Point(822, 642);
+            this.label348.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label348.Name = "label348";
+            this.label348.Size = new System.Drawing.Size(127, 30);
+            this.label348.TabIndex = 480;
+            this.label348.Text = "单体电压56";
+            // 
+            // label_vol_data56
+            // 
+            this.label_vol_data56.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data56.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data56.Location = new System.Drawing.Point(998, 634);
+            this.label_vol_data56.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data56.Name = "label_vol_data56";
+            this.label_vol_data56.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data56.TabIndex = 481;
+            this.label_vol_data56.Text = "--";
+            // 
+            // label346
+            // 
+            this.label346.AutoSize = true;
+            this.label346.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label346.Location = new System.Drawing.Point(1102, 634);
+            this.label346.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label346.Name = "label346";
+            this.label346.Size = new System.Drawing.Size(49, 30);
+            this.label346.TabIndex = 482;
+            this.label346.Text = "mV";
+            // 
+            // label_vol_balance56
+            // 
+            this.label_vol_balance56.AutoSize = true;
+            this.label_vol_balance56.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance56.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance56.Location = new System.Drawing.Point(1172, 634);
+            this.label_vol_balance56.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance56.Name = "label_vol_balance56";
+            this.label_vol_balance56.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance56.TabIndex = 483;
+            this.label_vol_balance56.Text = "◉";
+            // 
+            // label344
+            // 
+            this.label344.AutoSize = true;
+            this.label344.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label344.ForeColor = System.Drawing.Color.White;
+            this.label344.Location = new System.Drawing.Point(822, 675);
+            this.label344.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label344.Name = "label344";
+            this.label344.Size = new System.Drawing.Size(127, 30);
+            this.label344.TabIndex = 484;
+            this.label344.Text = "单体电压57";
+            // 
+            // label_vol_data57
+            // 
+            this.label_vol_data57.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data57.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data57.Location = new System.Drawing.Point(998, 669);
+            this.label_vol_data57.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data57.Name = "label_vol_data57";
+            this.label_vol_data57.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data57.TabIndex = 485;
+            this.label_vol_data57.Text = "--";
+            // 
+            // label342
+            // 
+            this.label342.AutoSize = true;
+            this.label342.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label342.Location = new System.Drawing.Point(1102, 669);
+            this.label342.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label342.Name = "label342";
+            this.label342.Size = new System.Drawing.Size(49, 30);
+            this.label342.TabIndex = 486;
+            this.label342.Text = "mV";
+            // 
+            // label_vol_balance57
+            // 
+            this.label_vol_balance57.AutoSize = true;
+            this.label_vol_balance57.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance57.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance57.Location = new System.Drawing.Point(1172, 669);
+            this.label_vol_balance57.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance57.Name = "label_vol_balance57";
+            this.label_vol_balance57.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance57.TabIndex = 487;
+            this.label_vol_balance57.Text = "◉";
+            // 
+            // label340
+            // 
+            this.label340.AutoSize = true;
+            this.label340.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label340.ForeColor = System.Drawing.Color.White;
+            this.label340.Location = new System.Drawing.Point(822, 708);
+            this.label340.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label340.Name = "label340";
+            this.label340.Size = new System.Drawing.Size(127, 30);
+            this.label340.TabIndex = 488;
+            this.label340.Text = "单体电压58";
+            // 
+            // label_vol_data58
+            // 
+            this.label_vol_data58.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data58.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data58.Location = new System.Drawing.Point(998, 703);
+            this.label_vol_data58.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data58.Name = "label_vol_data58";
+            this.label_vol_data58.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data58.TabIndex = 489;
+            this.label_vol_data58.Text = "--";
+            // 
+            // label338
+            // 
+            this.label338.AutoSize = true;
+            this.label338.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label338.Location = new System.Drawing.Point(1102, 703);
+            this.label338.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label338.Name = "label338";
+            this.label338.Size = new System.Drawing.Size(49, 30);
+            this.label338.TabIndex = 490;
+            this.label338.Text = "mV";
+            // 
+            // label_vol_balance58
+            // 
+            this.label_vol_balance58.AutoSize = true;
+            this.label_vol_balance58.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance58.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance58.Location = new System.Drawing.Point(1172, 703);
+            this.label_vol_balance58.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance58.Name = "label_vol_balance58";
+            this.label_vol_balance58.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance58.TabIndex = 491;
+            this.label_vol_balance58.Text = "◉";
+            // 
+            // label336
+            // 
+            this.label336.AutoSize = true;
+            this.label336.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label336.ForeColor = System.Drawing.Color.White;
+            this.label336.Location = new System.Drawing.Point(822, 742);
+            this.label336.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label336.Name = "label336";
+            this.label336.Size = new System.Drawing.Size(127, 30);
+            this.label336.TabIndex = 492;
+            this.label336.Text = "单体电压59";
+            // 
+            // label_vol_data59
+            // 
+            this.label_vol_data59.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_data59.ForeColor = System.Drawing.Color.White;
+            this.label_vol_data59.Location = new System.Drawing.Point(998, 737);
+            this.label_vol_data59.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_data59.Name = "label_vol_data59";
+            this.label_vol_data59.Size = new System.Drawing.Size(75, 31);
+            this.label_vol_data59.TabIndex = 493;
+            this.label_vol_data59.Text = "--";
+            // 
+            // label334
+            // 
+            this.label334.AutoSize = true;
+            this.label334.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label334.Location = new System.Drawing.Point(1102, 737);
+            this.label334.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label334.Name = "label334";
+            this.label334.Size = new System.Drawing.Size(49, 30);
+            this.label334.TabIndex = 494;
+            this.label334.Text = "mV";
+            // 
+            // label_vol_balance59
+            // 
+            this.label_vol_balance59.AutoSize = true;
+            this.label_vol_balance59.Font = new System.Drawing.Font("微软雅黑", 10.71429F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label_vol_balance59.ForeColor = System.Drawing.Color.White;
+            this.label_vol_balance59.Location = new System.Drawing.Point(1172, 737);
+            this.label_vol_balance59.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_vol_balance59.Name = "label_vol_balance59";
+            this.label_vol_balance59.Size = new System.Drawing.Size(32, 30);
+            this.label_vol_balance59.TabIndex = 495;
+            this.label_vol_balance59.Text = "◉";
+            // 
+            // label77
+            // 
+            this.label77.AutoSize = true;
+            this.label77.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label77.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label77.Location = new System.Drawing.Point(438, 26);
+            this.label77.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label77.Name = "label77";
+            this.label77.Size = new System.Drawing.Size(103, 43);
+            this.label77.TabIndex = 496;
+            this.label77.Text = "模组2";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label6.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label6.Location = new System.Drawing.Point(828, 26);
+            this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(103, 43);
+            this.label6.TabIndex = 496;
+            this.label6.Text = "模组3";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label2.Font = new System.Drawing.Font("微软雅黑", 15.85714F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label2.Location = new System.Drawing.Point(34, 26);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(103, 43);
+            this.label2.TabIndex = 496;
+            this.label2.Text = "模组1";
+            // 
+            // tabControl1
+            // 
+            this.tabControl1.Controls.Add(this.cell_vol0_47);
+            this.tabControl1.Controls.Add(this.cell_vol48_95);
+            this.tabControl1.Controls.Add(this.cell_vol96_143);
+            this.tabControl1.Controls.Add(this.tabPage1);
+            this.tabControl1.ItemSize = new System.Drawing.Size(150, 40);
+            this.tabControl1.Location = new System.Drawing.Point(4, 4);
+            this.tabControl1.Margin = new System.Windows.Forms.Padding(4);
+            this.tabControl1.Name = "tabControl1";
+            this.tabControl1.SelectedIndex = 0;
+            this.tabControl1.Size = new System.Drawing.Size(1221, 837);
+            this.tabControl1.TabIndex = 0;
             // 
             // Cell_Vol_2
             // 
@@ -7856,22 +7856,220 @@ namespace BMS_E_UpperComputer
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "Cell_Vol_2";
             this.Size = new System.Drawing.Size(1225, 845);
-            this.cell_vol48_95.ResumeLayout(false);
-            this.cell_vol48_95.PerformLayout();
-            this.tabControl1.ResumeLayout(false);
-            this.cell_vol0_47.ResumeLayout(false);
-            this.cell_vol0_47.PerformLayout();
-            this.cell_vol96_143.ResumeLayout(false);
-            this.cell_vol96_143.PerformLayout();
             this.tabPage1.ResumeLayout(false);
             this.tabPage1.PerformLayout();
+            this.cell_vol96_143.ResumeLayout(false);
+            this.cell_vol96_143.PerformLayout();
+            this.cell_vol48_95.ResumeLayout(false);
+            this.cell_vol48_95.PerformLayout();
+            this.cell_vol0_47.ResumeLayout(false);
+            this.cell_vol0_47.PerformLayout();
+            this.tabControl1.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
 
         #endregion
-        private System.Windows.Forms.Timer timer_vol;
+        public System.Windows.Forms.Timer timer_vol;
+        private System.Windows.Forms.TabPage tabPage1;
+        private System.Windows.Forms.Label label_vol_balance143;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label_vol_data143;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Label label_vol_balance142;
+        private System.Windows.Forms.Label label11;
+        private System.Windows.Forms.Label label_vol_data142;
+        private System.Windows.Forms.Label label15;
+        private System.Windows.Forms.Label label_vol_balance141;
+        private System.Windows.Forms.Label label19;
+        private System.Windows.Forms.Label label_vol_data141;
+        private System.Windows.Forms.Label label23;
+        private System.Windows.Forms.Label label_vol_balance140;
+        private System.Windows.Forms.Label label27;
+        private System.Windows.Forms.Label label_vol_data140;
+        private System.Windows.Forms.Label label31;
+        private System.Windows.Forms.TabPage cell_vol96_143;
+        private System.Windows.Forms.Label label21;
+        private System.Windows.Forms.Label label_vol_balance139;
+        private System.Windows.Forms.Label label35;
+        private System.Windows.Forms.Label label_vol_data139;
+        private System.Windows.Forms.Label label39;
+        private System.Windows.Forms.Label label_vol_balance138;
+        private System.Windows.Forms.Label label43;
+        private System.Windows.Forms.Label label_vol_data138;
+        private System.Windows.Forms.Label label47;
+        private System.Windows.Forms.Label label_vol_balance137;
+        private System.Windows.Forms.Label label51;
+        private System.Windows.Forms.Label label_vol_data137;
+        private System.Windows.Forms.Label label55;
+        private System.Windows.Forms.Label label_vol_balance136;
+        private System.Windows.Forms.Label label59;
+        private System.Windows.Forms.Label label_vol_data136;
+        private System.Windows.Forms.Label label63;
+        private System.Windows.Forms.Label label_vol_balance135;
+        private System.Windows.Forms.Label label67;
+        private System.Windows.Forms.Label label_vol_data135;
+        private System.Windows.Forms.Label label71;
+        private System.Windows.Forms.Label label_vol_balance134;
+        private System.Windows.Forms.Label label75;
+        private System.Windows.Forms.Label label_vol_data134;
+        private System.Windows.Forms.Label label79;
+        private System.Windows.Forms.Label label_vol_balance133;
+        private System.Windows.Forms.Label label83;
+        private System.Windows.Forms.Label label_vol_data133;
+        private System.Windows.Forms.Label label87;
+        private System.Windows.Forms.Label label_vol_balance132;
+        private System.Windows.Forms.Label label91;
+        private System.Windows.Forms.Label label_vol_data132;
+        private System.Windows.Forms.Label label95;
+        private System.Windows.Forms.Label label_vol_balance131;
+        private System.Windows.Forms.Label label99;
+        private System.Windows.Forms.Label label_vol_data131;
+        private System.Windows.Forms.Label label103;
+        private System.Windows.Forms.Label label_vol_balance130;
+        private System.Windows.Forms.Label label107;
+        private System.Windows.Forms.Label label_vol_data130;
+        private System.Windows.Forms.Label label111;
+        private System.Windows.Forms.Label label_vol_balance129;
+        private System.Windows.Forms.Label label115;
+        private System.Windows.Forms.Label label_vol_data129;
+        private System.Windows.Forms.Label label119;
+        private System.Windows.Forms.Label label_vol_balance128;
+        private System.Windows.Forms.Label label123;
+        private System.Windows.Forms.Label label_vol_data128;
+        private System.Windows.Forms.Label label127;
+        private System.Windows.Forms.Label label_vol_balance127;
+        private System.Windows.Forms.Label label131;
+        private System.Windows.Forms.Label label_vol_data127;
+        private System.Windows.Forms.Label label135;
+        private System.Windows.Forms.Label label_vol_balance126;
+        private System.Windows.Forms.Label label139;
+        private System.Windows.Forms.Label label_vol_data126;
+        private System.Windows.Forms.Label label143;
+        private System.Windows.Forms.Label label_vol_balance125;
+        private System.Windows.Forms.Label label147;
+        private System.Windows.Forms.Label label_vol_data125;
+        private System.Windows.Forms.Label label151;
+        private System.Windows.Forms.Label label_vol_balance124;
+        private System.Windows.Forms.Label label155;
+        private System.Windows.Forms.Label label_vol_data124;
+        private System.Windows.Forms.Label label159;
+        private System.Windows.Forms.Label label_vol_balance123;
+        private System.Windows.Forms.Label label163;
+        private System.Windows.Forms.Label label_vol_data123;
+        private System.Windows.Forms.Label label167;
+        private System.Windows.Forms.Label label_vol_balance122;
+        private System.Windows.Forms.Label label171;
+        private System.Windows.Forms.Label label_vol_data122;
+        private System.Windows.Forms.Label label175;
+        private System.Windows.Forms.Label label_vol_balance121;
+        private System.Windows.Forms.Label label179;
+        private System.Windows.Forms.Label label_vol_data121;
+        private System.Windows.Forms.Label label183;
+        private System.Windows.Forms.Label label_vol_balance120;
+        private System.Windows.Forms.Label label371;
+        private System.Windows.Forms.Label label_vol_data120;
+        private System.Windows.Forms.Label label375;
         public System.Windows.Forms.TabPage cell_vol48_95;
+        private System.Windows.Forms.Label label17;
+        private System.Windows.Forms.Label label13;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label label_vol_balance119;
+        private System.Windows.Forms.Label label187;
+        private System.Windows.Forms.Label label_vol_data119;
+        private System.Windows.Forms.Label label191;
+        private System.Windows.Forms.Label label_vol_balance118;
+        private System.Windows.Forms.Label label195;
+        private System.Windows.Forms.Label label_vol_data118;
+        private System.Windows.Forms.Label label199;
+        private System.Windows.Forms.Label label_vol_balance117;
+        private System.Windows.Forms.Label label203;
+        private System.Windows.Forms.Label label_vol_data117;
+        private System.Windows.Forms.Label label207;
+        private System.Windows.Forms.Label label_vol_balance116;
+        private System.Windows.Forms.Label label211;
+        private System.Windows.Forms.Label label_vol_data116;
+        private System.Windows.Forms.Label label215;
+        private System.Windows.Forms.Label label_vol_balance115;
+        private System.Windows.Forms.Label label219;
+        private System.Windows.Forms.Label label_vol_data115;
+        private System.Windows.Forms.Label label223;
+        private System.Windows.Forms.Label label_vol_balance114;
+        private System.Windows.Forms.Label label227;
+        private System.Windows.Forms.Label label_vol_data114;
+        private System.Windows.Forms.Label label231;
+        private System.Windows.Forms.Label label_vol_balance113;
+        private System.Windows.Forms.Label label235;
+        private System.Windows.Forms.Label label_vol_data113;
+        private System.Windows.Forms.Label label239;
+        private System.Windows.Forms.Label label_vol_balance112;
+        private System.Windows.Forms.Label label243;
+        private System.Windows.Forms.Label label_vol_data112;
+        private System.Windows.Forms.Label label247;
+        private System.Windows.Forms.Label label_vol_balance111;
+        private System.Windows.Forms.Label label251;
+        private System.Windows.Forms.Label label_vol_data111;
+        private System.Windows.Forms.Label label255;
+        private System.Windows.Forms.Label label_vol_balance110;
+        private System.Windows.Forms.Label label259;
+        private System.Windows.Forms.Label label_vol_data110;
+        private System.Windows.Forms.Label label263;
+        private System.Windows.Forms.Label label_vol_balance109;
+        private System.Windows.Forms.Label label267;
+        private System.Windows.Forms.Label label_vol_data109;
+        private System.Windows.Forms.Label label271;
+        private System.Windows.Forms.Label label_vol_balance108;
+        private System.Windows.Forms.Label label275;
+        private System.Windows.Forms.Label label_vol_data108;
+        private System.Windows.Forms.Label label279;
+        private System.Windows.Forms.Label label_vol_balance107;
+        private System.Windows.Forms.Label label283;
+        private System.Windows.Forms.Label label_vol_data107;
+        private System.Windows.Forms.Label label287;
+        private System.Windows.Forms.Label label_vol_balance106;
+        private System.Windows.Forms.Label label291;
+        private System.Windows.Forms.Label label_vol_data106;
+        private System.Windows.Forms.Label label295;
+        private System.Windows.Forms.Label label_vol_balance105;
+        private System.Windows.Forms.Label label299;
+        private System.Windows.Forms.Label label_vol_data105;
+        private System.Windows.Forms.Label label303;
+        private System.Windows.Forms.Label label_vol_balance104;
+        private System.Windows.Forms.Label label307;
+        private System.Windows.Forms.Label label_vol_data104;
+        private System.Windows.Forms.Label label311;
+        private System.Windows.Forms.Label label_vol_balance103;
+        private System.Windows.Forms.Label label315;
+        private System.Windows.Forms.Label label_vol_data103;
+        private System.Windows.Forms.Label label319;
+        private System.Windows.Forms.Label label_vol_balance102;
+        private System.Windows.Forms.Label label323;
+        private System.Windows.Forms.Label label_vol_data102;
+        private System.Windows.Forms.Label label327;
+        private System.Windows.Forms.Label label_vol_balance101;
+        private System.Windows.Forms.Label label331;
+        private System.Windows.Forms.Label label_vol_data101;
+        private System.Windows.Forms.Label label335;
+        private System.Windows.Forms.Label label_vol_balance100;
+        private System.Windows.Forms.Label label339;
+        private System.Windows.Forms.Label label_vol_data100;
+        private System.Windows.Forms.Label label343;
+        private System.Windows.Forms.Label label_vol_balance99;
+        private System.Windows.Forms.Label label347;
+        private System.Windows.Forms.Label label_vol_data99;
+        private System.Windows.Forms.Label label351;
+        private System.Windows.Forms.Label label_vol_balance98;
+        private System.Windows.Forms.Label label355;
+        private System.Windows.Forms.Label label_vol_data98;
+        private System.Windows.Forms.Label label359;
+        private System.Windows.Forms.Label label_vol_balance97;
+        private System.Windows.Forms.Label label363;
+        private System.Windows.Forms.Label label_vol_data97;
+        private System.Windows.Forms.Label label367;
+        private System.Windows.Forms.Label label_vol_balance96;
+        private System.Windows.Forms.Label label379;
+        public System.Windows.Forms.Label label_vol_data96;
+        private System.Windows.Forms.Label label383;
         private System.Windows.Forms.Label label_vol_balance95;
         private System.Windows.Forms.Label label194;
         private System.Windows.Forms.Label label_vol_data95;
@@ -8016,8 +8214,106 @@ namespace BMS_E_UpperComputer
         private System.Windows.Forms.Label label378;
         private System.Windows.Forms.Label label_vol_data72;
         private System.Windows.Forms.Label label380;
-        public System.Windows.Forms.TabControl tabControl1;
         private System.Windows.Forms.TabPage cell_vol0_47;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label77;
+        private System.Windows.Forms.Label label_vol_balance59;
+        private System.Windows.Forms.Label label334;
+        private System.Windows.Forms.Label label_vol_data59;
+        private System.Windows.Forms.Label label336;
+        private System.Windows.Forms.Label label_vol_balance58;
+        private System.Windows.Forms.Label label338;
+        private System.Windows.Forms.Label label_vol_data58;
+        private System.Windows.Forms.Label label340;
+        private System.Windows.Forms.Label label_vol_balance57;
+        private System.Windows.Forms.Label label342;
+        private System.Windows.Forms.Label label_vol_data57;
+        private System.Windows.Forms.Label label344;
+        private System.Windows.Forms.Label label_vol_balance56;
+        private System.Windows.Forms.Label label346;
+        private System.Windows.Forms.Label label_vol_data56;
+        private System.Windows.Forms.Label label348;
+        private System.Windows.Forms.Label label_vol_balance55;
+        private System.Windows.Forms.Label label350;
+        private System.Windows.Forms.Label label_vol_data55;
+        private System.Windows.Forms.Label label352;
+        private System.Windows.Forms.Label label_vol_balance54;
+        private System.Windows.Forms.Label label354;
+        private System.Windows.Forms.Label label_vol_data54;
+        private System.Windows.Forms.Label label356;
+        private System.Windows.Forms.Label label_vol_balance53;
+        private System.Windows.Forms.Label label358;
+        private System.Windows.Forms.Label label_vol_data53;
+        private System.Windows.Forms.Label label360;
+        private System.Windows.Forms.Label label_vol_balance52;
+        private System.Windows.Forms.Label label362;
+        private System.Windows.Forms.Label label_vol_data52;
+        private System.Windows.Forms.Label label364;
+        private System.Windows.Forms.Label label_vol_balance51;
+        private System.Windows.Forms.Label label366;
+        private System.Windows.Forms.Label label_vol_data51;
+        private System.Windows.Forms.Label label368;
+        private System.Windows.Forms.Label label_vol_balance50;
+        private System.Windows.Forms.Label label370;
+        private System.Windows.Forms.Label label_vol_data50;
+        private System.Windows.Forms.Label label372;
+        private System.Windows.Forms.Label label_vol_balance49;
+        private System.Windows.Forms.Label label374;
+        private System.Windows.Forms.Label label_vol_data49;
+        private System.Windows.Forms.Label label376;
+        private System.Windows.Forms.Label label_vol_balance48;
+        private System.Windows.Forms.Label label382;
+        private System.Windows.Forms.Label label_vol_data48;
+        private System.Windows.Forms.Label label384;
+        private System.Windows.Forms.Label label_vol_balance47;
+        private System.Windows.Forms.Label label190;
+        private System.Windows.Forms.Label label_vol_data47;
+        private System.Windows.Forms.Label label192;
+        private System.Windows.Forms.Label label_vol_balance46;
+        private System.Windows.Forms.Label label186;
+        private System.Windows.Forms.Label label_vol_data46;
+        private System.Windows.Forms.Label label188;
+        private System.Windows.Forms.Label label_vol_balance45;
+        private System.Windows.Forms.Label label182;
+        private System.Windows.Forms.Label label_vol_data45;
+        private System.Windows.Forms.Label label184;
+        private System.Windows.Forms.Label label_vol_balance44;
+        private System.Windows.Forms.Label label178;
+        private System.Windows.Forms.Label label_vol_data44;
+        private System.Windows.Forms.Label label180;
+        private System.Windows.Forms.Label label_vol_balance43;
+        private System.Windows.Forms.Label label174;
+        private System.Windows.Forms.Label label_vol_data43;
+        private System.Windows.Forms.Label label176;
+        private System.Windows.Forms.Label label_vol_balance42;
+        private System.Windows.Forms.Label label170;
+        private System.Windows.Forms.Label label_vol_data42;
+        private System.Windows.Forms.Label label172;
+        private System.Windows.Forms.Label label_vol_balance41;
+        private System.Windows.Forms.Label label166;
+        private System.Windows.Forms.Label label_vol_data41;
+        private System.Windows.Forms.Label label168;
+        private System.Windows.Forms.Label label_vol_balance40;
+        private System.Windows.Forms.Label label162;
+        private System.Windows.Forms.Label label_vol_data40;
+        private System.Windows.Forms.Label label164;
+        private System.Windows.Forms.Label label_vol_balance23;
+        private System.Windows.Forms.Label label98;
+        private System.Windows.Forms.Label label_vol_data23;
+        private System.Windows.Forms.Label label100;
+        private System.Windows.Forms.Label label_vol_balance22;
+        private System.Windows.Forms.Label label94;
+        private System.Windows.Forms.Label label_vol_data22;
+        private System.Windows.Forms.Label label96;
+        private System.Windows.Forms.Label label_vol_balance21;
+        private System.Windows.Forms.Label label90;
+        private System.Windows.Forms.Label label_vol_data21;
+        private System.Windows.Forms.Label label92;
+        private System.Windows.Forms.Label label_vol_balance20;
+        private System.Windows.Forms.Label label86;
+        private System.Windows.Forms.Label label_vol_data20;
+        private System.Windows.Forms.Label label88;
         private System.Windows.Forms.Label label_vol_balance39;
         private System.Windows.Forms.Label label158;
         private System.Windows.Forms.Label label_vol_data39;
@@ -8162,302 +8458,6 @@ namespace BMS_E_UpperComputer
         private System.Windows.Forms.Label label3;
         public System.Windows.Forms.Label label_vol_data0;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.TabPage cell_vol96_143;
-        private System.Windows.Forms.Label label_vol_balance139;
-        private System.Windows.Forms.Label label35;
-        private System.Windows.Forms.Label label_vol_data139;
-        private System.Windows.Forms.Label label39;
-        private System.Windows.Forms.Label label_vol_balance138;
-        private System.Windows.Forms.Label label43;
-        private System.Windows.Forms.Label label_vol_data138;
-        private System.Windows.Forms.Label label47;
-        private System.Windows.Forms.Label label_vol_balance137;
-        private System.Windows.Forms.Label label51;
-        private System.Windows.Forms.Label label_vol_data137;
-        private System.Windows.Forms.Label label55;
-        private System.Windows.Forms.Label label_vol_balance136;
-        private System.Windows.Forms.Label label59;
-        private System.Windows.Forms.Label label_vol_data136;
-        private System.Windows.Forms.Label label63;
-        private System.Windows.Forms.Label label_vol_balance135;
-        private System.Windows.Forms.Label label67;
-        private System.Windows.Forms.Label label_vol_data135;
-        private System.Windows.Forms.Label label71;
-        private System.Windows.Forms.Label label_vol_balance134;
-        private System.Windows.Forms.Label label75;
-        private System.Windows.Forms.Label label_vol_data134;
-        private System.Windows.Forms.Label label79;
-        private System.Windows.Forms.Label label_vol_balance133;
-        private System.Windows.Forms.Label label83;
-        private System.Windows.Forms.Label label_vol_data133;
-        private System.Windows.Forms.Label label87;
-        private System.Windows.Forms.Label label_vol_balance132;
-        private System.Windows.Forms.Label label91;
-        private System.Windows.Forms.Label label_vol_data132;
-        private System.Windows.Forms.Label label95;
-        private System.Windows.Forms.Label label_vol_balance131;
-        private System.Windows.Forms.Label label99;
-        private System.Windows.Forms.Label label_vol_data131;
-        private System.Windows.Forms.Label label103;
-        private System.Windows.Forms.Label label_vol_balance130;
-        private System.Windows.Forms.Label label107;
-        private System.Windows.Forms.Label label_vol_data130;
-        private System.Windows.Forms.Label label111;
-        private System.Windows.Forms.Label label_vol_balance129;
-        private System.Windows.Forms.Label label115;
-        private System.Windows.Forms.Label label_vol_data129;
-        private System.Windows.Forms.Label label119;
-        private System.Windows.Forms.Label label_vol_balance128;
-        private System.Windows.Forms.Label label123;
-        private System.Windows.Forms.Label label_vol_data128;
-        private System.Windows.Forms.Label label127;
-        private System.Windows.Forms.Label label_vol_balance127;
-        private System.Windows.Forms.Label label131;
-        private System.Windows.Forms.Label label_vol_data127;
-        private System.Windows.Forms.Label label135;
-        private System.Windows.Forms.Label label_vol_balance126;
-        private System.Windows.Forms.Label label139;
-        private System.Windows.Forms.Label label_vol_data126;
-        private System.Windows.Forms.Label label143;
-        private System.Windows.Forms.Label label_vol_balance125;
-        private System.Windows.Forms.Label label147;
-        private System.Windows.Forms.Label label_vol_data125;
-        private System.Windows.Forms.Label label151;
-        private System.Windows.Forms.Label label_vol_balance124;
-        private System.Windows.Forms.Label label155;
-        private System.Windows.Forms.Label label_vol_data124;
-        private System.Windows.Forms.Label label159;
-        private System.Windows.Forms.Label label_vol_balance123;
-        private System.Windows.Forms.Label label163;
-        private System.Windows.Forms.Label label_vol_data123;
-        private System.Windows.Forms.Label label167;
-        private System.Windows.Forms.Label label_vol_balance122;
-        private System.Windows.Forms.Label label171;
-        private System.Windows.Forms.Label label_vol_data122;
-        private System.Windows.Forms.Label label175;
-        private System.Windows.Forms.Label label_vol_balance121;
-        private System.Windows.Forms.Label label179;
-        private System.Windows.Forms.Label label_vol_data121;
-        private System.Windows.Forms.Label label183;
-        private System.Windows.Forms.Label label_vol_balance120;
-        private System.Windows.Forms.Label label371;
-        private System.Windows.Forms.Label label_vol_data120;
-        private System.Windows.Forms.Label label375;
-        private System.Windows.Forms.TabPage tabPage1;
-        private System.Windows.Forms.Label label_vol_balance23;
-        private System.Windows.Forms.Label label98;
-        private System.Windows.Forms.Label label_vol_data23;
-        private System.Windows.Forms.Label label100;
-        private System.Windows.Forms.Label label_vol_balance22;
-        private System.Windows.Forms.Label label94;
-        private System.Windows.Forms.Label label_vol_data22;
-        private System.Windows.Forms.Label label96;
-        private System.Windows.Forms.Label label_vol_balance21;
-        private System.Windows.Forms.Label label90;
-        private System.Windows.Forms.Label label_vol_data21;
-        private System.Windows.Forms.Label label92;
-        private System.Windows.Forms.Label label_vol_balance20;
-        private System.Windows.Forms.Label label86;
-        private System.Windows.Forms.Label label_vol_data20;
-        private System.Windows.Forms.Label label88;
-        private System.Windows.Forms.Label label_vol_balance59;
-        private System.Windows.Forms.Label label334;
-        private System.Windows.Forms.Label label_vol_data59;
-        private System.Windows.Forms.Label label336;
-        private System.Windows.Forms.Label label_vol_balance58;
-        private System.Windows.Forms.Label label338;
-        private System.Windows.Forms.Label label_vol_data58;
-        private System.Windows.Forms.Label label340;
-        private System.Windows.Forms.Label label_vol_balance57;
-        private System.Windows.Forms.Label label342;
-        private System.Windows.Forms.Label label_vol_data57;
-        private System.Windows.Forms.Label label344;
-        private System.Windows.Forms.Label label_vol_balance56;
-        private System.Windows.Forms.Label label346;
-        private System.Windows.Forms.Label label_vol_data56;
-        private System.Windows.Forms.Label label348;
-        private System.Windows.Forms.Label label_vol_balance55;
-        private System.Windows.Forms.Label label350;
-        private System.Windows.Forms.Label label_vol_data55;
-        private System.Windows.Forms.Label label352;
-        private System.Windows.Forms.Label label_vol_balance54;
-        private System.Windows.Forms.Label label354;
-        private System.Windows.Forms.Label label_vol_data54;
-        private System.Windows.Forms.Label label356;
-        private System.Windows.Forms.Label label_vol_balance53;
-        private System.Windows.Forms.Label label358;
-        private System.Windows.Forms.Label label_vol_data53;
-        private System.Windows.Forms.Label label360;
-        private System.Windows.Forms.Label label_vol_balance52;
-        private System.Windows.Forms.Label label362;
-        private System.Windows.Forms.Label label_vol_data52;
-        private System.Windows.Forms.Label label364;
-        private System.Windows.Forms.Label label_vol_balance51;
-        private System.Windows.Forms.Label label366;
-        private System.Windows.Forms.Label label_vol_data51;
-        private System.Windows.Forms.Label label368;
-        private System.Windows.Forms.Label label_vol_balance50;
-        private System.Windows.Forms.Label label370;
-        private System.Windows.Forms.Label label_vol_data50;
-        private System.Windows.Forms.Label label372;
-        private System.Windows.Forms.Label label_vol_balance49;
-        private System.Windows.Forms.Label label374;
-        private System.Windows.Forms.Label label_vol_data49;
-        private System.Windows.Forms.Label label376;
-        private System.Windows.Forms.Label label_vol_balance48;
-        private System.Windows.Forms.Label label382;
-        private System.Windows.Forms.Label label_vol_data48;
-        private System.Windows.Forms.Label label384;
-        private System.Windows.Forms.Label label_vol_balance47;
-        private System.Windows.Forms.Label label190;
-        private System.Windows.Forms.Label label_vol_data47;
-        private System.Windows.Forms.Label label192;
-        private System.Windows.Forms.Label label_vol_balance46;
-        private System.Windows.Forms.Label label186;
-        private System.Windows.Forms.Label label_vol_data46;
-        private System.Windows.Forms.Label label188;
-        private System.Windows.Forms.Label label_vol_balance45;
-        private System.Windows.Forms.Label label182;
-        private System.Windows.Forms.Label label_vol_data45;
-        private System.Windows.Forms.Label label184;
-        private System.Windows.Forms.Label label_vol_balance44;
-        private System.Windows.Forms.Label label178;
-        private System.Windows.Forms.Label label_vol_data44;
-        private System.Windows.Forms.Label label180;
-        private System.Windows.Forms.Label label_vol_balance43;
-        private System.Windows.Forms.Label label174;
-        private System.Windows.Forms.Label label_vol_data43;
-        private System.Windows.Forms.Label label176;
-        private System.Windows.Forms.Label label_vol_balance42;
-        private System.Windows.Forms.Label label170;
-        private System.Windows.Forms.Label label_vol_data42;
-        private System.Windows.Forms.Label label172;
-        private System.Windows.Forms.Label label_vol_balance41;
-        private System.Windows.Forms.Label label166;
-        private System.Windows.Forms.Label label_vol_data41;
-        private System.Windows.Forms.Label label168;
-        private System.Windows.Forms.Label label_vol_balance40;
-        private System.Windows.Forms.Label label162;
-        private System.Windows.Forms.Label label_vol_data40;
-        private System.Windows.Forms.Label label164;
-        private System.Windows.Forms.Label label_vol_balance99;
-        private System.Windows.Forms.Label label347;
-        private System.Windows.Forms.Label label_vol_data99;
-        private System.Windows.Forms.Label label351;
-        private System.Windows.Forms.Label label_vol_balance98;
-        private System.Windows.Forms.Label label355;
-        private System.Windows.Forms.Label label_vol_data98;
-        private System.Windows.Forms.Label label359;
-        private System.Windows.Forms.Label label_vol_balance97;
-        private System.Windows.Forms.Label label363;
-        private System.Windows.Forms.Label label_vol_data97;
-        private System.Windows.Forms.Label label367;
-        private System.Windows.Forms.Label label_vol_balance96;
-        private System.Windows.Forms.Label label379;
-        public System.Windows.Forms.Label label_vol_data96;
-        private System.Windows.Forms.Label label383;
-        private System.Windows.Forms.Label label_vol_balance119;
-        private System.Windows.Forms.Label label187;
-        private System.Windows.Forms.Label label_vol_data119;
-        private System.Windows.Forms.Label label191;
-        private System.Windows.Forms.Label label_vol_balance118;
-        private System.Windows.Forms.Label label195;
-        private System.Windows.Forms.Label label_vol_data118;
-        private System.Windows.Forms.Label label199;
-        private System.Windows.Forms.Label label_vol_balance117;
-        private System.Windows.Forms.Label label203;
-        private System.Windows.Forms.Label label_vol_data117;
-        private System.Windows.Forms.Label label207;
-        private System.Windows.Forms.Label label_vol_balance116;
-        private System.Windows.Forms.Label label211;
-        private System.Windows.Forms.Label label_vol_data116;
-        private System.Windows.Forms.Label label215;
-        private System.Windows.Forms.Label label_vol_balance115;
-        private System.Windows.Forms.Label label219;
-        private System.Windows.Forms.Label label_vol_data115;
-        private System.Windows.Forms.Label label223;
-        private System.Windows.Forms.Label label_vol_balance114;
-        private System.Windows.Forms.Label label227;
-        private System.Windows.Forms.Label label_vol_data114;
-        private System.Windows.Forms.Label label231;
-        private System.Windows.Forms.Label label_vol_balance113;
-        private System.Windows.Forms.Label label235;
-        private System.Windows.Forms.Label label_vol_data113;
-        private System.Windows.Forms.Label label239;
-        private System.Windows.Forms.Label label_vol_balance112;
-        private System.Windows.Forms.Label label243;
-        private System.Windows.Forms.Label label_vol_data112;
-        private System.Windows.Forms.Label label247;
-        private System.Windows.Forms.Label label_vol_balance111;
-        private System.Windows.Forms.Label label251;
-        private System.Windows.Forms.Label label_vol_data111;
-        private System.Windows.Forms.Label label255;
-        private System.Windows.Forms.Label label_vol_balance110;
-        private System.Windows.Forms.Label label259;
-        private System.Windows.Forms.Label label_vol_data110;
-        private System.Windows.Forms.Label label263;
-        private System.Windows.Forms.Label label_vol_balance109;
-        private System.Windows.Forms.Label label267;
-        private System.Windows.Forms.Label label_vol_data109;
-        private System.Windows.Forms.Label label271;
-        private System.Windows.Forms.Label label_vol_balance108;
-        private System.Windows.Forms.Label label275;
-        private System.Windows.Forms.Label label_vol_data108;
-        private System.Windows.Forms.Label label279;
-        private System.Windows.Forms.Label label_vol_balance107;
-        private System.Windows.Forms.Label label283;
-        private System.Windows.Forms.Label label_vol_data107;
-        private System.Windows.Forms.Label label287;
-        private System.Windows.Forms.Label label_vol_balance106;
-        private System.Windows.Forms.Label label291;
-        private System.Windows.Forms.Label label_vol_data106;
-        private System.Windows.Forms.Label label295;
-        private System.Windows.Forms.Label label_vol_balance105;
-        private System.Windows.Forms.Label label299;
-        private System.Windows.Forms.Label label_vol_data105;
-        private System.Windows.Forms.Label label303;
-        private System.Windows.Forms.Label label_vol_balance104;
-        private System.Windows.Forms.Label label307;
-        private System.Windows.Forms.Label label_vol_data104;
-        private System.Windows.Forms.Label label311;
-        private System.Windows.Forms.Label label_vol_balance103;
-        private System.Windows.Forms.Label label315;
-        private System.Windows.Forms.Label label_vol_data103;
-        private System.Windows.Forms.Label label319;
-        private System.Windows.Forms.Label label_vol_balance102;
-        private System.Windows.Forms.Label label323;
-        private System.Windows.Forms.Label label_vol_data102;
-        private System.Windows.Forms.Label label327;
-        private System.Windows.Forms.Label label_vol_balance101;
-        private System.Windows.Forms.Label label331;
-        private System.Windows.Forms.Label label_vol_data101;
-        private System.Windows.Forms.Label label335;
-        private System.Windows.Forms.Label label_vol_balance100;
-        private System.Windows.Forms.Label label339;
-        private System.Windows.Forms.Label label_vol_data100;
-        private System.Windows.Forms.Label label343;
-        private System.Windows.Forms.Label label_vol_balance143;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label_vol_data143;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label_vol_balance142;
-        private System.Windows.Forms.Label label11;
-        private System.Windows.Forms.Label label_vol_data142;
-        private System.Windows.Forms.Label label15;
-        private System.Windows.Forms.Label label_vol_balance141;
-        private System.Windows.Forms.Label label19;
-        private System.Windows.Forms.Label label_vol_data141;
-        private System.Windows.Forms.Label label23;
-        private System.Windows.Forms.Label label_vol_balance140;
-        private System.Windows.Forms.Label label27;
-        private System.Windows.Forms.Label label_vol_data140;
-        private System.Windows.Forms.Label label31;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label77;
-        private System.Windows.Forms.Label label17;
-        private System.Windows.Forms.Label label13;
-        private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label label21;
+        public System.Windows.Forms.TabControl tabControl1;
     }
 }

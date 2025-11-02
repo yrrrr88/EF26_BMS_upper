@@ -11,9 +11,9 @@ using System.Windows.Forms;
 
 namespace BMS_E_UpperComputer
 {
-    public partial class Charge_data : DevExpress.XtraEditors.XtraUserControl
+    public partial class Test_Socket : DevExpress.XtraEditors.XtraUserControl
     {
-        public Charge_data()
+        public Test_Socket()
         {
             InitializeComponent();
         }

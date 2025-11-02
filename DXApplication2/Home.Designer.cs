@@ -39,8 +39,8 @@ namespace BMS_E_UpperComputer
             this.simpleButton5 = new DevExpress.XtraEditors.SimpleButton();
             this.simpleButton6 = new DevExpress.XtraEditors.SimpleButton();
             this.label1 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.timer_home = new System.Windows.Forms.Timer(this.components);
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.groupControl1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -67,6 +67,8 @@ namespace BMS_E_UpperComputer
             // 
             // groupControl1
             // 
+            this.groupControl1.Appearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
+            this.groupControl1.Appearance.Options.UseBackColor = true;
             this.groupControl1.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
             this.groupControl1.Location = new System.Drawing.Point(15, 0);
             this.groupControl1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
@@ -174,6 +176,11 @@ namespace BMS_E_UpperComputer
             this.label1.TabIndex = 0;
             this.label1.Text = "label1";
             // 
+            // timer_home
+            // 
+            this.timer_home.Enabled = true;
+            this.timer_home.Tick += new System.EventHandler(this.timer_home_Tick);
+            // 
             // pictureBox1
             // 
             this.pictureBox1.Location = new System.Drawing.Point(15, 825);
@@ -183,11 +190,7 @@ namespace BMS_E_UpperComputer
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 7;
             this.pictureBox1.TabStop = false;
-            // 
-            // timer_home
-            // 
-            this.timer_home.Enabled = true;
-            this.timer_home.Tick += new System.EventHandler(this.timer_home_Tick);
+            this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
             // 
             // Home
             // 
@@ -233,7 +236,7 @@ namespace BMS_E_UpperComputer
         private System.Windows.Forms.Label label1;
         public DevExpress.XtraEditors.SimpleButton simpleButton1;
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.Timer timer_home;
+        public System.Windows.Forms.Timer timer_home;
     }
 }
 

@@ -112,7 +112,7 @@ namespace BMS_E_UpperComputer
                                 {
                                     //(*(pt + 4 * row + column)) = Convert.ToUInt16(textbox_charging_data[column, row].Text);
                                     *(pt+column) = Convert.ToUInt16(textbox_charging_data[column, row].Text);
-            }
+                                }
                                 catch (System.FormatException ex)
                                 {
                                     ;
@@ -120,9 +120,6 @@ namespace BMS_E_UpperComputer
 
                             }
                         }
-                        
-
-
                     }
                    
                 }

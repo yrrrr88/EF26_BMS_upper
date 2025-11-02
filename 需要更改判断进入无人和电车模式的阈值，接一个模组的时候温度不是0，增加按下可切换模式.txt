@@ -1,0 +1,244 @@
+错误	2025/10/17 11:36:37	DistributedCOM	10010	无
+错误	2025/10/17 11:36:33	Schannel	36871	无
+错误	2025/10/17 11:36:33	Schannel	36871	无
+错误	2025/10/17 11:34:42	Schannel	36871	无
+错误	2025/10/17 11:34:42	Schannel	36871	无
+错误	2025/10/17 11:34:41	Schannel	36871	无
+错误	2025/10/17 11:34:41	Schannel	36871	无
+错误	2025/10/17 11:34:41	Schannel	36871	无
+错误	2025/10/17 11:34:41	Schannel	36871	无
+错误	2025/10/17 11:34:37	DistributedCOM	10010	无
+错误	2025/10/17 11:32:36	DistributedCOM	10010	无
+信息	2025/10/17 11:32:09	Service Control Manager	7040	无
+信息	2025/10/17 11:32:04	Service Control Manager	7040	无
+信息	2025/10/17 11:31:40	Ntfs (Microsoft-Windows-Ntfs)	98	无
+信息	2025/10/17 11:31:25	Service Control Manager	7040	无
+信息	2025/10/17 11:31:21	WindowsUpdateClient	43	Windows 更新代理
+错误	2025/10/17 11:30:36	DistributedCOM	10010	无
+错误	2025/10/17 11:29:45	Schannel	36871	无
+错误	2025/10/17 11:29:45	Schannel	36871	无
+信息	2025/10/17 11:29:44	WindowsUpdateClient	44	Windows 更新代理
+错误	2025/10/17 11:29:35	TPM-WMI	1801	无
+错误	2025/10/17 11:28:44	Schannel	36871	无
+错误	2025/10/17 11:28:44	Schannel	36871	无
+错误	2025/10/17 11:28:42	Schannel	36871	无
+错误	2025/10/17 11:28:42	Schannel	36871	无
+警告	2025/10/17 11:28:41	DistributedCOM	10016	无
+警告	2025/10/17 11:28:41	DistributedCOM	10016	无
+警告	2025/10/17 11:28:41	DistributedCOM	10016	无
+警告	2025/10/17 11:28:41	DistributedCOM	10016	无
+错误	2025/10/17 11:28:36	DistributedCOM	10010	无
+信息	2025/10/17 11:27:10	Service Control Manager	7040	无
+信息	2025/10/17 11:26:45	Kernel-General	16	无
+错误	2025/10/17 11:26:44	Schannel	36871	无
+错误	2025/10/17 11:26:44	Schannel	36871	无
+错误	2025/10/17 11:26:40	Service Control Manager	7000	无
+错误	2025/10/17 11:26:40	Service Control Manager	7009	无
+信息	2025/10/17 11:26:40	Kernel-General	16	无
+错误	2025/10/17 11:26:36	DistributedCOM	10010	无
+错误	2025/10/17 11:25:48	Schannel	36871	无
+错误	2025/10/17 11:25:48	Schannel	36871	无
+信息	2025/10/17 11:25:44	Kernel-General	16	无
+信息	2025/10/17 11:25:44	Kernel-General	16	无
+信息	2025/10/17 11:25:38	Kernel-General	16	无
+信息	2025/10/17 11:25:38	Kernel-General	16	无
+警告	2025/10/17 11:25:23	DistributedCOM	10016	无
+错误	2025/10/17 11:25:23	Schannel	36871	无
+错误	2025/10/17 11:25:23	Schannel	36871	无
+信息	2025/10/17 11:25:14	Kernel-General	16	无
+信息	2025/10/17 11:25:12	Kernel-General	16	无
+信息	2025/10/17 11:25:12	Service Control Manager	7045	无
+错误	2025/10/17 11:25:01	Schannel	36871	无
+错误	2025/10/17 11:25:01	Schannel	36871	无
+错误	2025/10/17 11:24:50	Schannel	36871	无
+错误	2025/10/17 11:24:50	Schannel	36871	无
+信息	2025/10/17 11:24:49	Service Control Manager	7040	无
+错误	2025/10/17 11:24:49	Schannel	36871	无
+错误	2025/10/17 11:24:49	Schannel	36871	无
+错误	2025/10/17 11:24:49	Schannel	36871	无
+错误	2025/10/17 11:24:49	Schannel	36871	无
+信息	2025/10/17 11:24:47	TPM-WMI	1025	无
+错误	2025/10/17 11:24:46	Schannel	36871	无
+错误	2025/10/17 11:24:46	Schannel	36871	无
+信息	2025/10/17 11:24:46	TPM-WMI	1282	无
+错误	2025/10/17 11:24:45	Schannel	36871	无
+错误	2025/10/17 11:24:45	Schannel	36871	无
+错误	2025/10/17 11:24:45	Schannel	36871	无
+错误	2025/10/17 11:24:45	Schannel	36871	无
+错误	2025/10/17 11:24:45	Schannel	36871	无
+错误	2025/10/17 11:24:45	Schannel	36871	无
+信息	2025/10/17 11:24:45	Kernel-General	16	无
+信息	2025/10/17 11:24:44	Kernel-General	16	无
+信息	2025/10/17 11:24:44	Kernel-General	16	无
+信息	2025/10/17 11:24:44	Kernel-General	16	无
+信息	2025/10/17 11:24:41	UserModePowerService	51	(37)
+信息	2025/10/17 11:24:41	UserModePowerService	51	(37)
+信息	2025/10/17 11:24:41	UserModePowerService	12	(10)
+信息	2025/10/17 11:24:41	UserModePowerService	51	(37)
+信息	2025/10/17 11:24:41	UserModePowerService	51	(37)
+信息	2025/10/17 11:24:41	UserModePowerService	12	(10)
+信息	2025/10/17 11:24:39	TPM	18	无
+信息	2025/10/17 11:24:39	WLAN-AutoConfig	10001	无
+信息	2025/10/17 11:24:38	WLAN-AutoConfig	4000	无
+信息	2025/10/17 11:24:36	Winlogon	7001	(1101)
+信息	2025/10/17 11:24:36	TPM-WMI	1038	无
+信息	2025/10/17 11:24:36	TPM-WMI	1041	无
+信息	2025/10/17 11:24:35	UserModePowerService	12	(10)
+信息	2025/10/17 11:24:35	UserModePowerService	12	(10)
+信息	2025/10/17 11:24:35	HttpService	113	HTTP Configuration Property Trace Task
+信息	2025/10/17 11:24:35	HttpService	111	HTTP Configuration Property Trace Task
+错误	2025/10/17 11:24:35	Service Control Manager	7000	无
+错误	2025/10/17 11:24:35	Service Control Manager	7009	无
+信息	2025/10/17 11:24:34	Win32k (Win32k)	267	无
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	HttpService	112	HTTP Setup Trace Task
+信息	2025/10/17 11:24:34	Kernel-General	16	无
+信息	2025/10/17 11:24:35	RST Middleware	27	无
+信息	2025/10/17 11:24:34	FilterManager	6	无
+信息	2025/10/17 11:24:34	FilterManager	6	无
+信息	2025/10/17 11:24:34	FilterManager	6	无
+信息	2025/10/17 11:24:34	FilterManager	6	无
+信息	2025/10/17 11:24:34	FilterManager	1	无
+信息	2025/10/17 11:24:34	FilterManager	6	无
+信息	2025/10/17 11:24:34	FilterManager	6	无
+信息	2025/10/17 11:24:34	FilterManager	6	无
+信息	2025/10/17 11:24:34	FilterManager	6	无
+信息	2025/10/17 11:24:34	DHCPv6-Client	51046	Service State Event
+信息	2025/10/17 11:24:34	Dhcp-Client	50036	服务状态事件
+信息	2025/10/17 11:24:34	Dhcp-Client	50103	服务状态事件
+信息	2025/10/17 11:24:34	Dhcp-Client	50036	服务状态事件
+信息	2025/10/17 11:24:34	Directory-Services-SAM	16983	无
+信息	2025/10/17 11:24:34	Directory-Services-SAM	16977	无
+信息	2025/10/17 11:24:34	Directory-Services-SAM	16962	无
+错误	2025/10/17 11:24:34	BugCheck	1001	无
+信息	2025/10/17 11:24:34	LSA (LsaSrv)	6156	无
+信息	2025/10/17 11:24:34	Wininit	12	无
+信息	2025/10/17 11:24:34	Wininit	14	无
+信息	2025/10/17 11:24:33	Wininit	23	无
+信息	2025/10/17 11:24:33	Wininit	25	无
+信息	2025/10/17 11:24:33	Wininit	24	无
+信息	2025/10/17 11:24:33	Wininit	19	无
+信息	2025/10/17 11:24:28	OED	28	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	28	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	28	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	Netwtw14	7010	无
+信息	2025/10/17 11:24:28	Netwtw14	7012	无
+信息	2025/10/17 11:24:28	Netwtw14	7002	无
+信息	2025/10/17 11:24:28	Netwtw14	7005	无
+信息	2025/10/17 11:24:28	Netwtw14	7006	无
+信息	2025/10/17 11:24:28	MEIx64	2	无
+信息	2025/10/17 11:24:28	Netwtw14	7027	无
+信息	2025/10/17 11:24:28	OED	28	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	29	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	28	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	29	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	28	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	29	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	28	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	29	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	Netwtw14	7029	无
+信息	2025/10/17 11:24:28	OED	28	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	OED	29	This task logs error codes to system event log.
+信息	2025/10/17 11:24:28	Netwtw14	7036	无
+信息	2025/10/17 11:24:28	Kernel-General	24	(11)
+信息	2025/10/17 11:24:27	Ntfs (Microsoft-Windows-Ntfs)	98	无
+信息	2025/10/17 11:24:27	Ntfs (Microsoft-Windows-Ntfs)	98	无
+信息	2025/10/17 11:24:27	Ntfs (Microsoft-Windows-Ntfs)	98	无
+信息	2025/10/17 11:24:27	Kernel-Power	521	(220)
+信息	2025/10/17 11:24:27	Kernel-Power	521	(220)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+信息	2025/10/17 11:24:27	Kernel-Processor-Power (Microsoft-Windows-Kernel-Processor-Power)	55	(47)
+警告	2025/10/17 11:24:27	Kernel-PnP	219	(212)
+信息	2025/10/17 11:24:27	DriverFrameworks-UserMode	10118	Startup of the UMDF reflector
+关键	2025/10/17 11:24:26	Kernel-Power	41	(63)
+信息	2025/10/17 11:24:26	Kernel-Power	125	(86)
+信息	2025/10/17 11:24:21	FilterManager	6	无
+信息	2025/10/17 11:24:21	FilterManager	6	无
+信息	2025/10/17 11:24:21	FilterManager	6	无
+信息	2025/10/17 11:24:21	FilterManager	6	无
+错误	2025/10/17 11:24:20	volmgr	162	无
+错误	2025/10/17 11:24:20	volmgr	161	无
+信息	2025/10/17 11:24:20	Ntfs (Microsoft-Windows-Ntfs)	98	无
+信息	2025/10/17 11:24:19	Ntfs (Microsoft-Windows-Ntfs)	98	无
+信息	2025/10/17 11:24:19	Ntfs (Microsoft-Windows-Ntfs)	98	无
+信息	2025/10/17 11:24:19	Ntfs (Microsoft-Windows-Ntfs)	98	无
+信息	2025/10/17 11:24:19	FilterManager	6	无
+信息	2025/10/17 11:24:19	FilterManager	6	无
+信息	2025/10/17 11:24:19	HAL	16	无
+信息	2025/10/17 11:24:34	EventLog	6013	无
+信息	2025/10/17 11:24:34	EventLog	6005	无
+信息	2025/10/17 11:24:34	EventLog	6009	无
+信息	2025/10/17 11:24:19	Kernel-General	20	(6)
+信息	2025/10/17 11:24:19	Kernel-Boot	30	(21)
+信息	2025/10/17 11:24:19	Kernel-Boot	27	(33)
+信息	2025/10/17 11:24:19	Kernel-Boot	25	(32)
+信息	2025/10/17 11:24:19	Kernel-Boot	238	(101)
+信息	2025/10/17 11:24:19	Kernel-Boot	247	(99)
+信息	2025/10/17 11:24:19	Kernel-Boot	20	(31)
+信息	2025/10/17 11:24:19	Kernel-Boot	32	(58)
+信息	2025/10/17 11:24:19	Kernel-Boot	18	(57)
+信息	2025/10/17 11:24:19	Kernel-Boot	153	(62)
+信息	2025/10/17 11:24:19	Kernel-General	25	(12)
+信息	2025/10/17 11:24:19	Kernel-General	12	(1)
+信息	2025/10/17 0:18:40	Dhcp-Client	50037	服务状态事件
+信息	2025/10/17 0:18:40	Dhcp-Client	50106	服务状态事件
+信息	2025/10/17 0:18:40	DHCPv6-Client	51057	Service State Event
+信息	2025/10/17 0:18:40	DHCPv6-Client	51047	Service State Event
+信息	2025/10/17 0:18:40	Dhcp-Client	50105	服务状态事件
+信息	2025/10/17 0:18:40	Dhcp-Client	50104	服务状态事件
+信息	2025/10/17 0:18:40	EventLog	6006	无
+信息	2025/10/17 0:18:40	Winlogon	7002	(1102)
+信息	2025/10/17 0:18:39	User32	1074	无
+错误	2025/10/17 0:18:32	Schannel	36871	无
+错误	2025/10/17 0:18:32	Schannel	36871	无
+错误	2025/10/17 0:18:25	Schannel	36871	无
+错误	2025/10/17 0:18:25	Schannel	36871	无
+错误	2025/10/17 0:18:24	Schannel	36871	无
+错误	2025/10/17 0:18:24	Schannel	36871	无
+错误	2025/10/17 0:18:21	Schannel	36871	无
+错误	2025/10/17 0:18:21	Schannel	36871	无
+错误	2025/10/17 0:18:20	Schannel	36871	无
+错误	2025/10/17 0:18:20	Schannel	36871	无
+错误	2025/10/17 0:18:20	Schannel	36871	无
+错误	2025/10/17 0:18:20	Schannel	36871	无
+错误	2025/10/17 0:18:16	Schannel	36871	无
+错误	2025/10/17 0:18:16	Schannel	36871	无
+信息	2025/10/17 0:18:16	UserModePowerService	51	(37)
+信息	2025/10/17 0:18:16	UserModePowerService	51	(37)
+错误	2025/10/17 0:18:15	Schannel	36871	无
+错误	2025/10/17 0:18:15	Schannel	36871	无
+信息	2025/10/17 0:18:15	UserModePowerService	12	(10)
+错误	2025/10/17 0:18:15	Schannel	36871	无
+错误	2025/10/17 0:18:15	Schannel	36871	无
+错误	2025/10/17 0:18:15	Schannel	36871	无
+错误	2025/10/17 0:18:15	Schannel	36871	无

@@ -233,17 +233,29 @@
     <Compile Include="realy_charge.Designer.cs">
       <DependentUpon>realy_charge.cs</DependentUpon>
     </Compile>
+    <Compile Include="TEST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TEST.Designer.cs">
+      <DependentUpon>TEST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Test_Control.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Test_Control.Designer.cs">
+      <DependentUpon>Test_Control.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Test_Socket.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Test_Socket.Designer.cs">
+      <DependentUpon>Test_Socket.cs</DependentUpon>
+    </Compile>
     <Compile Include="Threshold_Value1.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Threshold_Value1.Designer.cs">
       <DependentUpon>Threshold_Value1.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Charge_data.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Charge_data.Designer.cs">
-      <DependentUpon>Charge_data.cs</DependentUpon>
     </Compile>
     <EmbeddedResource Include="BMS_STATE.resx">
       <DependentUpon>BMS_STATE.cs</DependentUpon>
@@ -260,13 +272,10 @@
     <EmbeddedResource Include="Cell_Vol_2.resx">
       <DependentUpon>Cell_Vol_2.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Charge_data.resx">
-      <DependentUpon>Charge_data.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Home.resx">
       <DependentUpon>Home.cs</DependentUpon>
     </EmbeddedResource>
-    <None Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\licenses.licx" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <SubType>Designer</SubType>
@@ -277,6 +286,15 @@
     </EmbeddedResource>
     <EmbeddedResource Include="realy_charge.resx">
       <DependentUpon>realy_charge.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TEST.resx">
+      <DependentUpon>TEST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Test_Control.resx">
+      <DependentUpon>Test_Control.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Test_Socket.resx">
+      <DependentUpon>Test_Socket.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Threshold_Value1.resx">
       <DependentUpon>Threshold_Value1.cs</DependentUpon>

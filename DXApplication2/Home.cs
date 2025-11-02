@@ -10,11 +10,14 @@ using System.Reflection;
 using System.Threading.Tasks;
 using System.Threading;
 using DevExpress.XtraRichEdit.Import.Html;
+using DevExpress.TreeMap.Native;
+using DevExpress.XtraEditors;
 
 namespace BMS_E_UpperComputer
 {
     public partial class Home : DevExpress.XtraEditors.XtraForm
     {
+        public TEST test;
         public static CAN win1 = new CAN();
         public static BMS_STATE win2 = new BMS_STATE();
         public static realy_charge win3 = new realy_charge();
@@ -23,11 +26,12 @@ namespace BMS_E_UpperComputer
         public static Cell_Tem_1 win6 = new Cell_Tem_1();
         public static Cell_Tem_2 win7 = new Cell_Tem_2();
         public static Threshold_Value1 win8 = new Threshold_Value1();
+        public static int test_model_select = 0;
         public int select = 1;
 
-        private void Home_Load(object sender, EventArgs e)
+        public void Home_Load(object sender, EventArgs e)
         {
-            buttton_color_sselect();
+            buttton_color_sselect();    
             groupControl1.Controls.Clear();     //清除区域
             groupControl1.Controls.Add(win1);   //显示串口配置窗体
         }
@@ -41,7 +45,6 @@ namespace BMS_E_UpperComputer
         }
         public void buttton_color_sselect()
         {
-
             if (select == 1)
             {
                 simpleButton1.BackColor = Color.FromArgb(192, 0, 0);
@@ -189,7 +192,7 @@ namespace BMS_E_UpperComputer
 
         private void timer_home_Tick(object sender, EventArgs e)
         {
-             if (DATA.Model == 1)
+            if (DATA.Model == 1)
             {
                 pictureBox1.Image = Properties.Resources.SCUTAF;
                 Text = "电池管理系统上位机-AF版";
@@ -203,6 +206,22 @@ namespace BMS_E_UpperComputer
             {
                 pictureBox1.Image = Properties.Resources.SCUTRACING;
             }
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+            this.Invoke(new Action(() =>
+            {
+                timer_home.Stop();
+                win4.timer_vol.Stop();
+                win5.timer_vol.Stop();
+                win6.timer_tem.Stop();
+                win7.timer_tem.Stop();
+                win3.timer_refresh.Stop();
+                this.Hide();
+                test = new TEST(this);
+                test.Show();
+            }));
         }
     }
 
@@ -307,6 +326,20 @@ namespace BMS_E_UpperComputer
             {
                 method = type.GetMethod("CAN_Fault_Location_Clear");
             }
+            else if (obj_in.ID <= 0x17B && obj_in.ID >= 0x170)
+            {
+                method = type.GetMethod("CAN_buffer_Tem_Codes");
+                
+            }
+            else if (obj_in.ID <= 0x17D && obj_in.ID >= 0x17C)
+            {
+                method = type.GetMethod("CAN_buffer_Tem_VERG");
+            }
+            else if (obj_in.ID <= 0x1A1 && obj_in.ID >= 0x17E)
+            {
+                Model = 2;
+                method = type.GetMethod("CAN_buffer_Cell_Delta");
+            }
 
 
             object[] para = new object[] { obj_in };
@@ -317,7 +350,6 @@ namespace BMS_E_UpperComputer
             }
             catch (NullReferenceException ex)
             {
-                ;
                 //MessageBox.Show("该ID超出数据界限", "提示", MessageBoxButtons.OK);
             }
 
@@ -341,19 +373,20 @@ namespace BMS_E_UpperComputer
                 Tem_Flag = 2;
             }
 
-
-            if (Cell_Flag == 1 && Tem_Flag == 1)
+            if (Home.test_model_select == 0)
             {
+                if (Cell_Flag == 1 && Tem_Flag == 1)
+                    Model = 1;
+                else if (Cell_Flag == 2 && Tem_Flag == 2)
+                    Model = 2;
+                else
+                    Model = 2;
+            }
+            else if (Home.test_model_select == 1)
                 Model = 1;
-            }
-            else if (Cell_Flag == 2 && Tem_Flag == 2)
-            {
-                Model = 2;
-            }
             else
-            {
-                Model = 0;
-            }
+                Model = 2;
+
         }
         /*****************************///系统状态///******************************************/
         public static void CAN_buffer_BMS_State(VCI_CAN_OBJ obj_in)//ID：0x100-0x101
@@ -387,19 +420,22 @@ namespace BMS_E_UpperComputer
             }
             Console.WriteLine("接收ID:0x{0:x}", obj_in.ID);
         }
+        unsafe public static void CAN_buffer_Cell_Delta(VCI_CAN_OBJ obj_in)
+        {
+            UInt32 Cell_State_buffer = obj_in.ID - 0x17E;
+            fixed (UInt16* pt = &Cell_state.Vol_Delta[0])
+            {
+                for (int count = 0; count < 8; count++)
+                {
+                    *((byte*)pt + Cell_State_buffer * 8 + count) = obj_in.Data[count];
+                }
+            }
+            Console.WriteLine("接收ID:0x{0:x}", obj_in.ID);
+        }
 
         //EF25_温度06
         unsafe public static void CAN_buffer_Cell_Tem(VCI_CAN_OBJ obj_in)//ID：0x128-0x133 单体温度
         {
-            //UInt32 Cell_State_buffer = obj_in.ID - 0x128;
-            //fixed (UInt16* pt = &Cell_state.Tem[0])
-            //{
-            //    for (int count = 0; count < 8; count++)
-            //    {
-            //        *((byte*)pt + Cell_State_buffer * 8 + count) = obj_in.Data[count];
-            //    }
-            //}
-            //Console.WriteLine("接收ID:0x{0:x}", obj_in.ID);
             uint offset;// 存储到Tem数组的起始位置
             uint baseId;//起始ID
 
@@ -417,6 +453,30 @@ namespace BMS_E_UpperComputer
             UInt32 Cell_State_buffer = obj_in.ID - baseId;
             // 写入数据
             fixed (UInt16* pt = &Cell_state.Tem[offset])
+            {
+                for (int count = 0; count < 8; count++)
+                {
+                    *((byte*)pt + Cell_State_buffer * 8 + count) = obj_in.Data[count];
+                }
+            }
+            Console.WriteLine("接收ID:0x{0:x}", obj_in.ID);
+        }
+        unsafe public static void CAN_buffer_Tem_Codes(VCI_CAN_OBJ obj_in)//ID：0x104-0x123 单体电压
+        {
+            UInt32 Cell_State_buffer = obj_in.ID - 0x170;
+            fixed (UInt16* pt = &Cell_state.Tem_Codes[0])
+            {
+                for (int count = 0; count < 8; count++)
+                {
+                    *((byte*)pt + Cell_State_buffer * 8 + count) = obj_in.Data[count];
+                }
+            }
+            Console.WriteLine("接收ID:0x{0:x}", obj_in.ID);
+        }
+        unsafe public static void CAN_buffer_Tem_VERG(VCI_CAN_OBJ obj_in)//ID：0x104-0x123 单体电压
+        {
+            UInt32 Cell_State_buffer = obj_in.ID - 0x17C;
+            fixed (UInt16* pt = &Cell_state.Tem_VERG[0])
             {
                 for (int count = 0; count < 8; count++)
                 {
@@ -620,7 +680,10 @@ namespace BMS_E_UpperComputer
     public class Cell_State
     {
         public UInt16[] Vol;//0x104-0x11a
+        public UInt16[] Vol_Delta;
         public UInt16[] Tem;//0x11b-
+        public UInt16[] Tem_Codes;
+        public UInt16[] Tem_VERG;
         public UInt16 MaxVol;
         public UInt16 MinVol;
         public UInt16 MaxTem;
@@ -637,6 +700,9 @@ namespace BMS_E_UpperComputer
             Vol = new UInt16[144];
             Tem = new UInt16[72];
             DCC = new byte[18];
+            Vol_Delta = new UInt16[144];
+            Tem_Codes = new UInt16[72];
+            Tem_VERG = new UInt16[10];
         }
     }
     public class Relay_State
@@ -677,8 +743,8 @@ namespace BMS_E_UpperComputer
         public byte[] Openwire_Tem;			//温度采样线断线检测,其实只有36位,多出了4位
         public Alarm_State()
         {
-            Openwire_Vol = new byte[20];//EF25 158/8
-            Openwire_Tem = new byte[9];//EF25 70/8
+            Openwire_Vol = new byte[20];
+            Openwire_Tem = new byte[9];
         }
     }
     public class Charging_Value

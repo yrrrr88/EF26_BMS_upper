@@ -76,10 +76,9 @@ namespace BMS_E_UpperComputer
             this.label_Fans_State.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label_Fans_State.Font = new System.Drawing.Font("微软雅黑", 14.14286F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label_Fans_State.ForeColor = System.Drawing.Color.White;
-            this.label_Fans_State.Location = new System.Drawing.Point(208, 449);
-            this.label_Fans_State.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_Fans_State.Location = new System.Drawing.Point(173, 395);
             this.label_Fans_State.Name = "label_Fans_State";
-            this.label_Fans_State.Size = new System.Drawing.Size(150, 69);
+            this.label_Fans_State.Size = new System.Drawing.Size(125, 61);
             this.label_Fans_State.TabIndex = 42;
             this.label_Fans_State.Text = "--";
             // 
@@ -88,10 +87,9 @@ namespace BMS_E_UpperComputer
             this.label8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label8.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.Color.White;
-            this.label8.Location = new System.Drawing.Point(18, 458);
-            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label8.Location = new System.Drawing.Point(15, 403);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(150, 68);
+            this.label8.Size = new System.Drawing.Size(125, 60);
             this.label8.TabIndex = 41;
             this.label8.Text = "Fans控制";
             // 
@@ -100,10 +98,9 @@ namespace BMS_E_UpperComputer
             this.label_AIRPRE_State.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label_AIRPRE_State.Font = new System.Drawing.Font("微软雅黑", 14.14286F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label_AIRPRE_State.ForeColor = System.Drawing.Color.White;
-            this.label_AIRPRE_State.Location = new System.Drawing.Point(208, 318);
-            this.label_AIRPRE_State.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_AIRPRE_State.Location = new System.Drawing.Point(173, 280);
             this.label_AIRPRE_State.Name = "label_AIRPRE_State";
-            this.label_AIRPRE_State.Size = new System.Drawing.Size(150, 69);
+            this.label_AIRPRE_State.Size = new System.Drawing.Size(125, 61);
             this.label_AIRPRE_State.TabIndex = 40;
             this.label_AIRPRE_State.Text = "--";
             // 
@@ -112,10 +109,9 @@ namespace BMS_E_UpperComputer
             this.label16.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label16.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label16.ForeColor = System.Drawing.Color.White;
-            this.label16.Location = new System.Drawing.Point(18, 324);
-            this.label16.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label16.Location = new System.Drawing.Point(15, 285);
             this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(150, 68);
+            this.label16.Size = new System.Drawing.Size(125, 60);
             this.label16.TabIndex = 39;
             this.label16.Text = "AIRRE控制";
             // 
@@ -124,10 +120,9 @@ namespace BMS_E_UpperComputer
             this.label_AIRN_State.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label_AIRN_State.Font = new System.Drawing.Font("微软雅黑", 14.14286F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label_AIRN_State.ForeColor = System.Drawing.Color.White;
-            this.label_AIRN_State.Location = new System.Drawing.Point(208, 187);
-            this.label_AIRN_State.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_AIRN_State.Location = new System.Drawing.Point(173, 165);
             this.label_AIRN_State.Name = "label_AIRN_State";
-            this.label_AIRN_State.Size = new System.Drawing.Size(150, 69);
+            this.label_AIRN_State.Size = new System.Drawing.Size(125, 61);
             this.label_AIRN_State.TabIndex = 38;
             this.label_AIRN_State.Text = "--";
             // 
@@ -136,10 +131,9 @@ namespace BMS_E_UpperComputer
             this.label21.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label21.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label21.ForeColor = System.Drawing.Color.White;
-            this.label21.Location = new System.Drawing.Point(18, 190);
-            this.label21.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label21.Location = new System.Drawing.Point(15, 167);
             this.label21.Name = "label21";
-            this.label21.Size = new System.Drawing.Size(150, 68);
+            this.label21.Size = new System.Drawing.Size(125, 60);
             this.label21.TabIndex = 37;
             this.label21.Text = "AIR-控制";
             // 
@@ -148,10 +142,9 @@ namespace BMS_E_UpperComputer
             this.label_AIRP_State.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label_AIRP_State.Font = new System.Drawing.Font("微软雅黑", 14.14286F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label_AIRP_State.ForeColor = System.Drawing.Color.White;
-            this.label_AIRP_State.Location = new System.Drawing.Point(208, 53);
-            this.label_AIRP_State.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_AIRP_State.Location = new System.Drawing.Point(173, 47);
             this.label_AIRP_State.Name = "label_AIRP_State";
-            this.label_AIRP_State.Size = new System.Drawing.Size(150, 55);
+            this.label_AIRP_State.Size = new System.Drawing.Size(125, 48);
             this.label_AIRP_State.TabIndex = 36;
             this.label_AIRP_State.Text = "--";
             // 
@@ -159,10 +152,9 @@ namespace BMS_E_UpperComputer
             // 
             this.label25.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label25.ForeColor = System.Drawing.Color.White;
-            this.label25.Location = new System.Drawing.Point(18, 56);
-            this.label25.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label25.Location = new System.Drawing.Point(15, 49);
             this.label25.Name = "label25";
-            this.label25.Size = new System.Drawing.Size(150, 68);
+            this.label25.Size = new System.Drawing.Size(125, 60);
             this.label25.TabIndex = 35;
             this.label25.Text = "AIR+控制";
             // 
@@ -170,20 +162,19 @@ namespace BMS_E_UpperComputer
             // 
             this.label1.Font = new System.Drawing.Font("微软雅黑", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(20, 592);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(17, 521);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(146, 68);
+            this.label1.Size = new System.Drawing.Size(122, 60);
             this.label1.TabIndex = 43;
             this.label1.Text = "故障控制";
             // 
             // pictureBox_AIRP
             // 
             this.pictureBox_AIRP.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox_AIRP.Image")));
-            this.pictureBox_AIRP.Location = new System.Drawing.Point(434, 53);
-            this.pictureBox_AIRP.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox_AIRP.Location = new System.Drawing.Point(362, 47);
+            this.pictureBox_AIRP.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox_AIRP.Name = "pictureBox_AIRP";
-            this.pictureBox_AIRP.Size = new System.Drawing.Size(60, 56);
+            this.pictureBox_AIRP.Size = new System.Drawing.Size(50, 49);
             this.pictureBox_AIRP.TabIndex = 44;
             this.pictureBox_AIRP.TabStop = false;
             this.pictureBox_AIRP.Click += new System.EventHandler(this.pictureBox_AIRP_Click_1);
@@ -191,10 +182,10 @@ namespace BMS_E_UpperComputer
             // pictureBox_AIRN
             // 
             this.pictureBox_AIRN.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox_AIRN.Image")));
-            this.pictureBox_AIRN.Location = new System.Drawing.Point(434, 187);
-            this.pictureBox_AIRN.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox_AIRN.Location = new System.Drawing.Point(362, 165);
+            this.pictureBox_AIRN.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox_AIRN.Name = "pictureBox_AIRN";
-            this.pictureBox_AIRN.Size = new System.Drawing.Size(60, 56);
+            this.pictureBox_AIRN.Size = new System.Drawing.Size(50, 49);
             this.pictureBox_AIRN.TabIndex = 45;
             this.pictureBox_AIRN.TabStop = false;
             this.pictureBox_AIRN.Click += new System.EventHandler(this.pictureBox_AIRN_Click);
@@ -202,10 +193,10 @@ namespace BMS_E_UpperComputer
             // pictureBox_Fans
             // 
             this.pictureBox_Fans.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox_Fans.Image")));
-            this.pictureBox_Fans.Location = new System.Drawing.Point(434, 455);
-            this.pictureBox_Fans.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox_Fans.Location = new System.Drawing.Point(362, 400);
+            this.pictureBox_Fans.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox_Fans.Name = "pictureBox_Fans";
-            this.pictureBox_Fans.Size = new System.Drawing.Size(60, 56);
+            this.pictureBox_Fans.Size = new System.Drawing.Size(50, 49);
             this.pictureBox_Fans.TabIndex = 47;
             this.pictureBox_Fans.TabStop = false;
             this.pictureBox_Fans.Click += new System.EventHandler(this.pictureBox_Fans_Click);
@@ -213,10 +204,10 @@ namespace BMS_E_UpperComputer
             // pictureBox_AIRPRE
             // 
             this.pictureBox_AIRPRE.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox_AIRPRE.Image")));
-            this.pictureBox_AIRPRE.Location = new System.Drawing.Point(434, 321);
-            this.pictureBox_AIRPRE.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox_AIRPRE.Location = new System.Drawing.Point(362, 282);
+            this.pictureBox_AIRPRE.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox_AIRPRE.Name = "pictureBox_AIRPRE";
-            this.pictureBox_AIRPRE.Size = new System.Drawing.Size(60, 56);
+            this.pictureBox_AIRPRE.Size = new System.Drawing.Size(50, 49);
             this.pictureBox_AIRPRE.TabIndex = 46;
             this.pictureBox_AIRPRE.TabStop = false;
             this.pictureBox_AIRPRE.Click += new System.EventHandler(this.pictureBox_AIRPRE_Click);
@@ -224,10 +215,10 @@ namespace BMS_E_UpperComputer
             // pictureBox_Error
             // 
             this.pictureBox_Error.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox_Error.Image")));
-            this.pictureBox_Error.Location = new System.Drawing.Point(434, 589);
-            this.pictureBox_Error.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox_Error.Location = new System.Drawing.Point(362, 518);
+            this.pictureBox_Error.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox_Error.Name = "pictureBox_Error";
-            this.pictureBox_Error.Size = new System.Drawing.Size(60, 56);
+            this.pictureBox_Error.Size = new System.Drawing.Size(50, 49);
             this.pictureBox_Error.TabIndex = 48;
             this.pictureBox_Error.TabStop = false;
             this.pictureBox_Error.Click += new System.EventHandler(this.pictureBox_Error_Click);
@@ -237,23 +228,20 @@ namespace BMS_E_UpperComputer
             this.label_ChargeCur.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label_ChargeCur.Font = new System.Drawing.Font("微软雅黑", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label_ChargeCur.ForeColor = System.Drawing.Color.White;
-            this.label_ChargeCur.Location = new System.Drawing.Point(576, 70);
-            this.label_ChargeCur.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_ChargeCur.Location = new System.Drawing.Point(480, 62);
             this.label_ChargeCur.Name = "label_ChargeCur";
-            this.label_ChargeCur.Size = new System.Drawing.Size(210, 111);
+            this.label_ChargeCur.Size = new System.Drawing.Size(175, 98);
             this.label_ChargeCur.TabIndex = 52;
             this.label_ChargeCur.Text = "--";
-           // this.label_ChargeCur.Click += new System.EventHandler(this.label_ChargeCur_Click);
             // 
             // label3
             // 
             this.label3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label3.Font = new System.Drawing.Font("微软雅黑", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(391, 70);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Location = new System.Drawing.Point(326, 62);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(210, 111);
+            this.label3.Size = new System.Drawing.Size(175, 98);
             this.label3.TabIndex = 51;
             this.label3.Text = "充电电流";
             // 
@@ -262,10 +250,9 @@ namespace BMS_E_UpperComputer
             this.label_ChargeVol.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.label_ChargeVol.Font = new System.Drawing.Font("微软雅黑", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label_ChargeVol.ForeColor = System.Drawing.Color.White;
-            this.label_ChargeVol.Location = new System.Drawing.Point(225, 72);
-            this.label_ChargeVol.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_ChargeVol.Location = new System.Drawing.Point(188, 63);
             this.label_ChargeVol.Name = "label_ChargeVol";
-            this.label_ChargeVol.Size = new System.Drawing.Size(210, 111);
+            this.label_ChargeVol.Size = new System.Drawing.Size(175, 98);
             this.label_ChargeVol.TabIndex = 50;
             this.label_ChargeVol.Text = "--";
             // 
@@ -273,10 +260,9 @@ namespace BMS_E_UpperComputer
             // 
             this.label5.Font = new System.Drawing.Font("微软雅黑", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label5.ForeColor = System.Drawing.Color.White;
-            this.label5.Location = new System.Drawing.Point(45, 72);
-            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label5.Location = new System.Drawing.Point(38, 63);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(210, 111);
+            this.label5.Size = new System.Drawing.Size(175, 98);
             this.label5.TabIndex = 49;
             this.label5.Text = "充电电压";
             // 
@@ -284,10 +270,10 @@ namespace BMS_E_UpperComputer
             // 
             this.button_manual_mode_state.BackColor = System.Drawing.Color.Maroon;
             this.button_manual_mode_state.ForeColor = System.Drawing.Color.White;
-            this.button_manual_mode_state.Location = new System.Drawing.Point(9, 712);
-            this.button_manual_mode_state.Margin = new System.Windows.Forms.Padding(4);
+            this.button_manual_mode_state.Location = new System.Drawing.Point(8, 627);
+            this.button_manual_mode_state.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.button_manual_mode_state.Name = "button_manual_mode_state";
-            this.button_manual_mode_state.Size = new System.Drawing.Size(209, 59);
+            this.button_manual_mode_state.Size = new System.Drawing.Size(174, 52);
             this.button_manual_mode_state.TabIndex = 53;
             this.button_manual_mode_state.Text = "工装调试";
             this.button_manual_mode_state.UseVisualStyleBackColor = false;
@@ -298,10 +284,9 @@ namespace BMS_E_UpperComputer
             this.label_ChargeStatus.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.label_ChargeStatus.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label_ChargeStatus.ForeColor = System.Drawing.Color.White;
-            this.label_ChargeStatus.Location = new System.Drawing.Point(52, 151);
-            this.label_ChargeStatus.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label_ChargeStatus.Location = new System.Drawing.Point(43, 133);
             this.label_ChargeStatus.Name = "label_ChargeStatus";
-            this.label_ChargeStatus.Size = new System.Drawing.Size(734, 336);
+            this.label_ChargeStatus.Size = new System.Drawing.Size(612, 296);
             this.label_ChargeStatus.TabIndex = 54;
             this.label_ChargeStatus.Text = "--";
             this.label_ChargeStatus.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -322,11 +307,11 @@ namespace BMS_E_UpperComputer
             this.groupBox1.Controls.Add(this.label5);
             this.groupBox1.Font = new System.Drawing.Font("Tahoma", 15.85714F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox1.ForeColor = System.Drawing.Color.DeepSkyBlue;
-            this.groupBox1.Location = new System.Drawing.Point(616, 46);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(4);
+            this.groupBox1.Location = new System.Drawing.Point(513, 40);
+            this.groupBox1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Padding = new System.Windows.Forms.Padding(4);
-            this.groupBox1.Size = new System.Drawing.Size(826, 819);
+            this.groupBox1.Padding = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.groupBox1.Size = new System.Drawing.Size(688, 721);
             this.groupBox1.TabIndex = 55;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "充电状态";
@@ -335,10 +320,10 @@ namespace BMS_E_UpperComputer
             // 
             this.button_refresh_charging_threshold.BackColor = System.Drawing.Color.Maroon;
             this.button_refresh_charging_threshold.ForeColor = System.Drawing.Color.White;
-            this.button_refresh_charging_threshold.Location = new System.Drawing.Point(578, 712);
-            this.button_refresh_charging_threshold.Margin = new System.Windows.Forms.Padding(4);
+            this.button_refresh_charging_threshold.Location = new System.Drawing.Point(482, 627);
+            this.button_refresh_charging_threshold.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.button_refresh_charging_threshold.Name = "button_refresh_charging_threshold";
-            this.button_refresh_charging_threshold.Size = new System.Drawing.Size(210, 59);
+            this.button_refresh_charging_threshold.Size = new System.Drawing.Size(175, 52);
             this.button_refresh_charging_threshold.TabIndex = 54;
             this.button_refresh_charging_threshold.Text = "更新充电阈值";
             this.button_refresh_charging_threshold.UseVisualStyleBackColor = false;
@@ -348,10 +333,10 @@ namespace BMS_E_UpperComputer
             // 
             this.button_set_charging_threshold.BackColor = System.Drawing.Color.Maroon;
             this.button_set_charging_threshold.ForeColor = System.Drawing.Color.White;
-            this.button_set_charging_threshold.Location = new System.Drawing.Point(315, 712);
-            this.button_set_charging_threshold.Margin = new System.Windows.Forms.Padding(4);
+            this.button_set_charging_threshold.Location = new System.Drawing.Point(262, 627);
+            this.button_set_charging_threshold.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.button_set_charging_threshold.Name = "button_set_charging_threshold";
-            this.button_set_charging_threshold.Size = new System.Drawing.Size(210, 59);
+            this.button_set_charging_threshold.Size = new System.Drawing.Size(175, 52);
             this.button_set_charging_threshold.TabIndex = 313;
             this.button_set_charging_threshold.Text = "设置充电阈值";
             this.button_set_charging_threshold.UseVisualStyleBackColor = false;
@@ -361,10 +346,10 @@ namespace BMS_E_UpperComputer
             // 
             this.button_restore_initial_value.BackColor = System.Drawing.Color.Maroon;
             this.button_restore_initial_value.ForeColor = System.Drawing.Color.White;
-            this.button_restore_initial_value.Location = new System.Drawing.Point(52, 712);
-            this.button_restore_initial_value.Margin = new System.Windows.Forms.Padding(4);
+            this.button_restore_initial_value.Location = new System.Drawing.Point(43, 627);
+            this.button_restore_initial_value.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.button_restore_initial_value.Name = "button_restore_initial_value";
-            this.button_restore_initial_value.Size = new System.Drawing.Size(210, 59);
+            this.button_restore_initial_value.Size = new System.Drawing.Size(175, 52);
             this.button_restore_initial_value.TabIndex = 54;
             this.button_restore_initial_value.Text = "恢复充电阈值";
             this.button_restore_initial_value.UseVisualStyleBackColor = false;
@@ -374,10 +359,9 @@ namespace BMS_E_UpperComputer
             // 
             this.label4.Font = new System.Drawing.Font("微软雅黑", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(45, 615);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Location = new System.Drawing.Point(38, 541);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(210, 47);
+            this.label4.Size = new System.Drawing.Size(175, 41);
             this.label4.TabIndex = 312;
             this.label4.Text = "电流上限";
             // 
@@ -385,10 +369,9 @@ namespace BMS_E_UpperComputer
             // 
             this.label2.Font = new System.Drawing.Font("微软雅黑", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(52, 524);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Location = new System.Drawing.Point(43, 461);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(210, 47);
+            this.label2.Size = new System.Drawing.Size(175, 41);
             this.label2.TabIndex = 311;
             this.label2.Text = "电压上限";
             // 
@@ -397,10 +380,10 @@ namespace BMS_E_UpperComputer
             this.textbox_charging_data01.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.textbox_charging_data01.Font = new System.Drawing.Font("Tahoma", 14.14286F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textbox_charging_data01.ForeColor = System.Drawing.Color.White;
-            this.textbox_charging_data01.Location = new System.Drawing.Point(372, 624);
-            this.textbox_charging_data01.Margin = new System.Windows.Forms.Padding(4);
+            this.textbox_charging_data01.Location = new System.Drawing.Point(310, 549);
+            this.textbox_charging_data01.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.textbox_charging_data01.Name = "textbox_charging_data01";
-            this.textbox_charging_data01.Size = new System.Drawing.Size(219, 47);
+            this.textbox_charging_data01.Size = new System.Drawing.Size(183, 42);
             this.textbox_charging_data01.TabIndex = 310;
             this.textbox_charging_data01.Text = "--";
             this.textbox_charging_data01.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
@@ -410,10 +393,10 @@ namespace BMS_E_UpperComputer
             this.textbox_charging_data00.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.textbox_charging_data00.Font = new System.Drawing.Font("Tahoma", 14.14286F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textbox_charging_data00.ForeColor = System.Drawing.Color.White;
-            this.textbox_charging_data00.Location = new System.Drawing.Point(372, 535);
-            this.textbox_charging_data00.Margin = new System.Windows.Forms.Padding(4);
+            this.textbox_charging_data00.Location = new System.Drawing.Point(310, 471);
+            this.textbox_charging_data00.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.textbox_charging_data00.Name = "textbox_charging_data00";
-            this.textbox_charging_data00.Size = new System.Drawing.Size(219, 47);
+            this.textbox_charging_data00.Size = new System.Drawing.Size(183, 42);
             this.textbox_charging_data00.TabIndex = 306;
             this.textbox_charging_data00.Text = "--";
             this.textbox_charging_data00.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
@@ -438,11 +421,11 @@ namespace BMS_E_UpperComputer
             this.groupBox2.Controls.Add(this.label25);
             this.groupBox2.Font = new System.Drawing.Font("Tahoma", 15.85714F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox2.ForeColor = System.Drawing.Color.DeepSkyBlue;
-            this.groupBox2.Location = new System.Drawing.Point(20, 46);
-            this.groupBox2.Margin = new System.Windows.Forms.Padding(4);
+            this.groupBox2.Location = new System.Drawing.Point(17, 40);
+            this.groupBox2.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Padding = new System.Windows.Forms.Padding(4);
-            this.groupBox2.Size = new System.Drawing.Size(548, 819);
+            this.groupBox2.Padding = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.groupBox2.Size = new System.Drawing.Size(457, 721);
             this.groupBox2.TabIndex = 56;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "工装模式";
@@ -451,10 +434,10 @@ namespace BMS_E_UpperComputer
             // 
             this.button_manul_made_onHV.BackColor = System.Drawing.Color.Maroon;
             this.button_manul_made_onHV.ForeColor = System.Drawing.Color.White;
-            this.button_manul_made_onHV.Location = new System.Drawing.Point(226, 712);
-            this.button_manul_made_onHV.Margin = new System.Windows.Forms.Padding(4);
+            this.button_manul_made_onHV.Location = new System.Drawing.Point(188, 627);
+            this.button_manul_made_onHV.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.button_manul_made_onHV.Name = "button_manul_made_onHV";
-            this.button_manul_made_onHV.Size = new System.Drawing.Size(308, 59);
+            this.button_manul_made_onHV.Size = new System.Drawing.Size(257, 52);
             this.button_manul_made_onHV.TabIndex = 53;
             this.button_manul_made_onHV.Text = "使能工装上高压";
             this.button_manul_made_onHV.UseVisualStyleBackColor = false;
@@ -469,13 +452,13 @@ namespace BMS_E_UpperComputer
             // 
             this.Appearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(33)))), ((int)(((byte)(33)))));
             this.Appearance.Options.UseBackColor = true;
-            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 22F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);
-            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "realy_charge";
-            this.Size = new System.Drawing.Size(1470, 960);
+            this.Size = new System.Drawing.Size(1225, 845);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox_AIRP)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox_AIRN)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox_Fans)).EndInit();
@@ -512,7 +495,6 @@ namespace BMS_E_UpperComputer
         private System.Windows.Forms.Label label_ChargeStatus;
         private System.Windows.Forms.GroupBox groupBox1;
         private System.Windows.Forms.GroupBox groupBox2;
-        private System.Windows.Forms.Timer timer_refresh;
         private System.Windows.Forms.Button button_manul_made_onHV;
         private System.Windows.Forms.TextBox textbox_charging_data00;
         private System.Windows.Forms.TextBox textbox_charging_data01;
@@ -521,5 +503,6 @@ namespace BMS_E_UpperComputer
         private System.Windows.Forms.Button button_refresh_charging_threshold;
         private System.Windows.Forms.Button button_set_charging_threshold;
         private System.Windows.Forms.Button button_restore_initial_value;
+        public System.Windows.Forms.Timer timer_refresh;
     }
 }

@@ -4808,6 +4808,14 @@
             "PrerequisitesLocation" = "2:1"
             "Url" = "8:"
             "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
+                    }
+                }
             }
         }
         "Release"
@@ -4832,6 +4840,14 @@
             "PrerequisitesLocation" = "2:1"
             "Url" = "8:"
             "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
+                    }
+                }
             }
         }
     }
@@ -5358,7 +5374,7 @@
             {
             "AssemblyRegister" = "3:1"
             "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:BMS_E_UpperComputer, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64"
+            "AssemblyAsmDisplayName" = "8:BMS_E_UpperComputer, Version=1.0.0.3, Culture=neutral, processorArchitecture=AMD64"
                 "ScatterAssemblies"
                 {
                     "_1FA113BC5A8949BD8D26CD3CA3A2B5DA"
@@ -8958,15 +8974,15 @@
         {
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:BMS_UPPER"
-        "ProductCode" = "8:{53084D58-A4AC-4D07-B0ED-52EF3D0F4204}"
-        "PackageCode" = "8:{3FE7BE24-5926-4E01-BCCA-19D6796FA288}"
+        "ProductCode" = "8:{E5626351-9CA3-4480-977C-86ECB074B1EF}"
+        "PackageCode" = "8:{1B8C3E77-AF44-448D-B2E8-6F109ADDD3CE}"
         "UpgradeCode" = "8:{702B644A-F54B-46BC-A7FC-1BDC0C7C87CF}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
         "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:TRUE"
-        "ProductVersion" = "8:1.0.1"
+        "ProductVersion" = "8:1.0.3"
         "Manufacturer" = "8:SCUTracing"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
@@ -9082,7 +9098,7 @@
             "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_33BCBC02F1B94C64BEC958221925FDD3"
             {
             "Name" = "8:BMS_UPPER"
-            "Arguments" = "8:"
+            "Arguments" = "8:/x {E5626351-9CA3-4480-977C-86ECB074B1EF}"
             "Description" = "8:"
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
@@ -9096,7 +9112,7 @@
             "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_C5F6F7C56BE045B1B31970099DAE020E"
             {
             "Name" = "8:BMS_UPPER"
-            "Arguments" = "8:"
+            "Arguments" = "8:/x {E5626351-9CA3-4480-977C-86ECB074B1EF}"
             "Description" = "8:"
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
@@ -9110,7 +9126,7 @@
             "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_DF10DCC0AEFA4F42AB00DC06769CDB75"
             {
             "Name" = "8:BMS上位机卸载程序"
-            "Arguments" = "8:/x {749597E7-108B-4514-8B00-CBE1ACC5DD22}"
+            "Arguments" = "8:/x {E5626351-9CA3-4480-977C-86ECB074B1EF}"
             "Description" = "8:"
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
